@@ -1,0 +1,92 @@
+[
+ {
+  "w": "worried",
+  "pos": "adjective",
+  "emoji": "😟",
+  "def": "feeling unhappy because you think something bad may happen",
+  "hi": "चिंतित, फ़िक्रमंद",
+  "ex1": "Mummy gets {worried} when I come home late.",
+  "ex2": "I am {worried} about my brother's health."
+ },
+ {
+  "w": "greedy",
+  "pos": "adjective",
+  "emoji": "🤤",
+  "def": "wanting more food, money or things than you need",
+  "hi": "लालची",
+  "ex1": "Don't be {greedy}, leave some laddoos for others.",
+  "ex2": "The {greedy} shopkeeper charged us double for water bottles."
+ },
+ {
+  "w": "emotional",
+  "pos": "adjective",
+  "emoji": "🥲",
+  "def": "showing strong feelings easily, often by crying",
+  "hi": "भावुक",
+  "ex1": "Papa became {emotional} at my sister's wedding.",
+  "ex2": "The farewell party was very {emotional} for everyone."
+ },
+ {
+  "w": "optimistic",
+  "pos": "adjective",
+  "emoji": "🌈",
+  "def": "believing that good things will happen in the future",
+  "hi": "आशावादी",
+  "ex1": "The coach is {optimistic} about winning the next match.",
+  "ex2": "Stay {optimistic}, you will find a good job soon."
+ },
+ {
+  "w": "determined",
+  "pos": "adjective",
+  "emoji": "💪",
+  "def": "having decided firmly to do something difficult",
+  "hi": "दृढ़ निश्चयी, पक्के इरादे वाला",
+  "ex1": "She is {determined} to clear the exam this year.",
+  "ex2": "The {determined} boy practised batting every single morning."
+ },
+ {
+  "w": "naughty",
+  "pos": "adjective",
+  "emoji": "😝",
+  "def": "behaving badly in a playful way, usually said of children",
+  "hi": "शरारती, नटखट",
+  "ex1": "My {naughty} nephew hid my phone under the sofa.",
+  "ex2": "The kids were very {naughty} at the birthday party."
+ },
+ {
+  "w": "foolish",
+  "pos": "adjective",
+  "emoji": "🤪",
+  "def": "not showing good sense or judgement",
+  "hi": "मूर्खतापूर्ण, बेवकूफ़",
+  "ex1": "It was {foolish} to ride the bike without a helmet.",
+  "ex2": "I felt {foolish} after sending the message to the wrong group."
+ },
+ {
+  "w": "innocent",
+  "pos": "adjective",
+  "emoji": "😇",
+  "def": "not having done anything wrong",
+  "hi": "बेक़सूर, निर्दोष",
+  "ex1": "The police finally agreed that he was {innocent}.",
+  "ex2": "Stop blaming her, she is completely {innocent}."
+ },
+ {
+  "w": "passion",
+  "pos": "noun",
+  "emoji": "❤️‍🔥",
+  "def": "a very strong liking or interest in something",
+  "hi": "जुनून, गहरा लगाव",
+  "ex1": "Cricket is my brother's biggest {passion}.",
+  "ex2": "She sings with great {passion} at every function."
+ },
+ {
+  "w": "wisdom",
+  "pos": "noun",
+  "emoji": "🦉",
+  "def": "good judgement that comes from knowledge and experience",
+  "hi": "समझदारी, बुद्धिमानी",
+  "ex1": "My grandmother's {wisdom} helps the whole family in tough times.",
+  "ex2": "There is a lot of {wisdom} in old Hindi proverbs."
+ }
+]

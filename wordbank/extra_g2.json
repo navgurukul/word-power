@@ -1,0 +1,9 @@
+[
+ {"w":"couple","pos":"noun","emoji":"💑","def":"two people who are married or in a relationship","hi":"जोड़ा, दंपति","ex1":"The newly married {couple} visited the temple after the wedding.","ex2":"An old {couple} runs the tea stall near our station."},
+ {"w":"tourist","pos":"noun","emoji":"📸","def":"a person who visits a place for fun or holiday","hi":"पर्यटक, सैलानी","ex1":"Every {tourist} in Agra wants a photo with the Taj Mahal.","ex2":"Goa is full of {tourists} during Christmas and New Year."},
+ {"w":"youth","pos":"noun","emoji":"🧑‍🎓","def":"young people in general","hi":"युवा, नौजवान","ex1":"The village {youth} cleaned the pond before Chhath Puja.","ex2":"Many programmes help the {youth} of India find jobs."},
+ {"w":"unite","pos":"verb","emoji":"🤝","def":"to join together as one group","hi":"एकजुट होना, एक होना","ex1":"Festivals {unite} people of all religions in our town.","ex2":"The whole colony {united} to help the flood victims."},
+ {"w":"cheer","pos":"verb","emoji":"📣","def":"to shout loudly to show support or happiness","hi":"हौसला बढ़ाना, जयकार करना","ex1":"We all went to the ground to {cheer} for our school team.","ex2":"The crowd {cheered} when Virat hit a six."},
+ {"w":"mourn","pos":"verb","emoji":"🕯️","def":"to feel and show deep sadness after someone dies","hi":"शोक मनाना, मातम मनाना","ex1":"The whole village came together to {mourn} the old headman.","ex2":"She {mourned} her grandfather for many months."},
+ {"w":"elder","pos":"adjective","emoji":"👧","def":"older, used for brothers, sisters and other family members","hi":"बड़ा, बड़ी","ex1":"My {elder} sister helps me with maths every evening.","ex2":"His {elder} brother works in a bank in Pune."}
+]

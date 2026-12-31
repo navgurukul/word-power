@@ -1,0 +1,1137 @@
+[
+ {
+  "w": "revise",
+  "pos": "verb",
+  "emoji": "📖",
+  "def": "to study again what you learnt before an exam",
+  "hi": "दोहराना, दोबारा पढ़ना",
+  "ex1": "I will {revise} all the chapters on Sunday.",
+  "ex2": "She {revised} her notes on the train to college."
+ },
+ {
+  "w": "memorise",
+  "pos": "verb",
+  "emoji": "🧠",
+  "def": "to learn something so well that you remember it exactly",
+  "hi": "याद करना, रटना",
+  "ex1": "We had to {memorise} the poem for Monday.",
+  "ex2": "Ravi {memorised} all the tables up to twenty.",
+  "alt": [
+   "memorize",
+   "memorized"
+  ]
+ },
+ {
+  "w": "enrol",
+  "pos": "verb",
+  "emoji": "📝",
+  "def": "to officially join a course, school or college",
+  "hi": "दाख़िला लेना, नाम लिखवाना",
+  "ex1": "My cousin wants to {enrol} in a computer course.",
+  "ex2": "She {enrolled} at a college in Pune last year.",
+  "alt": [
+   "enroll"
+  ]
+ },
+ {
+  "w": "graduate",
+  "pos": "verb",
+  "emoji": "🎓",
+  "def": "to finish a university degree or course successfully",
+  "hi": "स्नातक होना, पढ़ाई पूरी करना",
+  "ex1": "My brother will {graduate} from Delhi University next year.",
+  "ex2": "She {graduated} in commerce and now works in a bank."
+ },
+ {
+  "w": "underline",
+  "pos": "verb",
+  "emoji": "✏️",
+  "def": "to draw a line under a word or sentence",
+  "hi": "रेखांकित करना, नीचे रेखा खींचना",
+  "ex1": "Please {underline} the important words in red.",
+  "ex2": "He {underlined} every new word in his textbook."
+ },
+ {
+  "w": "calculate",
+  "pos": "verb",
+  "emoji": "🧮",
+  "def": "to find an amount or number using maths",
+  "hi": "हिसाब लगाना, गणना करना",
+  "ex1": "Can you {calculate} the total cost of the books?",
+  "ex2": "She {calculated} her percentage after the results came out."
+ },
+ {
+  "w": "translate",
+  "pos": "verb",
+  "emoji": "🔤",
+  "def": "to change words from one language into another",
+  "hi": "अनुवाद करना",
+  "ex1": "Please {translate} this paragraph into Hindi.",
+  "ex2": "He {translated} his grandfather's letter for us."
+ },
+ {
+  "w": "fail",
+  "pos": "verb",
+  "emoji": "❌",
+  "def": "to not get enough marks to succeed in an exam",
+  "hi": "असफल होना, अनुत्तीर्ण होना",
+  "ex1": "Rahul was worried he would {fail} in maths.",
+  "ex2": "She {failed} the driving test the first time."
+ },
+ {
+  "w": "pass",
+  "pos": "verb",
+  "emoji": "✅",
+  "def": "to succeed in an exam or test",
+  "hi": "उत्तीर्ण होना, सफल होना",
+  "ex1": "You need thirty-three marks to {pass} this exam.",
+  "ex2": "Everyone in our class {passed} the board exams."
+ },
+ {
+  "w": "cheat",
+  "pos": "verb",
+  "emoji": "🙈",
+  "def": "to break the rules in an exam to get marks",
+  "hi": "नकल करना, धोखा देना",
+  "ex1": "Students who {cheat} in exams are sent out of the hall.",
+  "ex2": "He was caught {cheating} during the science exam."
+ },
+ {
+  "w": "submit",
+  "pos": "verb",
+  "emoji": "📤",
+  "def": "to give your finished work to a teacher or office",
+  "hi": "जमा करना",
+  "ex1": "Please {submit} your assignments by Friday.",
+  "ex2": "I {submitted} the college form online last night."
+ },
+ {
+  "w": "spell",
+  "pos": "verb",
+  "emoji": "🔡",
+  "def": "to say or write the letters of a word in order",
+  "hi": "वर्तनी बताना, हिज्जे करना",
+  "ex1": "My little brother can {spell} very long English words now.",
+  "ex2": "Riya {spells} every word correctly in dictation."
+ },
+ {
+  "w": "pronounce",
+  "pos": "verb",
+  "emoji": "🗣️",
+  "def": "to say a word in the correct way",
+  "hi": "उच्चारण करना",
+  "ex1": "Our teacher showed us how to {pronounce} difficult English words.",
+  "ex2": "He {pronounced} my name wrongly on the first day."
+ },
+ {
+  "w": "punish",
+  "pos": "verb",
+  "emoji": "⚠️",
+  "def": "to make someone suffer because they did something wrong",
+  "hi": "सज़ा देना, दंड देना",
+  "ex1": "Teachers should not {punish} children by hitting them.",
+  "ex2": "He was {punished} for breaking the classroom window."
+ },
+ {
+  "w": "concentrate",
+  "pos": "verb",
+  "emoji": "🎯",
+  "def": "to give all your attention to one thing",
+  "hi": "ध्यान लगाना, मन लगाना",
+  "ex1": "I can't {concentrate} when the TV is on.",
+  "ex2": "She {concentrated} hard and finished the paper early."
+ },
+ {
+  "w": "recite",
+  "pos": "verb",
+  "emoji": "🎤",
+  "def": "to say a poem or text aloud from memory",
+  "hi": "सुनाना, पाठ करना",
+  "ex1": "Each child will {recite} a poem on Independence Day.",
+  "ex2": "He {recited} the whole chapter without looking at the book."
+ },
+ {
+  "w": "guess",
+  "pos": "verb",
+  "emoji": "🤔",
+  "def": "to give an answer without knowing for sure",
+  "hi": "अंदाज़ा लगाना, अनुमान लगाना",
+  "ex1": "If you don't know, just {guess} the answer.",
+  "ex2": "I {guessed} three questions and got two right."
+ },
+ {
+  "w": "measure",
+  "pos": "verb",
+  "emoji": "📏",
+  "def": "to find the size or length of something",
+  "hi": "नापना, मापना",
+  "ex1": "Use a ruler to {measure} the line in centimetres.",
+  "ex2": "We {measured} the classroom for the science project."
+ },
+ {
+  "w": "divide",
+  "pos": "verb",
+  "emoji": "➗",
+  "def": "to find how many times one number goes into another",
+  "hi": "भाग देना",
+  "ex1": "If you {divide} twenty by four, you get five.",
+  "ex2": "She {divided} the total by the number of students."
+ },
+ {
+  "w": "multiply",
+  "pos": "verb",
+  "emoji": "✖️",
+  "def": "to add a number to itself a certain number of times",
+  "hi": "गुणा करना",
+  "ex1": "Now {multiply} the length by the width.",
+  "ex2": "He {multiplied} the two numbers in his head."
+ },
+ {
+  "w": "subtract",
+  "pos": "verb",
+  "emoji": "➖",
+  "def": "to take one number away from another",
+  "hi": "घटाना",
+  "ex1": "If you {subtract} three from ten, you get seven.",
+  "ex2": "She {subtracted} the bus fare from her pocket money."
+ },
+ {
+  "w": "search",
+  "pos": "verb",
+  "emoji": "🔍",
+  "def": "to look carefully for something or for information",
+  "hi": "खोजना, ढूँढना",
+  "ex1": "I {search} the internet for notes before every exam.",
+  "ex2": "He {searched} everywhere for his lost ID card."
+ },
+ {
+  "w": "download",
+  "pos": "verb",
+  "emoji": "⬇️",
+  "def": "to copy a file from the internet to your phone or computer",
+  "hi": "इंटरनेट से उतारना, सहेजना",
+  "ex1": "You can {download} the admit card from the board's website.",
+  "ex2": "I {downloaded} last year's question papers on my phone."
+ },
+ {
+  "w": "upload",
+  "pos": "verb",
+  "emoji": "⬆️",
+  "def": "to send a file from your phone or computer to the internet",
+  "hi": "इंटरनेट पर चढ़ाना, भेजना",
+  "ex1": "Please {upload} a clear photo with your application.",
+  "ex2": "She {uploaded} her project video to the class group."
+ },
+ {
+  "w": "type",
+  "pos": "verb",
+  "emoji": "⌨️",
+  "def": "to write using the keys of a computer or phone",
+  "hi": "टंकण करना, कीबोर्ड से लिखना",
+  "ex1": "I can {type} fast on my phone but not on a laptop.",
+  "ex2": "He {typed} his essay and printed it at the shop."
+ },
+ {
+  "w": "print",
+  "pos": "verb",
+  "emoji": "🖨️",
+  "def": "to put words or pictures on paper using a machine",
+  "hi": "छापना",
+  "ex1": "Please {print} two copies of your project report.",
+  "ex2": "The admit cards were {printed} in colour."
+ },
+ {
+  "w": "delete",
+  "pos": "verb",
+  "emoji": "🗑️",
+  "def": "to remove words or a file from a computer or phone",
+  "hi": "मिटाना, हटाना",
+  "ex1": "Don't {delete} the photos before we choose the best one.",
+  "ex2": "I accidentally {deleted} my notes from the laptop."
+ },
+ {
+  "w": "browse",
+  "pos": "verb",
+  "emoji": "🌐",
+  "def": "to look through websites or books without a fixed plan",
+  "hi": "इंटरनेट पर देखना, सरसरी नज़र डालना",
+  "ex1": "He likes to {browse} news sites on his phone at night.",
+  "ex2": "She {browsed} the college website to check the fees."
+ },
+ {
+  "w": "erase",
+  "pos": "verb",
+  "emoji": "🧽",
+  "def": "to rub out pencil marks or writing",
+  "hi": "मिटाना",
+  "ex1": "Please {erase} the pencil marks before you submit it.",
+  "ex2": "The teacher {erased} the board after the lesson."
+ },
+ {
+  "w": "highlight",
+  "pos": "verb",
+  "emoji": "🖍️",
+  "def": "to mark words with a bright coloured pen",
+  "hi": "चिह्नित करना, उभारना",
+  "ex1": "I {highlight} important lines in yellow while I study.",
+  "ex2": "She {highlighted} all the dates in her history notes."
+ },
+ {
+  "w": "qualify",
+  "pos": "verb",
+  "emoji": "🏅",
+  "def": "to pass a test or reach the level needed for something",
+  "hi": "योग्य होना, पात्र बनना",
+  "ex1": "You must score sixty percent to {qualify} for the next round.",
+  "ex2": "Three students from our school {qualified} for the national quiz."
+ },
+ {
+  "w": "register",
+  "pos": "verb",
+  "emoji": "🧾",
+  "def": "to put your name on an official list",
+  "hi": "पंजीकरण करना, नाम दर्ज करना",
+  "ex1": "You must {register} online before the last date.",
+  "ex2": "I {registered} for the entrance exam yesterday."
+ },
+ {
+  "w": "select",
+  "pos": "verb",
+  "emoji": "☑️",
+  "def": "to choose carefully from a group",
+  "hi": "चुनना",
+  "ex1": "Please {select} your subjects on the form.",
+  "ex2": "Only five students were {selected} for the cricket team."
+ },
+ {
+  "w": "educate",
+  "pos": "verb",
+  "emoji": "🏫",
+  "def": "to teach someone, especially at a school or college",
+  "hi": "शिक्षा देना, पढ़ाना",
+  "ex1": "Our parents worked hard to {educate} all four children.",
+  "ex2": "She was {educated} at a small school in her village."
+ },
+ {
+  "w": "tutor",
+  "pos": "verb",
+  "emoji": "🧑‍🏫",
+  "def": "to teach one student or a small group privately",
+  "hi": "निजी तौर पर पढ़ाना",
+  "ex1": "Ankit offered to {tutor} me in maths before the exam.",
+  "ex2": "My elder sister {tutors} children in our colony every evening."
+ },
+ {
+  "w": "score",
+  "pos": "verb",
+  "emoji": "💯",
+  "def": "to get a number of marks in a test or game",
+  "hi": "अंक पाना, अंक लाना",
+  "ex1": "I hope to {score} above ninety in English.",
+  "ex2": "She {scored} full marks in the maths test."
+ },
+ {
+  "w": "define",
+  "pos": "verb",
+  "emoji": "📘",
+  "def": "to say exactly what a word means",
+  "hi": "परिभाषित करना, अर्थ बताना",
+  "ex1": "Can you {define} the word 'democracy' in one line?",
+  "ex2": "This dictionary {defines} each word in simple English."
+ },
+ {
+  "w": "attempt",
+  "pos": "verb",
+  "emoji": "📝",
+  "def": "to try to do or answer something",
+  "hi": "प्रयास करना, हल करना",
+  "ex1": "You must {attempt} all the questions in Section A.",
+  "ex2": "I {attempted} every question but wasn't sure of two."
+ },
+ {
+  "w": "skip",
+  "pos": "verb",
+  "emoji": "🏃",
+  "def": "to miss a class or meal on purpose",
+  "hi": "छोड़ देना, न जाना",
+  "ex1": "Don't {skip} classes just before the exams.",
+  "ex2": "He {skipped} lunch to finish his assignment."
+ },
+ {
+  "w": "recall",
+  "pos": "verb",
+  "emoji": "💭",
+  "def": "to bring something back into your mind",
+  "hi": "याद करना, याद आना",
+  "ex1": "I couldn't {recall} the formula during the test.",
+  "ex2": "She {recalled} every date from her history lessons."
+ },
+ {
+  "w": "obey",
+  "pos": "verb",
+  "emoji": "🙇",
+  "def": "to do what a rule or person tells you to do",
+  "hi": "मानना, पालन करना",
+  "ex1": "All students must {obey} the school rules.",
+  "ex2": "He always {obeys} his teachers and parents."
+ },
+ {
+  "w": "behave",
+  "pos": "verb",
+  "emoji": "😇",
+  "def": "to act in a good way, especially in front of others",
+  "hi": "अच्छा बर्ताव करना, ठीक से पेश आना",
+  "ex1": "Please {behave} yourselves when the principal visits.",
+  "ex2": "The children {behaved} well on the school trip."
+ },
+ {
+  "w": "edit",
+  "pos": "verb",
+  "emoji": "✂️",
+  "def": "to correct and change writing before it is finished",
+  "hi": "संपादन करना, सुधारना",
+  "ex1": "Can you {edit} my essay before I submit it?",
+  "ex2": "She {edited} the class magazine this year."
+ },
+ {
+  "w": "tick",
+  "pos": "verb",
+  "emoji": "✔️",
+  "def": "to mark something with a small right sign",
+  "hi": "सही का निशान लगाना",
+  "ex1": "Please {tick} the correct answer in each box.",
+  "ex2": "She {ticked} every topic she had finished revising."
+ },
+ {
+  "w": "label",
+  "pos": "verb",
+  "emoji": "🏷️",
+  "def": "to write names on parts of a picture or object",
+  "hi": "नाम लिखना, चिह्नित करना",
+  "ex1": "Draw a flower and {label} all its parts.",
+  "ex2": "She {labelled} her notebooks with her name and class.",
+  "alt": [
+   "labeled"
+  ]
+ },
+ {
+  "w": "master",
+  "pos": "verb",
+  "emoji": "🥇",
+  "def": "to learn something completely and very well",
+  "hi": "महारत हासिल करना, पूरी तरह सीखना",
+  "ex1": "It takes time to {master} English grammar.",
+  "ex2": "He {mastered} the guitar in just two years."
+ },
+ {
+  "w": "participate",
+  "pos": "verb",
+  "emoji": "🙋",
+  "def": "to take part in an activity or event",
+  "hi": "भाग लेना, हिस्सा लेना",
+  "ex1": "Every student must {participate} in the sports day.",
+  "ex2": "She {participated} in the debate competition last week."
+ },
+ {
+  "w": "refer",
+  "pos": "verb",
+  "emoji": "📚",
+  "def": "to look at a book or notes for information",
+  "hi": "देखना, सहायता लेना",
+  "ex1": "You can {refer} to the dictionary for difficult words.",
+  "ex2": "He {referred} to his notes before answering."
+ },
+ {
+  "w": "compete",
+  "pos": "verb",
+  "emoji": "🏁",
+  "def": "to try to win against others",
+  "hi": "मुक़ाबला करना, होड़ करना",
+  "ex1": "Lakhs of students {compete} for a few medical seats.",
+  "ex2": "Our school {competed} in the inter-school quiz."
+ },
+ {
+  "w": "rehearse",
+  "pos": "verb",
+  "emoji": "🎭",
+  "def": "to practise a play, song or speech before performing it",
+  "hi": "पूर्वाभ्यास करना, अभ्यास करना",
+  "ex1": "We {rehearse} the annual day dance every afternoon.",
+  "ex2": "She {rehearsed} her speech in front of the mirror."
+ },
+ {
+  "w": "syllabus",
+  "pos": "noun",
+  "emoji": "📋",
+  "def": "the list of topics a course or exam will cover",
+  "hi": "पाठ्यक्रम",
+  "ex1": "We have finished half the {syllabus} for the board exams.",
+  "ex2": "The new maths {syllabus} is shorter than before."
+ },
+ {
+  "w": "semester",
+  "pos": "noun",
+  "emoji": "🗓️",
+  "def": "one of two parts of a college year",
+  "hi": "छमाही, सत्र",
+  "ex1": "Our second {semester} exams start in May.",
+  "ex2": "He failed one subject in the first {semester}."
+ },
+ {
+  "w": "scholarship",
+  "pos": "noun",
+  "emoji": "🏅",
+  "def": "money given to a good student to pay for studies",
+  "hi": "छात्रवृत्ति, वज़ीफ़ा",
+  "ex1": "She won a {scholarship} to study engineering in Chennai.",
+  "ex2": "Many poor students depend on a government {scholarship}."
+ },
+ {
+  "w": "chapter",
+  "pos": "noun",
+  "emoji": "📖",
+  "def": "one of the main parts of a book",
+  "hi": "अध्याय, पाठ",
+  "ex1": "Please read the next {chapter} before Monday's class.",
+  "ex2": "This {chapter} on the Mughals is very interesting."
+ },
+ {
+  "w": "summary",
+  "pos": "noun",
+  "emoji": "📝",
+  "def": "a short version giving only the main points",
+  "hi": "सारांश, सार",
+  "ex1": "Write a short {summary} of the story in your notebook.",
+  "ex2": "The teacher gave a quick {summary} of the lesson."
+ },
+ {
+  "w": "diagram",
+  "pos": "noun",
+  "emoji": "📊",
+  "def": "a simple drawing that shows how something works",
+  "hi": "आरेख, रेखाचित्र",
+  "ex1": "Draw a neat {diagram} of the human heart.",
+  "ex2": "This {diagram} shows the parts of a plant."
+ },
+ {
+  "w": "quiz",
+  "pos": "noun",
+  "emoji": "❓",
+  "def": "a short test or a game of questions",
+  "hi": "प्रश्नोत्तरी, छोटी परीक्षा",
+  "ex1": "Our team won the inter-school {quiz} in Lucknow.",
+  "ex2": "We have a short {quiz} every Friday in English class."
+ },
+ {
+  "w": "mark",
+  "pos": "noun",
+  "emoji": "💯",
+  "def": "a number that shows how good your work is",
+  "hi": "अंक",
+  "ex1": "I got full {marks} in the maths test.",
+  "ex2": "What {mark} did you get in the science test?"
+ },
+ {
+  "w": "certificate",
+  "pos": "noun",
+  "emoji": "📜",
+  "def": "an official paper that proves you did something",
+  "hi": "प्रमाणपत्र",
+  "ex1": "Bring your school leaving {certificate} for admission.",
+  "ex2": "She got a {certificate} for winning the essay competition."
+ },
+ {
+  "w": "degree",
+  "pos": "noun",
+  "emoji": "🎓",
+  "def": "what you get after finishing a university course",
+  "hi": "उपाधि",
+  "ex1": "He has a {degree} in computer science.",
+  "ex2": "She is the first in her family to get a college {degree}."
+ },
+ {
+  "w": "uniform",
+  "pos": "noun",
+  "emoji": "👔",
+  "def": "special clothes that all students of a school wear",
+  "hi": "वर्दी, गणवेश",
+  "ex1": "Our school {uniform} is a white shirt and blue trousers.",
+  "ex2": "Don't forget to iron your {uniform} for Monday."
+ },
+ {
+  "w": "timetable",
+  "pos": "noun",
+  "emoji": "🗓️",
+  "def": "a list showing the times of classes, exams or trains",
+  "hi": "समय-सारणी",
+  "ex1": "The exam {timetable} was put up on the notice board.",
+  "ex2": "I made a study {timetable} for the holidays."
+ },
+ {
+  "w": "assignment",
+  "pos": "noun",
+  "emoji": "📄",
+  "def": "a piece of work that a teacher gives students",
+  "hi": "दिया गया काम, गृहकार्य",
+  "ex1": "I have to finish my history {assignment} tonight.",
+  "ex2": "The teacher gave us an {assignment} on pollution."
+ },
+ {
+  "w": "lecture",
+  "pos": "noun",
+  "emoji": "🎙️",
+  "def": "a long talk given to students on a subject",
+  "hi": "व्याख्यान",
+  "ex1": "The physics {lecture} starts at nine sharp.",
+  "ex2": "I missed the morning {lecture} because my bus was late."
+ },
+ {
+  "w": "hostel",
+  "pos": "noun",
+  "emoji": "🏢",
+  "def": "a building where students live and eat",
+  "hi": "छात्रावास",
+  "ex1": "She lives in a girls' {hostel} near the college.",
+  "ex2": "The {hostel} food is not as good as home food."
+ },
+ {
+  "w": "campus",
+  "pos": "noun",
+  "emoji": "🏛️",
+  "def": "the land and buildings of a college or university",
+  "hi": "परिसर",
+  "ex1": "Our college {campus} has a big library and a canteen.",
+  "ex2": "Mobile phones are banned on {campus} during exams."
+ },
+ {
+  "w": "course",
+  "pos": "noun",
+  "emoji": "📚",
+  "def": "a set of classes on a subject",
+  "hi": "पाठ्यक्रम, पढ़ाई",
+  "ex1": "She joined a six-month computer {course}.",
+  "ex2": "Which {course} are you taking after Class 12?"
+ },
+ {
+  "w": "essay",
+  "pos": "noun",
+  "emoji": "✍️",
+  "def": "a short piece of writing on one topic",
+  "hi": "निबंध",
+  "ex1": "Write an {essay} on your favourite festival.",
+  "ex2": "Her {essay} on Diwali won first prize."
+ },
+ {
+  "w": "paragraph",
+  "pos": "noun",
+  "emoji": "📃",
+  "def": "a group of sentences about one idea",
+  "hi": "अनुच्छेद",
+  "ex1": "Read the first {paragraph} and answer the questions.",
+  "ex2": "Each {paragraph} should start on a new line."
+ },
+ {
+  "w": "grammar",
+  "pos": "noun",
+  "emoji": "📗",
+  "def": "the rules for putting words together in a language",
+  "hi": "व्याकरण",
+  "ex1": "English {grammar} becomes easier with daily practice.",
+  "ex2": "My {grammar} book has many useful exercises."
+ },
+ {
+  "w": "vocabulary",
+  "pos": "noun",
+  "emoji": "🔤",
+  "def": "all the words that a person knows or uses",
+  "hi": "शब्दावली, शब्द भंडार",
+  "ex1": "Reading newspapers helps you build your {vocabulary}.",
+  "ex2": "His English {vocabulary} grew quickly after he joined college."
+ },
+ {
+  "w": "topic",
+  "pos": "noun",
+  "emoji": "💡",
+  "def": "the subject that you talk or write about",
+  "hi": "विषय",
+  "ex1": "Choose a {topic} for your science project.",
+  "ex2": "Today's {topic} in class is climate change."
+ },
+ {
+  "w": "margin",
+  "pos": "noun",
+  "emoji": "📐",
+  "def": "the empty space at the side of a page",
+  "hi": "हाशिया",
+  "ex1": "Leave a {margin} on the left side of each page.",
+  "ex2": "The teacher wrote comments in the {margin}."
+ },
+ {
+  "w": "textbook",
+  "pos": "noun",
+  "emoji": "📕",
+  "def": "a book used for studying a subject",
+  "hi": "पाठ्यपुस्तक",
+  "ex1": "Open your science {textbook} to page forty.",
+  "ex2": "I bought a second-hand {textbook} for half the price."
+ },
+ {
+  "w": "result",
+  "pos": "noun",
+  "emoji": "📈",
+  "def": "the official marks or grade you get in an exam",
+  "hi": "परिणाम, नतीजा",
+  "ex1": "The board exam {results} will come out next week.",
+  "ex2": "Everyone at home was happy with her {result}."
+ },
+ {
+  "w": "rank",
+  "pos": "noun",
+  "emoji": "🥇",
+  "def": "your position compared to others in an exam",
+  "hi": "स्थान, दर्जा",
+  "ex1": "She got the first {rank} in the state.",
+  "ex2": "His {rank} in the entrance test was very good."
+ },
+ {
+  "w": "percentage",
+  "pos": "noun",
+  "emoji": "📊",
+  "def": "an amount shown as a part of one hundred",
+  "hi": "प्रतिशत",
+  "ex1": "What {percentage} did you get in Class 10?",
+  "ex2": "Good colleges ask for a high {percentage} for admission."
+ },
+ {
+  "w": "fee",
+  "pos": "noun",
+  "emoji": "💰",
+  "def": "money you pay to a school or for a service",
+  "hi": "शुल्क, फ़ीस",
+  "ex1": "The college {fees} went up again this year.",
+  "ex2": "There is no {fee} for the library card."
+ },
+ {
+  "w": "tuition",
+  "pos": "noun",
+  "emoji": "👨‍🏫",
+  "def": "private extra classes for one student or a small group",
+  "hi": "निजी कक्षा, अतिरिक्त पढ़ाई",
+  "ex1": "I go to maths {tuition} after school every day.",
+  "ex2": "Her {tuition} teacher lives in the next lane."
+ },
+ {
+  "w": "punctuation",
+  "pos": "noun",
+  "emoji": "❗",
+  "def": "marks like commas and full stops used in writing",
+  "hi": "विराम चिह्न",
+  "ex1": "Check your {punctuation} before you hand in the essay.",
+  "ex2": "Good {punctuation} makes your writing easy to read."
+ },
+ {
+  "w": "formula",
+  "pos": "noun",
+  "emoji": "🧪",
+  "def": "a rule in maths or science written with symbols",
+  "hi": "सूत्र",
+  "ex1": "Learn the {formula} for the area of a circle.",
+  "ex2": "I wrote the wrong {formula} in the exam."
+ },
+ {
+  "w": "fraction",
+  "pos": "noun",
+  "emoji": "🍕",
+  "def": "a part of a whole number, like a half",
+  "hi": "भिन्न",
+  "ex1": "Write three quarters as a {fraction}.",
+  "ex2": "Children learn {fractions} by cutting a roti into pieces."
+ },
+ {
+  "w": "password",
+  "pos": "noun",
+  "emoji": "🔑",
+  "def": "a secret word you use to open an account",
+  "hi": "गुप्त शब्द, कूटशब्द",
+  "ex1": "Never share your {password} with your friends.",
+  "ex2": "Change your {password} if someone else knows it."
+ },
+ {
+  "w": "website",
+  "pos": "noun",
+  "emoji": "🌐",
+  "def": "a set of pages on the internet",
+  "hi": "इंटरनेट पन्ना, जालस्थल",
+  "ex1": "Check the college {website} for the admission dates.",
+  "ex2": "This {website} has free practice tests for students."
+ },
+ {
+  "w": "keyboard",
+  "pos": "noun",
+  "emoji": "⌨️",
+  "def": "the set of keys you press to write on a computer",
+  "hi": "कुंजीपटल",
+  "ex1": "The {keyboard} in the computer lab is very old.",
+  "ex2": "She learned to use a Hindi {keyboard} on her phone."
+ },
+ {
+  "w": "literature",
+  "pos": "noun",
+  "emoji": "📚",
+  "def": "stories, poems and plays, studied as a subject",
+  "hi": "साहित्य",
+  "ex1": "She wants to study English {literature} at college.",
+  "ex2": "Hindi {literature} has many great poets."
+ },
+ {
+  "w": "discipline",
+  "pos": "noun",
+  "emoji": "📏",
+  "def": "following rules and controlling the way you act",
+  "hi": "अनुशासन",
+  "ex1": "Our principal is very serious about {discipline}.",
+  "ex2": "Good {discipline} helps you study every day."
+ },
+ {
+  "w": "heading",
+  "pos": "noun",
+  "emoji": "🔠",
+  "def": "the title written at the top of a page or section",
+  "hi": "शीर्षक",
+  "ex1": "Write the date and {heading} at the top.",
+  "ex2": "Draw a line under each {heading} with a ruler."
+ },
+ {
+  "w": "sum",
+  "pos": "noun",
+  "emoji": "➕",
+  "def": "a simple maths problem with numbers",
+  "hi": "सवाल, हिसाब",
+  "ex1": "Our teacher gave us ten {sums} for homework.",
+  "ex2": "I got only the last {sum} wrong."
+ },
+ {
+  "w": "graph",
+  "pos": "noun",
+  "emoji": "📈",
+  "def": "a drawing that shows how numbers change",
+  "hi": "आलेख",
+  "ex1": "Draw a {graph} of the rainfall for each month.",
+  "ex2": "The {graph} shows that our marks went up this year."
+ },
+ {
+  "w": "stationery",
+  "pos": "noun",
+  "emoji": "✏️",
+  "def": "pens, pencils, paper and other things for writing",
+  "hi": "लेखन सामग्री",
+  "ex1": "I bought new {stationery} before the exams.",
+  "ex2": "The {stationery} shop near school opens at seven."
+ },
+ {
+  "w": "absent",
+  "pos": "adjective",
+  "emoji": "🚫",
+  "def": "not at school, class or work when you should be",
+  "hi": "ग़ैरहाज़िर, अनुपस्थित",
+  "ex1": "Five students were {absent} because of the heavy rain.",
+  "ex2": "Why were you {absent} from class yesterday, Rohan?"
+ },
+ {
+  "w": "punctual",
+  "pos": "adjective",
+  "emoji": "⏰",
+  "def": "arriving at the right time, not late",
+  "hi": "समय का पाबंद",
+  "ex1": "Our maths teacher is always {punctual}.",
+  "ex2": "Try to be {punctual}, the gate closes at eight."
+ },
+ {
+  "w": "compulsory",
+  "pos": "adjective",
+  "emoji": "📌",
+  "def": "that you must do because of a rule",
+  "hi": "अनिवार्य, ज़रूरी",
+  "ex1": "English is a {compulsory} subject in Class 11.",
+  "ex2": "Wearing the ID card is {compulsory} on campus."
+ },
+ {
+  "w": "optional",
+  "pos": "adjective",
+  "emoji": "🔀",
+  "def": "that you can choose to do or not do",
+  "hi": "वैकल्पिक, ऐच्छिक",
+  "ex1": "Music is an {optional} subject at our school.",
+  "ex2": "The last question in the paper is {optional}."
+ },
+ {
+  "w": "correct",
+  "pos": "adjective",
+  "emoji": "✅",
+  "def": "right, with no mistakes",
+  "hi": "सही, ठीक",
+  "ex1": "Tick the {correct} answer from the four options.",
+  "ex2": "Please check if my spelling is {correct}."
+ },
+ {
+  "w": "online",
+  "pos": "adjective",
+  "emoji": "💻",
+  "def": "connected to or using the internet",
+  "hi": "इंटरनेट पर, इंटरनेट से जुड़ा",
+  "ex1": "We had {online} classes during the lockdown.",
+  "ex2": "This {online} course is free for students."
+ },
+ {
+  "w": "digital",
+  "pos": "adjective",
+  "emoji": "📱",
+  "def": "using computers or electronic technology",
+  "hi": "इलेक्ट्रॉनिक, कंप्यूटर से जुड़ा",
+  "ex1": "Many schools now use {digital} boards in classrooms.",
+  "ex2": "The library has a {digital} copy of every textbook."
+ },
+ {
+  "w": "neat",
+  "pos": "adjective",
+  "emoji": "✨",
+  "def": "tidy, clean and carefully done",
+  "hi": "साफ़-सुथरा",
+  "ex1": "Her handwriting is very {neat} and easy to read.",
+  "ex2": "Keep your notebooks {neat} for the inspection."
+ },
+ {
+  "w": "blank",
+  "pos": "adjective",
+  "emoji": "⬜",
+  "def": "empty, with nothing written on it",
+  "hi": "ख़ाली, कोरा",
+  "ex1": "Don't leave any answer {blank} in the exam.",
+  "ex2": "He stared at the {blank} page for ten minutes."
+ },
+ {
+  "w": "previous",
+  "pos": "adjective",
+  "emoji": "⏮️",
+  "def": "happening or coming before this one",
+  "hi": "पिछला, पहले का",
+  "ex1": "Solve the {previous} years' question papers for practice.",
+  "ex2": "I liked our {previous} class teacher much more."
+ },
+ {
+  "w": "annual",
+  "pos": "adjective",
+  "emoji": "📅",
+  "def": "happening once every year",
+  "hi": "वार्षिक, सालाना",
+  "ex1": "Our school's {annual} function is in December.",
+  "ex2": "The {annual} exams begin in March."
+ },
+ {
+  "w": "advanced",
+  "pos": "adjective",
+  "emoji": "🚀",
+  "def": "at a high or difficult level",
+  "hi": "उन्नत, ऊँचे स्तर का",
+  "ex1": "He joined an {advanced} English class last month.",
+  "ex2": "This book is too {advanced} for Class 6 students."
+ },
+ {
+  "w": "primary",
+  "pos": "adjective",
+  "emoji": "🧒",
+  "def": "for young children, usually aged five to eleven",
+  "hi": "प्राथमिक",
+  "ex1": "My mother teaches at a {primary} school.",
+  "ex2": "She went to a government {primary} school in her village."
+ },
+ {
+  "w": "secondary",
+  "pos": "adjective",
+  "emoji": "🏫",
+  "def": "for students aged about eleven to sixteen",
+  "hi": "माध्यमिक",
+  "ex1": "He finished his {secondary} education in Patna.",
+  "ex2": "The {secondary} classes are on the first floor."
+ },
+ {
+  "w": "senior",
+  "pos": "adjective",
+  "emoji": "🧑‍🎓",
+  "def": "older or in a higher class than others",
+  "hi": "वरिष्ठ, बड़ा",
+  "ex1": "The {senior} students helped us on the first day.",
+  "ex2": "She is two years {senior} to me in college."
+ },
+ {
+  "w": "junior",
+  "pos": "adjective",
+  "emoji": "👦",
+  "def": "younger or in a lower class than others",
+  "hi": "कनिष्ठ, छोटा",
+  "ex1": "The {junior} classes go home at noon.",
+  "ex2": "He is one year {junior} to me at school."
+ },
+ {
+  "w": "practical",
+  "pos": "adjective",
+  "emoji": "🔬",
+  "def": "involving doing things, not just reading about them",
+  "hi": "प्रायोगिक, व्यावहारिक",
+  "ex1": "We have a chemistry {practical} exam tomorrow.",
+  "ex2": "This course gives {practical} training in computers."
+ },
+ {
+  "w": "eligible",
+  "pos": "adjective",
+  "emoji": "🎟️",
+  "def": "allowed to do or get something because of rules",
+  "hi": "पात्र, योग्य",
+  "ex1": "You are {eligible} for the scholarship if you score above eighty-five.",
+  "ex2": "Only students above eighteen are {eligible} to vote."
+ },
+ {
+  "w": "detailed",
+  "pos": "adjective",
+  "emoji": "🔎",
+  "def": "giving many facts and small points",
+  "hi": "विस्तृत, ब्योरेवार",
+  "ex1": "Write a {detailed} answer for the ten-mark question.",
+  "ex2": "The teacher gave us {detailed} notes on the chapter."
+ },
+ {
+  "w": "fluent",
+  "pos": "adjective",
+  "emoji": "🗨️",
+  "def": "able to speak a language easily and well",
+  "hi": "धाराप्रवाह",
+  "ex1": "She is {fluent} in English, Hindi and Tamil.",
+  "ex2": "Daily practice will make you {fluent} in a year."
+ },
+ {
+  "w": "literate",
+  "pos": "adjective",
+  "emoji": "📖",
+  "def": "able to read and write",
+  "hi": "साक्षर, पढ़ा-लिखा",
+  "ex1": "Almost everyone in our village is now {literate}.",
+  "ex2": "My grandmother became {literate} at the age of sixty."
+ },
+ {
+  "w": "oral",
+  "pos": "adjective",
+  "emoji": "🗣️",
+  "def": "spoken, not written",
+  "hi": "मौखिक",
+  "ex1": "We have an {oral} test in Hindi on Monday.",
+  "ex2": "The {oral} exam is called a viva in college."
+ },
+ {
+  "w": "extra",
+  "pos": "adjective",
+  "emoji": "➕",
+  "def": "more than usual or needed",
+  "hi": "अतिरिक्त, ज़्यादा",
+  "ex1": "Our teacher takes {extra} classes before the boards.",
+  "ex2": "Carry an {extra} pen to the exam hall."
+ },
+ {
+  "w": "strict",
+  "pos": "adjective",
+  "emoji": "😠",
+  "def": "making sure that rules are always obeyed",
+  "hi": "सख़्त, कड़ा",
+  "ex1": "Our principal is very {strict} about uniforms.",
+  "ex2": "My father is {strict} about my study time."
+ },
+ {
+  "w": "average",
+  "pos": "adjective",
+  "emoji": "⚖️",
+  "def": "ordinary; not very good and not very bad",
+  "hi": "औसत, सामान्य",
+  "ex1": "He was an {average} student but a great cricketer.",
+  "ex2": "My marks were only {average} this term."
+ },
+ {
+  "w": "outstanding",
+  "pos": "adjective",
+  "emoji": "🌟",
+  "def": "extremely good",
+  "hi": "शानदार, उत्कृष्ट",
+  "ex1": "She got an {outstanding} result in the board exams.",
+  "ex2": "His project on solar energy was {outstanding}."
+ },
+ {
+  "w": "final",
+  "pos": "adjective",
+  "emoji": "🏁",
+  "def": "coming at the end; last",
+  "hi": "अंतिम, आख़िरी",
+  "ex1": "Our {final} exams start next Monday.",
+  "ex2": "This is your {final} chance to submit the form."
+ },
+ {
+  "w": "weekly",
+  "pos": "adjective",
+  "emoji": "📆",
+  "def": "happening once every seven days",
+  "hi": "साप्ताहिक",
+  "ex1": "We have a {weekly} test every Saturday.",
+  "ex2": "The {weekly} timetable is on the notice board."
+ },
+ {
+  "w": "attentive",
+  "pos": "adjective",
+  "emoji": "👀",
+  "def": "listening or watching carefully",
+  "hi": "ध्यान देने वाला, सजग",
+  "ex1": "Be {attentive} when the teacher is solving a sum.",
+  "ex2": "The students were very {attentive} during the lecture."
+ },
+ {
+  "w": "aloud",
+  "pos": "adverb",
+  "emoji": "🔊",
+  "def": "in a voice that other people can hear",
+  "hi": "ज़ोर से, बोलकर",
+  "ex1": "Please read the poem {aloud} to the class.",
+  "ex2": "Ravi reads his notes {aloud} to remember them."
+ },
+ {
+  "w": "thoroughly",
+  "pos": "adverb",
+  "emoji": "🔍",
+  "def": "completely and carefully, looking at every detail",
+  "hi": "अच्छी तरह, पूरी तरह से",
+  "ex1": "Read the question paper {thoroughly} before you start.",
+  "ex2": "She revised the whole syllabus {thoroughly}."
+ },
+ {
+  "w": "properly",
+  "pos": "adverb",
+  "emoji": "👍",
+  "def": "in the right or correct way",
+  "hi": "ठीक से, सही ढंग से",
+  "ex1": "Hold your pen {properly} when you write.",
+  "ex2": "I didn't sleep {properly} the night before the exam."
+ },
+ {
+  "w": "regularly",
+  "pos": "adverb",
+  "emoji": "🔁",
+  "def": "often, at the same times each day or week",
+  "hi": "नियमित रूप से",
+  "ex1": "Students who study {regularly} don't fear exams.",
+  "ex2": "She goes to the library {regularly} after class."
+ },
+ {
+  "w": "seriously",
+  "pos": "adverb",
+  "emoji": "🧐",
+  "def": "in a careful way, thinking it is important",
+  "hi": "गंभीरता से",
+  "ex1": "Start taking your studies {seriously} from Class 9.",
+  "ex2": "He never took the mock tests {seriously}."
+ }
+]

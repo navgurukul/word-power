@@ -1,0 +1,276 @@
+[
+ {
+  "w": "achieve",
+  "pos": "verb",
+  "emoji": "🏆",
+  "def": "to succeed in doing something after hard work",
+  "hi": "हासिल करना",
+  "ex1": "You can {achieve} your goals with practice.",
+  "ex2": "She {achieved} first rank in her class."
+ },
+ {
+  "w": "attend",
+  "pos": "verb",
+  "emoji": "🏫",
+  "def": "to go to an event, class, or place",
+  "hi": "उपस्थित होना, भाग लेना",
+  "ex1": "I {attend} classes every morning.",
+  "ex2": "Many people {attended} the meeting."
+ },
+ {
+  "w": "complete",
+  "pos": "verb",
+  "emoji": "✔️",
+  "def": "to finish",
+  "hi": "पूरा करना",
+  "ex1": "Please {complete} the form.",
+  "ex2": "He {completed} the project on time."
+ },
+ {
+  "w": "manage",
+  "pos": "verb",
+  "emoji": "🗂️",
+  "def": "to control something, or succeed in doing something difficult",
+  "hi": "संभालना",
+  "ex1": "She {manages} a team of ten people.",
+  "ex2": "I {managed} to finish before the bell."
+ },
+ {
+  "w": "solve",
+  "pos": "verb",
+  "emoji": "🧩",
+  "def": "to find the answer to a problem",
+  "hi": "हल करना",
+  "ex1": "Can you {solve} this puzzle?",
+  "ex2": "We {solved} the problem together."
+ },
+ {
+  "w": "practise",
+  "pos": "verb",
+  "emoji": "🎯",
+  "def": "to do something again and again to get better",
+  "hi": "अभ्यास करना",
+  "ex1": "I {practise} speaking English every day.",
+  "ex2": "She {practised} the song for weeks.",
+  "alt": [
+   "practice",
+   "practiced"
+  ]
+ },
+ {
+  "w": "apply",
+  "pos": "verb",
+  "emoji": "📝",
+  "def": "to formally ask for a job, a place, or something else, usually in writing",
+  "hi": "आवेदन करना",
+  "ex1": "I want to {apply} for this job.",
+  "ex2": "She {applied} to three colleges."
+ },
+ {
+  "w": "deadline",
+  "pos": "noun",
+  "emoji": "⏳",
+  "def": "the time by which something must be done",
+  "hi": "अंतिम तिथि, समय-सीमा",
+  "ex1": "The {deadline} for the project is Friday.",
+  "ex2": "We worked late to meet the {deadline}."
+ },
+ {
+  "w": "skill",
+  "pos": "noun",
+  "emoji": "🛠️",
+  "def": "the ability to do something well",
+  "hi": "कौशल, हुनर",
+  "ex1": "Typing is a useful {skill}.",
+  "ex2": "She is learning new {skills} at work."
+ },
+ {
+  "w": "goal",
+  "pos": "noun",
+  "emoji": "🥅",
+  "def": "something you want to achieve",
+  "hi": "लक्ष्य",
+  "ex1": "My {goal} is to become a developer.",
+  "ex2": "Write down your {goals} for this year."
+ },
+ {
+  "w": "effort",
+  "pos": "noun",
+  "emoji": "💪",
+  "def": "hard work to do something",
+  "hi": "मेहनत, प्रयास",
+  "ex1": "Learning a language takes {effort}.",
+  "ex2": "Thank you for your {effort}."
+ },
+ {
+  "w": "confident",
+  "pos": "adjective",
+  "emoji": "😎",
+  "def": "sure about your own abilities",
+  "hi": "आत्मविश्वासी",
+  "ex1": "She feels {confident} speaking English now.",
+  "ex2": "Be {confident} in the interview."
+ },
+ {
+  "w": "responsible",
+  "pos": "adjective",
+  "emoji": "🧭",
+  "def": "having the duty to take care of something",
+  "hi": "ज़िम्मेदार",
+  "ex1": "Who is {responsible} for this task?",
+  "ex2": "He is a very {responsible} student."
+ },
+ {
+  "w": "experience",
+  "pos": "noun",
+  "emoji": "🧗",
+  "def": "skill you get from doing something; something that happens to you",
+  "hi": "अनुभव",
+  "ex1": "Do you have any work {experience}?",
+  "ex2": "The trip was a wonderful {experience}."
+ },
+ {
+  "w": "opportunity",
+  "pos": "noun",
+  "emoji": "🚪",
+  "def": "a chance to do something",
+  "hi": "अवसर, मौका",
+  "ex1": "This job is a great {opportunity}.",
+  "ex2": "Don't miss this {opportunity}."
+ },
+ {
+  "w": "interview",
+  "pos": "noun",
+  "emoji": "🎤",
+  "def": "a meeting where someone asks you questions, for example for a job",
+  "hi": "साक्षात्कार, इंटरव्यू",
+  "ex1": "I have a job {interview} tomorrow.",
+  "ex2": "She did well in the {interview}."
+ },
+ {
+  "w": "colleague",
+  "pos": "noun",
+  "emoji": "🧑‍💼",
+  "def": "a person you work with",
+  "hi": "सहकर्मी",
+  "ex1": "My {colleague} helped me with the report.",
+  "ex2": "I had lunch with my {colleagues}."
+ },
+ {
+  "w": "schedule",
+  "pos": "noun",
+  "emoji": "📅",
+  "def": "a plan of when things will happen",
+  "hi": "समय-सारणी",
+  "ex1": "What is your {schedule} for today?",
+  "ex2": "The train is running on {schedule}."
+ },
+ {
+  "w": "focus",
+  "pos": "verb",
+  "emoji": "🔍",
+  "def": "to give all your attention to something",
+  "hi": "ध्यान केंद्रित करना",
+  "ex1": "Turn off your phone and {focus} on your work.",
+  "ex2": "I can't {focus} when it is noisy."
+ },
+ {
+  "w": "suggest",
+  "pos": "verb",
+  "emoji": "💬",
+  "def": "to give an idea for others to think about",
+  "hi": "सुझाव देना",
+  "ex1": "I {suggest} we start early.",
+  "ex2": "She {suggested} a good book."
+ },
+ {
+  "w": "discuss",
+  "pos": "verb",
+  "emoji": "👥",
+  "def": "to talk about something with other people",
+  "hi": "चर्चा करना",
+  "ex1": "Let's {discuss} this after class.",
+  "ex2": "We {discussed} the plan for an hour."
+ },
+ {
+  "w": "request",
+  "pos": "verb",
+  "emoji": "🙏",
+  "def": "to politely ask for something",
+  "hi": "अनुरोध करना",
+  "ex1": "You can {request} a new ID card online.",
+  "ex2": "They {requested} more time."
+ },
+ {
+  "w": "deliver",
+  "pos": "verb",
+  "emoji": "📦",
+  "def": "to take something to a person or place",
+  "hi": "पहुँचाना",
+  "ex1": "The shop will {deliver} the order today.",
+  "ex2": "He {delivers} newspapers every morning."
+ },
+ {
+  "w": "knowledge",
+  "pos": "noun",
+  "emoji": "📖",
+  "def": "the information and understanding you have",
+  "hi": "ज्ञान",
+  "ex1": "She has good {knowledge} of computers.",
+  "ex2": "Books increase your {knowledge}."
+ },
+ {
+  "w": "instructions",
+  "pos": "noun",
+  "emoji": "📋",
+  "def": "information that tells you how to do something",
+  "hi": "निर्देश",
+  "ex1": "Read the {instructions} carefully.",
+  "ex2": "Follow the teacher's {instructions}."
+ },
+ {
+  "w": "salary",
+  "pos": "noun",
+  "emoji": "💵",
+  "def": "money you get every month for your job",
+  "hi": "वेतन, तनख़्वाह",
+  "ex1": "Her {salary} is paid on the first of the month.",
+  "ex2": "He wants a higher {salary}."
+ },
+ {
+  "w": "earn",
+  "pos": "verb",
+  "emoji": "🪙",
+  "def": "to get money for work you do",
+  "hi": "कमाना",
+  "ex1": "She {earns} money by teaching.",
+  "ex2": "How much do you {earn}?"
+ },
+ {
+  "w": "support",
+  "pos": "verb",
+  "emoji": "🤲",
+  "def": "to help and encourage someone",
+  "hi": "सहायता करना, साथ देना",
+  "ex1": "My family {supports} my dreams.",
+  "ex2": "Good friends {support} each other."
+ },
+ {
+  "w": "progress",
+  "pos": "noun",
+  "emoji": "🌱",
+  "def": "movement toward a goal; getting better",
+  "hi": "प्रगति",
+  "ex1": "I am happy with my {progress}.",
+  "ex2": "She is making good {progress} in maths."
+ },
+ {
+  "w": "challenge",
+  "pos": "noun",
+  "emoji": "⛰️",
+  "def": "something difficult that tests your ability",
+  "hi": "चुनौती",
+  "ex1": "Speaking in public is a big {challenge} for me.",
+  "ex2": "I like a good {challenge}."
+ }
+]

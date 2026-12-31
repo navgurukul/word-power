@@ -1,0 +1,276 @@
+[
+ {
+  "w": "analyse",
+  "pos": "verb",
+  "emoji": "🔬",
+  "def": "to study something closely to understand it",
+  "hi": "विश्लेषण करना",
+  "ex1": "Scientists {analyse} the data.",
+  "ex2": "We {analysed} the poem in class.",
+  "alt": [
+   "analyze",
+   "analyzed"
+  ]
+ },
+ {
+  "w": "benefit",
+  "pos": "noun",
+  "emoji": "➕",
+  "def": "a good effect or advantage",
+  "hi": "लाभ, फ़ायदा",
+  "ex1": "Exercise has many {benefits}.",
+  "ex2": "The new rule is for your {benefit}."
+ },
+ {
+  "w": "consequence",
+  "pos": "noun",
+  "emoji": "🌊",
+  "def": "a result of an action, often a bad one",
+  "hi": "परिणाम, नतीजा",
+  "ex1": "Every action has a {consequence}.",
+  "ex2": "He did not think about the {consequences}."
+ },
+ {
+  "w": "evidence",
+  "pos": "noun",
+  "emoji": "🧾",
+  "def": "facts that show something is true",
+  "hi": "सबूत, प्रमाण",
+  "ex1": "Is there any {evidence} for this claim?",
+  "ex2": "The police found new {evidence}."
+ },
+ {
+  "w": "significant",
+  "pos": "adjective",
+  "emoji": "❗",
+  "def": "important, or large enough to be noticed",
+  "hi": "महत्वपूर्ण, उल्लेखनीय",
+  "ex1": "There is a {significant} change in prices.",
+  "ex2": "This was a {significant} moment in history."
+ },
+ {
+  "w": "approach",
+  "pos": "noun",
+  "emoji": "🛤️",
+  "def": "a way of dealing with something",
+  "hi": "तरीका, दृष्टिकोण",
+  "ex1": "We need a new {approach} to this problem.",
+  "ex2": "Her {approach} to teaching is fun."
+ },
+ {
+  "w": "assume",
+  "pos": "verb",
+  "emoji": "🤷",
+  "def": "to think something is true without proof",
+  "hi": "मान लेना",
+  "ex1": "Don't {assume} you know the answer.",
+  "ex2": "I {assumed} the shop was open."
+ },
+ {
+  "w": "estimate",
+  "pos": "verb",
+  "emoji": "📏",
+  "def": "to guess an amount, size, or cost",
+  "hi": "अनुमान लगाना",
+  "ex1": "Can you {estimate} the cost?",
+  "ex2": "They {estimated} the trip would take two hours."
+ },
+ {
+  "w": "factor",
+  "pos": "noun",
+  "emoji": "🧮",
+  "def": "one of the things that causes a result",
+  "hi": "कारक",
+  "ex1": "Price is an important {factor} when buying a phone.",
+  "ex2": "Many {factors} affect our health."
+ },
+ {
+  "w": "identify",
+  "pos": "verb",
+  "emoji": "🆔",
+  "def": "to recognise and name someone or something",
+  "hi": "पहचानना",
+  "ex1": "Can you {identify} the main idea?",
+  "ex2": "She {identified} the bird by its song."
+ },
+ {
+  "w": "require",
+  "pos": "verb",
+  "emoji": "📌",
+  "def": "to need",
+  "hi": "ज़रूरी होना, आवश्यकता होना",
+  "ex1": "This job {requires} good English.",
+  "ex2": "All students are {required} to wear ID cards."
+ },
+ {
+  "w": "maintain",
+  "pos": "verb",
+  "emoji": "🔧",
+  "def": "to keep something in good condition or at the same level",
+  "hi": "बनाए रखना",
+  "ex1": "It is hard to {maintain} a garden.",
+  "ex2": "Try to {maintain} a healthy weight."
+ },
+ {
+  "w": "obvious",
+  "pos": "adjective",
+  "emoji": "👁️",
+  "def": "easy to see or understand",
+  "hi": "स्पष्ट, ज़ाहिर",
+  "ex1": "The answer was {obvious}.",
+  "ex2": "It is {obvious} that she is tired."
+ },
+ {
+  "w": "purpose",
+  "pos": "noun",
+  "emoji": "🎯",
+  "def": "the reason why something is done",
+  "hi": "उद्देश्य, मक़सद",
+  "ex1": "What is the {purpose} of your visit?",
+  "ex2": "She has a clear {purpose} in life."
+ },
+ {
+  "w": "rely",
+  "pos": "verb",
+  "emoji": "🫂",
+  "def": "to depend on someone or something",
+  "hi": "भरोसा करना, निर्भर होना",
+  "ex1": "You can {rely} on me.",
+  "ex2": "Farmers {rely} on the rain."
+ },
+ {
+  "w": "distribute",
+  "pos": "verb",
+  "emoji": "📤",
+  "def": "to give things to many people",
+  "hi": "बाँटना, वितरित करना",
+  "ex1": "Volunteers {distributed} food to families.",
+  "ex2": "The teacher will {distribute} the papers."
+ },
+ {
+  "w": "contribute",
+  "pos": "verb",
+  "emoji": "🧱",
+  "def": "to give something to help reach a shared goal",
+  "hi": "योगदान देना",
+  "ex1": "Everyone {contributed} to the project.",
+  "ex2": "How can I {contribute}?"
+ },
+ {
+  "w": "aware",
+  "pos": "adjective",
+  "emoji": "💡",
+  "def": "knowing about something",
+  "hi": "जागरूक, अवगत",
+  "ex1": "Are you {aware} of the new rule?",
+  "ex2": "I was not {aware} of the problem."
+ },
+ {
+  "w": "accurate",
+  "pos": "adjective",
+  "emoji": "🎯",
+  "def": "correct and exact",
+  "hi": "सटीक, सही",
+  "ex1": "Make sure your answers are {accurate}.",
+  "ex2": "The weather report was {accurate}."
+ },
+ {
+  "w": "available",
+  "pos": "adjective",
+  "emoji": "🟢",
+  "def": "ready to be used or got",
+  "hi": "उपलब्ध",
+  "ex1": "Is this book {available} in Hindi?",
+  "ex2": "The doctor is not {available} today."
+ },
+ {
+  "w": "essential",
+  "pos": "adjective",
+  "emoji": "🔑",
+  "def": "very important and necessary",
+  "hi": "आवश्यक, अनिवार्य",
+  "ex1": "Water is {essential} for life.",
+  "ex2": "Practice is {essential} for learning."
+ },
+ {
+  "w": "efficient",
+  "pos": "adjective",
+  "emoji": "⚡",
+  "def": "working well without wasting time or energy",
+  "hi": "कुशल",
+  "ex1": "This is an {efficient} way to study.",
+  "ex2": "LED bulbs are more {efficient}."
+ },
+ {
+  "w": "temporary",
+  "pos": "adjective",
+  "emoji": "⌛",
+  "def": "lasting for a short time only",
+  "hi": "अस्थायी",
+  "ex1": "This is only a {temporary} job.",
+  "ex2": "The pain was {temporary}."
+ },
+ {
+  "w": "permanent",
+  "pos": "adjective",
+  "emoji": "🪨",
+  "def": "lasting for a very long time or forever",
+  "hi": "स्थायी",
+  "ex1": "She found a {permanent} home for the cat.",
+  "ex2": "Is this a {permanent} change?"
+ },
+ {
+  "w": "reduce",
+  "pos": "verb",
+  "emoji": "📉",
+  "def": "to make something smaller or less",
+  "hi": "कम करना",
+  "ex1": "We must {reduce} plastic waste.",
+  "ex2": "The shop {reduced} its prices."
+ },
+ {
+  "w": "increase",
+  "pos": "verb",
+  "emoji": "🔺",
+  "def": "to become or make something larger",
+  "hi": "बढ़ाना, बढ़ना",
+  "ex1": "Prices {increase} every year.",
+  "ex2": "Reading {increased} my vocabulary."
+ },
+ {
+  "w": "influence",
+  "pos": "noun",
+  "emoji": "🧲",
+  "def": "the power to change how someone thinks or acts",
+  "hi": "प्रभाव",
+  "ex1": "My mother has a big {influence} on me.",
+  "ex2": "Friends can have a strong {influence} on your choices."
+ },
+ {
+  "w": "environment",
+  "pos": "noun",
+  "emoji": "🌍",
+  "def": "the natural world around us",
+  "hi": "पर्यावरण",
+  "ex1": "We should protect the {environment}.",
+  "ex2": "Plastic harms the {environment}."
+ },
+ {
+  "w": "community",
+  "pos": "noun",
+  "emoji": "🏡",
+  "def": "a group of people who live in one place or share something",
+  "hi": "समुदाय",
+  "ex1": "Our {community} built a new library.",
+  "ex2": "She works for the local {community}."
+ },
+ {
+  "w": "resource",
+  "pos": "noun",
+  "emoji": "🧰",
+  "def": "something useful that you can use",
+  "hi": "संसाधन",
+  "ex1": "Water is a precious {resource}.",
+  "ex2": "The internet is a great learning {resource}."
+ }
+]

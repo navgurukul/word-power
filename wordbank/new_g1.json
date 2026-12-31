@@ -1,0 +1,1133 @@
+[
+ {
+  "w": "boil",
+  "pos": "verb",
+  "emoji": "♨️",
+  "def": "to heat a liquid until it bubbles",
+  "hi": "उबालना",
+  "ex1": "Please {boil} the milk before you make tea.",
+  "ex2": "Mummy {boiled} potatoes for the aloo paratha."
+ },
+ {
+  "w": "fry",
+  "pos": "verb",
+  "emoji": "🍳",
+  "def": "to cook food in hot oil",
+  "hi": "तलना",
+  "ex1": "My grandmother likes to {fry} pakoras when it rains.",
+  "ex2": "Don't {fry} the onions for too long."
+ },
+ {
+  "w": "sweep",
+  "pos": "verb",
+  "emoji": "🧹",
+  "def": "to clean the floor with a brush",
+  "hi": "झाड़ू लगाना",
+  "ex1": "I {sweep} the courtyard every morning before school.",
+  "ex2": "Can you {sweep} the balcony before the guests arrive?"
+ },
+ {
+  "w": "recover",
+  "pos": "verb",
+  "emoji": "💪",
+  "def": "to become well again after an illness or injury",
+  "hi": "ठीक होना, स्वस्थ होना",
+  "ex1": "It took my father two weeks to {recover} from dengue.",
+  "ex2": "She has fully {recovered} and is back at college."
+ },
+ {
+  "w": "swallow",
+  "pos": "verb",
+  "emoji": "💊",
+  "def": "to make food or drink go down your throat",
+  "hi": "निगलना",
+  "ex1": "My little brother cannot {swallow} big tablets.",
+  "ex2": "Chew your food properly before you {swallow} it."
+ },
+ {
+  "w": "sneeze",
+  "pos": "verb",
+  "emoji": "🤧",
+  "def": "to blow air suddenly out of your nose",
+  "hi": "छींकना",
+  "ex1": "Dust always makes me {sneeze} when I clean my room.",
+  "ex2": "He {sneezed} three times during the class test."
+ },
+ {
+  "w": "cough",
+  "pos": "verb",
+  "emoji": "😷",
+  "def": "to push air out of your throat with a sudden noise",
+  "hi": "खाँसना",
+  "ex1": "Please cover your mouth when you {cough} on the bus.",
+  "ex2": "Dadaji {coughed} all night because of the cold."
+ },
+ {
+  "w": "chop",
+  "pos": "verb",
+  "emoji": "🔪",
+  "def": "to cut something into small pieces with a knife",
+  "hi": "काटना, बारीक काटना",
+  "ex1": "Can you {chop} the tomatoes for the sabzi?",
+  "ex2": "She {chopped} the coriander very finely."
+ },
+ {
+  "w": "stir",
+  "pos": "verb",
+  "emoji": "🥄",
+  "def": "to move a spoon around in food or liquid",
+  "hi": "चलाना, हिलाना",
+  "ex1": "Keep {stirring} the kheer so it does not stick.",
+  "ex2": "Add sugar and {stir} the tea well."
+ },
+ {
+  "w": "pour",
+  "pos": "verb",
+  "emoji": "🫗",
+  "def": "to make a liquid flow out of a container",
+  "hi": "उड़ेलना, डालना",
+  "ex1": "Could you {pour} some water into my glass?",
+  "ex2": "She {poured} hot chai into four small cups."
+ },
+ {
+  "w": "peel",
+  "pos": "verb",
+  "emoji": "🍊",
+  "def": "to remove the skin from fruit or vegetables",
+  "hi": "छीलना",
+  "ex1": "Please {peel} the potatoes while I heat the oil.",
+  "ex2": "He {peeled} an orange and shared it with me."
+ },
+ {
+  "w": "bake",
+  "pos": "verb",
+  "emoji": "🎂",
+  "def": "to cook food like cake or bread in an oven",
+  "hi": "ओवन में पकाना, सेंकना",
+  "ex1": "My sister wants to {bake} a cake for Papa's birthday.",
+  "ex2": "We {baked} biscuits for the Diwali party."
+ },
+ {
+  "w": "roast",
+  "pos": "verb",
+  "emoji": "🌽",
+  "def": "to cook food with dry heat until brown",
+  "hi": "भूनना",
+  "ex1": "Street vendors {roast} corn on hot coals in the rainy season.",
+  "ex2": "First {roast} the peanuts, then add salt."
+ },
+ {
+  "w": "grind",
+  "pos": "verb",
+  "emoji": "🌶️",
+  "def": "to crush something into a powder or paste",
+  "hi": "पीसना",
+  "ex1": "Amma uses a mixer to {grind} the chutney.",
+  "ex2": "We {grind} our own spices at home."
+ },
+ {
+  "w": "wipe",
+  "pos": "verb",
+  "emoji": "🧽",
+  "def": "to clean a surface with a cloth",
+  "hi": "पोंछना",
+  "ex1": "Please {wipe} the table after dinner.",
+  "ex2": "He {wiped} the sweat from his face after the match."
+ },
+ {
+  "w": "scrub",
+  "pos": "verb",
+  "emoji": "🧼",
+  "def": "to clean something by rubbing it hard",
+  "hi": "रगड़कर साफ़ करना",
+  "ex1": "I had to {scrub} the burnt pan for ten minutes.",
+  "ex2": "She {scrubbed} the bathroom floor until it shone."
+ },
+ {
+  "w": "rinse",
+  "pos": "verb",
+  "emoji": "🚰",
+  "def": "to wash something quickly in clean water",
+  "hi": "खंगालना, पानी से धोना",
+  "ex1": "Always {rinse} the rice before you cook it.",
+  "ex2": "He {rinsed} his mouth after eating sweets."
+ },
+ {
+  "w": "soak",
+  "pos": "verb",
+  "emoji": "🫘",
+  "def": "to leave something in water for some time",
+  "hi": "भिगोना",
+  "ex1": "Remember to {soak} the rajma before you sleep.",
+  "ex2": "Mummy {soaked} my muddy school uniform in a bucket."
+ },
+ {
+  "w": "mop",
+  "pos": "verb",
+  "emoji": "🪣",
+  "def": "to clean a floor with a wet cloth on a stick",
+  "hi": "पोछा लगाना",
+  "ex1": "Don't walk here, I have just {mopped} the floor.",
+  "ex2": "We {mop} the house every day during the monsoon."
+ },
+ {
+  "w": "iron",
+  "pos": "verb",
+  "emoji": "👔",
+  "def": "to make clothes smooth using a hot flat tool",
+  "hi": "इस्त्री करना",
+  "ex1": "I need to {iron} my shirt before the interview.",
+  "ex2": "The dhobi {irons} our clothes every Sunday."
+ },
+ {
+  "w": "fold",
+  "pos": "verb",
+  "emoji": "👕",
+  "def": "to bend cloth or paper so one part covers another",
+  "hi": "तह करना, मोड़ना",
+  "ex1": "Please {fold} the dry clothes and keep them away.",
+  "ex2": "She {folded} the bedsheet neatly after washing it."
+ },
+ {
+  "w": "heal",
+  "pos": "verb",
+  "emoji": "🩹",
+  "def": "to become well again, especially a cut or wound",
+  "hi": "ठीक होना, घाव भरना",
+  "ex1": "The cut on my knee will {heal} in a few days.",
+  "ex2": "His broken arm {healed} before the cricket season."
+ },
+ {
+  "w": "bleed",
+  "pos": "verb",
+  "emoji": "🩸",
+  "def": "to lose blood from your body",
+  "hi": "ख़ून बहना",
+  "ex1": "My finger started to {bleed} while cutting onions.",
+  "ex2": "Press the cut hard if it starts to {bleed} again."
+ },
+ {
+  "w": "vomit",
+  "pos": "verb",
+  "emoji": "🤮",
+  "def": "to bring food back up from your stomach",
+  "hi": "उल्टी करना",
+  "ex1": "The bus ride made my cousin {vomit} twice.",
+  "ex2": "He {vomited} after eating stale samosas."
+ },
+ {
+  "w": "faint",
+  "pos": "verb",
+  "emoji": "😵",
+  "def": "to suddenly become unconscious for a short time",
+  "hi": "बेहोश होना",
+  "ex1": "A girl {fainted} in the morning assembly because of the heat.",
+  "ex2": "Drink water so you don't {faint} in the sun."
+ },
+ {
+  "w": "itch",
+  "pos": "verb",
+  "emoji": "🦟",
+  "def": "to have a feeling on your skin that you want to scratch",
+  "hi": "खुजली होना",
+  "ex1": "Mosquito bites make my arms {itch} all night.",
+  "ex2": "This new woollen sweater {itches} a lot."
+ },
+ {
+  "w": "scratch",
+  "pos": "verb",
+  "emoji": "💅",
+  "def": "to rub your skin with your nails",
+  "hi": "खुजलाना",
+  "ex1": "Try not to {scratch} the mosquito bite.",
+  "ex2": "The dog {scratched} its ear with its back leg."
+ },
+ {
+  "w": "breathe",
+  "pos": "verb",
+  "emoji": "🌬️",
+  "def": "to take air into your body and let it out",
+  "hi": "साँस लेना",
+  "ex1": "It is hard to {breathe} in Delhi when the smog is bad.",
+  "ex2": "In yoga class we learn to {breathe} slowly."
+ },
+ {
+  "w": "digest",
+  "pos": "verb",
+  "emoji": "🫄",
+  "def": "to change food in your stomach so your body can use it",
+  "hi": "पचाना",
+  "ex1": "Heavy, oily food is hard to {digest} at night.",
+  "ex2": "Curd helps your stomach {digest} spicy food."
+ },
+ {
+  "w": "shiver",
+  "pos": "verb",
+  "emoji": "🥶",
+  "def": "to shake a little because you are cold or ill",
+  "hi": "काँपना, ठिठुरना",
+  "ex1": "We were {shivering} on the railway platform at 5 a.m.",
+  "ex2": "High fever made the child {shiver} under the blanket."
+ },
+ {
+  "w": "sweat",
+  "pos": "verb",
+  "emoji": "💦",
+  "def": "to lose water through your skin when hot",
+  "hi": "पसीना आना, पसीना बहाना",
+  "ex1": "Players {sweat} a lot during summer cricket matches.",
+  "ex2": "I was {sweating} after climbing four floors."
+ },
+ {
+  "w": "stretch",
+  "pos": "verb",
+  "emoji": "🧘",
+  "def": "to make your arms, legs or body long and straight",
+  "hi": "अंगड़ाई लेना, शरीर तानना",
+  "ex1": "Always {stretch} your legs before you go for a run.",
+  "ex2": "He woke up and {stretched} his arms."
+ },
+ {
+  "w": "snore",
+  "pos": "verb",
+  "emoji": "😴",
+  "def": "to make a loud noise while sleeping",
+  "hi": "खर्राटे लेना",
+  "ex1": "My uncle {snores} so loudly that nobody can sleep.",
+  "ex2": "Did I {snore} on the train last night?"
+ },
+ {
+  "w": "yawn",
+  "pos": "verb",
+  "emoji": "🥱",
+  "def": "to open your mouth wide because you are tired",
+  "hi": "जम्हाई लेना, उबासी लेना",
+  "ex1": "Everyone started to {yawn} during the long lecture.",
+  "ex2": "She {yawned} and switched off the TV."
+ },
+ {
+  "w": "prescribe",
+  "pos": "verb",
+  "emoji": "📝",
+  "def": "to say officially which medicine a patient should take",
+  "hi": "दवा लिखना",
+  "ex1": "The doctor will {prescribe} something for your cough.",
+  "ex2": "She {prescribed} rest and plenty of water for my fever."
+ },
+ {
+  "w": "infect",
+  "pos": "verb",
+  "emoji": "🦠",
+  "def": "to pass a disease to a person, animal or wound",
+  "hi": "संक्रमित करना, रोग फैलाना",
+  "ex1": "Stay home so you don't {infect} your classmates.",
+  "ex2": "Dirty water can {infect} a small cut easily."
+ },
+ {
+  "w": "weigh",
+  "pos": "verb",
+  "emoji": "⚖️",
+  "def": "to measure how heavy something is",
+  "hi": "तौलना, वज़न करना",
+  "ex1": "The sabziwala will {weigh} the onions for you.",
+  "ex2": "The nurse {weighed} the baby at the clinic."
+ },
+ {
+  "w": "spill",
+  "pos": "verb",
+  "emoji": "🥛",
+  "def": "to make liquid fall out of a container by accident",
+  "hi": "छलकाना, गिराना",
+  "ex1": "Be careful not to {spill} dal on your new kurta.",
+  "ex2": "My brother {spilled} milk all over the kitchen floor."
+ },
+ {
+  "w": "leak",
+  "pos": "verb",
+  "emoji": "💧",
+  "def": "to let liquid or gas escape through a hole",
+  "hi": "टपकना, रिसना",
+  "ex1": "The roof always {leaks} during the monsoon.",
+  "ex2": "Call the plumber, the kitchen tap is {leaking}."
+ },
+ {
+  "w": "squeeze",
+  "pos": "verb",
+  "emoji": "🍋",
+  "def": "to press something hard to get liquid out",
+  "hi": "निचोड़ना",
+  "ex1": "Please {squeeze} a lemon over the bhel.",
+  "ex2": "She {squeezed} the water out of the wet towel."
+ },
+ {
+  "w": "melt",
+  "pos": "verb",
+  "emoji": "🧈",
+  "def": "to become liquid because of heat",
+  "hi": "पिघलना",
+  "ex1": "Your ice cream will {melt} in this hot sun.",
+  "ex2": "Mummy {melted} some ghee for the halwa."
+ },
+ {
+  "w": "freeze",
+  "pos": "verb",
+  "emoji": "🧊",
+  "def": "to become hard and solid because of cold",
+  "hi": "जमना, जमाना",
+  "ex1": "Put the water in the fridge to {freeze} it into ice.",
+  "ex2": "You can {freeze} extra peas and use them later."
+ },
+ {
+  "w": "chew",
+  "pos": "verb",
+  "emoji": "😬",
+  "def": "to break food with your teeth before swallowing",
+  "hi": "चबाना",
+  "ex1": "Please {chew} your food slowly and properly.",
+  "ex2": "He {chews} gum during long exams."
+ },
+ {
+  "w": "bite",
+  "pos": "verb",
+  "emoji": "🍎",
+  "def": "to cut something with your teeth",
+  "hi": "दाँत से काटना",
+  "ex1": "Be careful, that street dog might {bite} you.",
+  "ex2": "Please don't {bite} your nails, it spreads germs."
+ },
+ {
+  "w": "sip",
+  "pos": "verb",
+  "emoji": "☕",
+  "def": "to drink slowly, taking a little at a time",
+  "hi": "चुस्की लेना",
+  "ex1": "Grandpa likes to {sip} his tea while reading the newspaper.",
+  "ex2": "She {sipped} coconut water on the beach."
+ },
+ {
+  "w": "decorate",
+  "pos": "verb",
+  "emoji": "🪔",
+  "def": "to make a place look pretty by adding things",
+  "hi": "सजाना",
+  "ex1": "We {decorate} our house with lights for Diwali.",
+  "ex2": "My sisters {decorated} the doorway with rangoli."
+ },
+ {
+  "w": "bathe",
+  "pos": "verb",
+  "emoji": "🛁",
+  "def": "to wash your body or someone else's body",
+  "hi": "नहाना, नहलाना",
+  "ex1": "Many people {bathe} in the Ganga during Kumbh.",
+  "ex2": "My aunt {bathes} the baby with warm water."
+ },
+ {
+  "w": "spoil",
+  "pos": "verb",
+  "emoji": "🤢",
+  "def": "to become bad and not fit to eat",
+  "hi": "ख़राब होना, बिगड़ना",
+  "ex1": "Milk can {spoil} quickly if you leave it outside.",
+  "ex2": "Keep the paneer in the fridge or it will {spoil}."
+ },
+ {
+  "w": "rent",
+  "pos": "verb",
+  "emoji": "🏠",
+  "def": "to pay money to live in someone's house",
+  "hi": "किराए पर लेना",
+  "ex1": "Many students {rent} a small room near the college.",
+  "ex2": "We {rented} a two-room flat in Pune."
+ },
+ {
+  "w": "comb",
+  "pos": "verb",
+  "emoji": "💇",
+  "def": "to make your hair neat with a toothed tool",
+  "hi": "कंघी करना",
+  "ex1": "Don't forget to {comb} your hair before school.",
+  "ex2": "Mummy {combed} and oiled my hair every Sunday."
+ },
+ {
+  "w": "leftover",
+  "pos": "noun",
+  "emoji": "🍱",
+  "def": "food that is not eaten at the end of a meal",
+  "hi": "बचा हुआ खाना",
+  "ex1": "We had last night's {leftovers} for lunch today.",
+  "ex2": "Give the {leftovers} to the cows instead of throwing them."
+ },
+ {
+  "w": "furniture",
+  "pos": "noun",
+  "emoji": "🛋️",
+  "def": "things like chairs, tables and beds in a room",
+  "hi": "घर का साज़-सामान, मेज़-कुर्सी",
+  "ex1": "We bought new {furniture} for the drawing room.",
+  "ex2": "Moving all the {furniture} to the new flat took a day."
+ },
+ {
+  "w": "fever",
+  "pos": "noun",
+  "emoji": "🤒",
+  "def": "a body temperature that is higher than normal",
+  "hi": "बुख़ार",
+  "ex1": "I missed the exam because I had a high {fever}.",
+  "ex2": "Give him this medicine if the {fever} comes back."
+ },
+ {
+  "w": "injury",
+  "pos": "noun",
+  "emoji": "🤕",
+  "def": "harm done to your body in an accident",
+  "hi": "चोट",
+  "ex1": "The bowler could not play because of a knee {injury}.",
+  "ex2": "Luckily nobody had a serious {injury} in the bike accident."
+ },
+ {
+  "w": "ingredient",
+  "pos": "noun",
+  "emoji": "🧂",
+  "def": "one of the foods you mix to make a dish",
+  "hi": "सामग्री",
+  "ex1": "Paneer is the main {ingredient} in this curry.",
+  "ex2": "Check that we have all the {ingredients} before we start."
+ },
+ {
+  "w": "appetite",
+  "pos": "noun",
+  "emoji": "🍽️",
+  "def": "the feeling that you want to eat food",
+  "hi": "भूख",
+  "ex1": "Since the fever, Riya has lost her {appetite}.",
+  "ex2": "Playing outside gives children a good {appetite}."
+ },
+ {
+  "w": "recipe",
+  "pos": "noun",
+  "emoji": "📖",
+  "def": "instructions that tell you how to cook a dish",
+  "hi": "पकाने की विधि, नुस्ख़ा",
+  "ex1": "Nani gave me her secret {recipe} for mango pickle.",
+  "ex2": "I found a simple {recipe} for poha on YouTube."
+ },
+ {
+  "w": "flavour",
+  "pos": "noun",
+  "emoji": "🍦",
+  "def": "the particular taste of a food or drink",
+  "hi": "स्वाद, ज़ायका",
+  "alt": [
+   "flavor"
+  ],
+  "ex1": "Which {flavour} of ice cream do you want?",
+  "ex2": "Cardamom gives the tea a lovely {flavour}."
+ },
+ {
+  "w": "dose",
+  "pos": "noun",
+  "emoji": "💉",
+  "def": "the amount of medicine you take at one time",
+  "hi": "ख़ुराक",
+  "ex1": "Take one {dose} of this syrup after every meal.",
+  "ex2": "Never give a child an adult's {dose} of medicine."
+ },
+ {
+  "w": "symptom",
+  "pos": "noun",
+  "emoji": "🩺",
+  "def": "a sign in your body that shows you are ill",
+  "hi": "लक्षण",
+  "ex1": "A sore throat is often the first {symptom} of a cold.",
+  "ex2": "Tell the doctor about all your {symptoms}."
+ },
+ {
+  "w": "wound",
+  "pos": "noun",
+  "emoji": "🩹",
+  "def": "a cut or hole in the skin from an injury",
+  "hi": "घाव, ज़ख़्म",
+  "ex1": "Clean the {wound} with water before putting on a bandage.",
+  "ex2": "The {wound} on his leg took a month to heal."
+ },
+ {
+  "w": "bruise",
+  "pos": "noun",
+  "emoji": "🟣",
+  "def": "a dark mark on the skin after being hit",
+  "hi": "नील, चोट का निशान",
+  "ex1": "The cricket ball left a big {bruise} on my arm.",
+  "ex2": "She fell off her cycle and got a {bruise} on her knee."
+ },
+ {
+  "w": "rash",
+  "pos": "noun",
+  "emoji": "🔴",
+  "def": "small red spots on the skin, often itchy",
+  "hi": "दाने, चकत्ते",
+  "ex1": "The new soap gave me a {rash} on my face.",
+  "ex2": "Show the doctor the {rash} on the baby's back."
+ },
+ {
+  "w": "ache",
+  "pos": "noun",
+  "emoji": "😣",
+  "def": "a pain that continues for a long time",
+  "hi": "दर्द",
+  "ex1": "I have an {ache} in my back from sitting all day.",
+  "ex2": "After the long walk he felt an {ache} in his legs."
+ },
+ {
+  "w": "diet",
+  "pos": "noun",
+  "emoji": "🥗",
+  "def": "the kind of food that you usually eat",
+  "hi": "खान-पान, आहार",
+  "ex1": "A good {diet} includes dal, vegetables and fruit.",
+  "ex2": "The doctor told Papa to cut sugar from his {diet}."
+ },
+ {
+  "w": "nutrition",
+  "pos": "noun",
+  "emoji": "🥦",
+  "def": "the food your body needs to grow and stay well",
+  "hi": "पोषण",
+  "ex1": "Good {nutrition} is important for growing children.",
+  "ex2": "The school meal scheme improves {nutrition} in villages."
+ },
+ {
+  "w": "tap",
+  "pos": "noun",
+  "emoji": "🚰",
+  "def": "a device you turn to let water out of a pipe",
+  "hi": "नल",
+  "ex1": "Please turn off the {tap} while you brush your teeth.",
+  "ex2": "There is no water in the {tap} this morning."
+ },
+ {
+  "w": "utensil",
+  "pos": "noun",
+  "emoji": "🍲",
+  "def": "a pot, pan or tool used in the kitchen",
+  "hi": "बर्तन",
+  "ex1": "After the party there were so many {utensils} to wash.",
+  "ex2": "My mother keeps the steel {utensils} on the top shelf."
+ },
+ {
+  "w": "cupboard",
+  "pos": "noun",
+  "emoji": "🗄️",
+  "def": "a piece of furniture with doors for keeping things",
+  "hi": "अलमारी",
+  "ex1": "The biscuits are in the kitchen {cupboard}.",
+  "ex2": "My winter clothes are packed in the {cupboard}."
+ },
+ {
+  "w": "shelf",
+  "pos": "noun",
+  "emoji": "📚",
+  "def": "a flat board on a wall for keeping things on",
+  "hi": "ताक, अलमारी का खाना",
+  "ex1": "Put the pickle jar back on the {shelf}.",
+  "ex2": "My books are on the top {shelf}."
+ },
+ {
+  "w": "drawer",
+  "pos": "noun",
+  "emoji": "🗃️",
+  "def": "a box in furniture that slides in and out",
+  "hi": "दराज़",
+  "ex1": "The scissors are in the kitchen {drawer}.",
+  "ex2": "I keep my socks in the bottom {drawer}."
+ },
+ {
+  "w": "mattress",
+  "pos": "noun",
+  "emoji": "🛏️",
+  "def": "the thick soft part of a bed you lie on",
+  "hi": "गद्दा",
+  "ex1": "We put the {mattress} in the sun to dry it.",
+  "ex2": "This old {mattress} hurts my back."
+ },
+ {
+  "w": "bucket",
+  "pos": "noun",
+  "emoji": "🪣",
+  "def": "an open container with a handle for carrying water",
+  "hi": "बाल्टी",
+  "ex1": "Fill a {bucket} with water for your bath.",
+  "ex2": "The children carried a {bucket} of water from the hand pump."
+ },
+ {
+  "w": "broom",
+  "pos": "noun",
+  "emoji": "🧹",
+  "def": "a brush with a long handle for cleaning floors",
+  "hi": "झाड़ू",
+  "ex1": "Bring the {broom}, there is dust everywhere.",
+  "ex2": "We buy a new {broom} on Dhanteras."
+ },
+ {
+  "w": "stain",
+  "pos": "noun",
+  "emoji": "👕",
+  "def": "a dirty mark that is hard to remove",
+  "hi": "दाग़, धब्बा",
+  "ex1": "There is a turmeric {stain} on my white shirt.",
+  "ex2": "This soap removes even old tea {stains}."
+ },
+ {
+  "w": "garbage",
+  "pos": "noun",
+  "emoji": "🗑️",
+  "def": "waste things that you throw away",
+  "hi": "कूड़ा, कचरा",
+  "ex1": "The {garbage} truck comes to our lane every morning.",
+  "ex2": "Please don't throw {garbage} on the road."
+ },
+ {
+  "w": "grocery",
+  "pos": "noun",
+  "emoji": "🛒",
+  "def": "food and household things bought from a shop",
+  "hi": "किराने का सामान, राशन",
+  "ex1": "Papa buys the {groceries} every Sunday from the market.",
+  "ex2": "The {grocery} shop near our house delivers too."
+ },
+ {
+  "w": "landlord",
+  "pos": "noun",
+  "emoji": "🔑",
+  "def": "a person who owns a house and lets others live there",
+  "hi": "मकान-मालिक",
+  "ex1": "Our {landlord} has increased the rent again.",
+  "ex2": "Ask the {landlord} to repair the broken window."
+ },
+ {
+  "w": "tenant",
+  "pos": "noun",
+  "emoji": "🏘️",
+  "def": "a person who pays rent to live in a place",
+  "hi": "किरायेदार",
+  "ex1": "The new {tenant} upstairs is a college student.",
+  "ex2": "Every {tenant} must pay rent by the fifth."
+ },
+ {
+  "w": "appliance",
+  "pos": "noun",
+  "emoji": "🔌",
+  "def": "a machine used at home, like a fridge or mixer",
+  "hi": "घरेलू उपकरण",
+  "ex1": "Switch off every {appliance} before you go on holiday.",
+  "ex2": "The washing machine is our most useful {appliance}."
+ },
+ {
+  "w": "pillow",
+  "pos": "noun",
+  "emoji": "🛌",
+  "def": "a soft cushion for your head in bed",
+  "hi": "तकिया",
+  "ex1": "I can't sleep without my own {pillow}.",
+  "ex2": "Put a clean cover on the {pillow}, please."
+ },
+ {
+  "w": "bandage",
+  "pos": "noun",
+  "emoji": "🩹",
+  "def": "a strip of cloth tied around a wound",
+  "hi": "पट्टी",
+  "ex1": "The nurse put a {bandage} on my cut finger.",
+  "ex2": "Change the {bandage} every day until it heals."
+ },
+ {
+  "w": "clinic",
+  "pos": "noun",
+  "emoji": "🏥",
+  "def": "a place where a doctor sees patients",
+  "hi": "दवाखाना, छोटा अस्पताल",
+  "ex1": "The {clinic} near our colony opens at nine.",
+  "ex2": "We waited an hour at the doctor's {clinic}."
+ },
+ {
+  "w": "germ",
+  "pos": "noun",
+  "emoji": "🦠",
+  "def": "a tiny living thing that can cause disease",
+  "hi": "कीटाणु",
+  "ex1": "Wash your hands with soap to kill {germs}.",
+  "ex2": "A dirty kitchen cloth is full of {germs}."
+ },
+ {
+  "w": "pharmacy",
+  "pos": "noun",
+  "emoji": "💊",
+  "def": "a shop where medicines are sold",
+  "hi": "दवा की दुकान",
+  "ex1": "Is there a {pharmacy} open late near the station?",
+  "ex2": "I bought cough syrup from the {pharmacy}."
+ },
+ {
+  "w": "muscle",
+  "pos": "noun",
+  "emoji": "💪",
+  "def": "a part of the body that helps you move",
+  "hi": "मांसपेशी",
+  "ex1": "I pulled a {muscle} while playing kabaddi.",
+  "ex2": "Push-ups make the arm {muscles} strong."
+ },
+ {
+  "w": "hygiene",
+  "pos": "noun",
+  "emoji": "🧴",
+  "def": "keeping yourself and your home clean to stay well",
+  "hi": "साफ़-सफ़ाई, स्वच्छता",
+  "ex1": "Good {hygiene} helps stop the spread of disease.",
+  "ex2": "The street stall has poor {hygiene}, so let's not eat there."
+ },
+ {
+  "w": "snack",
+  "pos": "noun",
+  "emoji": "🥨",
+  "def": "a small amount of food eaten between meals",
+  "hi": "नाश्ता, हल्का-फुल्का खाना",
+  "ex1": "Samosas are my favourite evening {snack}.",
+  "ex2": "Pack a {snack} for the long train journey."
+ },
+ {
+  "w": "lid",
+  "pos": "noun",
+  "emoji": "🫕",
+  "def": "a cover on the top of a pot or box",
+  "hi": "ढक्कन",
+  "ex1": "Keep the {lid} on the pot so the rice cooks well.",
+  "ex2": "I can't open the {lid} of this pickle jar."
+ },
+ {
+  "w": "spicy",
+  "pos": "adjective",
+  "emoji": "🌶️",
+  "def": "having a strong hot taste from chillies",
+  "hi": "तीखा, मसालेदार",
+  "ex1": "This chicken curry is too {spicy} for me.",
+  "ex2": "My friends from Andhra love very {spicy} food."
+ },
+ {
+  "w": "stale",
+  "pos": "adjective",
+  "emoji": "🍞",
+  "def": "not fresh any more, usually old food",
+  "hi": "बासी",
+  "ex1": "Don't eat that bread, it is {stale}.",
+  "ex2": "The shopkeeper sold us {stale} biscuits."
+ },
+ {
+  "w": "raw",
+  "pos": "adjective",
+  "emoji": "🥕",
+  "def": "not cooked",
+  "hi": "कच्चा",
+  "ex1": "I like to eat {raw} carrots with salt.",
+  "ex2": "Wash your hands after touching {raw} chicken."
+ },
+ {
+  "w": "ripe",
+  "pos": "adjective",
+  "emoji": "🥭",
+  "def": "fully grown and ready to eat, for fruit",
+  "hi": "पका हुआ",
+  "ex1": "These mangoes are not {ripe} yet.",
+  "ex2": "Choose a {ripe} banana for the milkshake."
+ },
+ {
+  "w": "sour",
+  "pos": "adjective",
+  "emoji": "🍋",
+  "def": "having a sharp taste like lemon or vinegar",
+  "hi": "खट्टा",
+  "ex1": "Raw mangoes taste very {sour} with salt and chilli.",
+  "ex2": "The curd has turned {sour} in the heat."
+ },
+ {
+  "w": "bitter",
+  "pos": "adjective",
+  "emoji": "🥒",
+  "def": "having a strong, unpleasant taste, like karela",
+  "hi": "कड़वा",
+  "ex1": "Karela is {bitter}, but it is good for you.",
+  "ex2": "This cough syrup tastes really {bitter}."
+ },
+ {
+  "w": "salty",
+  "pos": "adjective",
+  "emoji": "🧂",
+  "def": "having the taste of sea water",
+  "hi": "नमकीन, खारा",
+  "ex1": "The dal is too {salty} today.",
+  "ex2": "I want something {salty} like chips with my tea."
+ },
+ {
+  "w": "crispy",
+  "pos": "adjective",
+  "emoji": "🥟",
+  "def": "hard and dry in a nice way, breaking easily",
+  "hi": "कुरकुरा, खस्ता",
+  "ex1": "My mother makes very {crispy} dosas.",
+  "ex2": "Fry the papad until it is {crispy}."
+ },
+ {
+  "w": "oily",
+  "pos": "adjective",
+  "emoji": "🛢️",
+  "def": "full of or covered in fat used for cooking",
+  "hi": "तेल वाला, चिकनाई भरा",
+  "ex1": "Street food is tasty but often too {oily}.",
+  "ex2": "Wash your {oily} hands before touching the phone."
+ },
+ {
+  "w": "bland",
+  "pos": "adjective",
+  "emoji": "🥣",
+  "def": "having very little taste",
+  "hi": "फीका, बेस्वाद",
+  "ex1": "Hospital food is usually very {bland}.",
+  "ex2": "The doctor told me to eat {bland} food for a few days."
+ },
+ {
+  "w": "juicy",
+  "pos": "adjective",
+  "emoji": "🍉",
+  "def": "full of liquid and nice to eat",
+  "hi": "रसीला, रसदार",
+  "ex1": "These oranges from Nagpur are sweet and {juicy}.",
+  "ex2": "A {juicy} watermelon is perfect on a hot day."
+ },
+ {
+  "w": "rotten",
+  "pos": "adjective",
+  "emoji": "🍅",
+  "def": "gone bad and smelling unpleasant",
+  "hi": "सड़ा हुआ",
+  "ex1": "Throw away the {rotten} tomatoes from the basket.",
+  "ex2": "There is a smell of {rotten} eggs in the kitchen."
+ },
+ {
+  "w": "sore",
+  "pos": "adjective",
+  "emoji": "🗣️",
+  "def": "hurting, especially when touched or used",
+  "hi": "दुखता हुआ, दर्द वाला",
+  "ex1": "I have a {sore} throat from eating ice cream.",
+  "ex2": "My legs are {sore} after yesterday's football match."
+ },
+ {
+  "w": "dizzy",
+  "pos": "adjective",
+  "emoji": "💫",
+  "def": "feeling that everything is spinning around you",
+  "hi": "चक्कर आना, सिर घूमना",
+  "ex1": "I felt {dizzy} after standing in the sun for hours.",
+  "ex2": "The giant wheel at the mela made me {dizzy}."
+ },
+ {
+  "w": "swollen",
+  "pos": "adjective",
+  "emoji": "🦶",
+  "def": "bigger than normal because of injury or illness",
+  "hi": "सूजा हुआ",
+  "ex1": "Her ankle was {swollen} after she twisted it.",
+  "ex2": "My face was {swollen} after the tooth was removed."
+ },
+ {
+  "w": "pale",
+  "pos": "adjective",
+  "emoji": "😶",
+  "def": "having a whiter face than usual because of illness",
+  "hi": "पीला पड़ा हुआ, फीका",
+  "ex1": "You look {pale}, are you feeling all right?",
+  "ex2": "After the fever his face was very {pale}."
+ },
+ {
+  "w": "sleepy",
+  "pos": "adjective",
+  "emoji": "😪",
+  "def": "tired and wanting to rest with your eyes closed",
+  "hi": "उनींदा, नींद से भरा",
+  "ex1": "A big lunch always makes me {sleepy}.",
+  "ex2": "The {sleepy} child fell asleep in the auto."
+ },
+ {
+  "w": "exhausted",
+  "pos": "adjective",
+  "emoji": "🫠",
+  "def": "extremely tired",
+  "hi": "बहुत थका हुआ, थककर चूर",
+  "ex1": "After the wedding everyone in the family was {exhausted}.",
+  "ex2": "I was {exhausted} after the long train journey."
+ },
+ {
+  "w": "fit",
+  "pos": "adjective",
+  "emoji": "🏃",
+  "def": "strong and well because of regular exercise",
+  "hi": "तंदुरुस्त, चुस्त",
+  "ex1": "My grandfather walks daily to stay {fit}.",
+  "ex2": "You have to be very {fit} to join the army."
+ },
+ {
+  "w": "messy",
+  "pos": "adjective",
+  "emoji": "🌀",
+  "def": "untidy or dirty, with things all over the place",
+  "hi": "बिखरा हुआ, अस्त-व्यस्त",
+  "ex1": "Your room is so {messy}, please clean it.",
+  "ex2": "Eating mangoes with your hands is fun but {messy}."
+ },
+ {
+  "w": "tidy",
+  "pos": "adjective",
+  "emoji": "✨",
+  "def": "neat, with everything in its right place",
+  "hi": "साफ़-सुथरा, सलीकेदार",
+  "ex1": "Keep your study table {tidy} so you can find things.",
+  "ex2": "Her kitchen is always clean and {tidy}."
+ },
+ {
+  "w": "dusty",
+  "pos": "adjective",
+  "emoji": "🌫️",
+  "def": "covered with tiny bits of dry dirt",
+  "hi": "धूल भरा",
+  "ex1": "The fan is very {dusty}, it needs cleaning.",
+  "ex2": "We drove along a {dusty} road to the village."
+ },
+ {
+  "w": "damp",
+  "pos": "adjective",
+  "emoji": "🌧️",
+  "def": "slightly wet, often in an unpleasant way",
+  "hi": "सीला, नम",
+  "ex1": "The walls get {damp} during the rainy season.",
+  "ex2": "Don't wear that shirt, it is still {damp}."
+ },
+ {
+  "w": "cosy",
+  "pos": "adjective",
+  "emoji": "🧣",
+  "def": "warm, comfortable and pleasant",
+  "hi": "आरामदायक, आरामदेह",
+  "alt": [
+   "cozy"
+  ],
+  "ex1": "Their small flat is very {cosy} in winter.",
+  "ex2": "We sat in a {cosy} corner with hot chai."
+ },
+ {
+  "w": "spacious",
+  "pos": "adjective",
+  "emoji": "🏡",
+  "def": "having a lot of room inside",
+  "hi": "खुला-खुला, लंबा-चौड़ा",
+  "ex1": "Our new flat has a {spacious} kitchen.",
+  "ex2": "The rooms in Nani's old house are very {spacious}."
+ },
+ {
+  "w": "awake",
+  "pos": "adjective",
+  "emoji": "👀",
+  "def": "not sleeping",
+  "hi": "जागा हुआ, जागता हुआ",
+  "ex1": "I was {awake} till two, studying for the exam.",
+  "ex2": "Is the baby {awake} or still sleeping?"
+ },
+ {
+  "w": "vegetarian",
+  "pos": "adjective",
+  "emoji": "🥬",
+  "def": "not eating or containing meat or fish",
+  "hi": "शाकाहारी",
+  "ex1": "My whole family has always been {vegetarian}.",
+  "ex2": "Does this restaurant serve {vegetarian} thalis?"
+ },
+ {
+  "w": "homemade",
+  "pos": "adjective",
+  "emoji": "🫙",
+  "def": "prepared in your own house, not bought from a shop",
+  "hi": "घर का बना",
+  "ex1": "Nothing tastes better than {homemade} mango pickle.",
+  "ex2": "She sells {homemade} snacks to her neighbours."
+ },
+ {
+  "w": "painful",
+  "pos": "adjective",
+  "emoji": "😖",
+  "def": "causing a feeling of hurt in your body",
+  "hi": "दर्दनाक, दर्द भरा",
+  "ex1": "The injection was less {painful} than I expected.",
+  "ex2": "A toothache can be very {painful} at night."
+ },
+ {
+  "w": "sticky",
+  "pos": "adjective",
+  "emoji": "🍯",
+  "def": "able to hold on to things it touches, like honey",
+  "hi": "चिपचिपा",
+  "ex1": "My fingers are {sticky} after eating jalebis.",
+  "ex2": "Mumbai weather is hot and {sticky} in May."
+ },
+ {
+  "w": "delicious",
+  "pos": "adjective",
+  "emoji": "😋",
+  "def": "having a very good taste",
+  "hi": "स्वादिष्ट, लज़ीज़",
+  "ex1": "The biryani at the wedding was {delicious}.",
+  "ex2": "Thank you, Aunty, the gulab jamuns were {delicious}."
+ },
+ {
+  "w": "thoroughly",
+  "pos": "adverb",
+  "emoji": "🧽",
+  "def": "completely and carefully, leaving nothing out",
+  "hi": "अच्छी तरह से, पूरी तरह",
+  "ex1": "Wash the vegetables {thoroughly} before cooking them.",
+  "ex2": "We cleaned the house {thoroughly} before Diwali."
+ },
+ {
+  "w": "gently",
+  "pos": "adverb",
+  "emoji": "🤲",
+  "def": "softly and carefully, without using force",
+  "hi": "धीरे से, आराम से",
+  "ex1": "Hold the baby {gently}, she is only a week old.",
+  "ex2": "Rub the cream {gently} on the burn."
+ },
+ {
+  "w": "overnight",
+  "pos": "adverb",
+  "emoji": "🌙",
+  "def": "through the dark hours until the morning",
+  "hi": "रात भर",
+  "ex1": "Soak the chana {overnight} for tomorrow's chole.",
+  "ex2": "Leave the milk {overnight} and it will become curd."
+ },
+ {
+  "w": "indoors",
+  "pos": "adverb",
+  "emoji": "🏠",
+  "def": "inside a building",
+  "hi": "घर के अंदर",
+  "ex1": "Stay {indoors} when the air pollution is very bad.",
+  "ex2": "The children played {indoors} because it was raining."
+ },
+ {
+  "w": "upstairs",
+  "pos": "adverb",
+  "emoji": "🪜",
+  "def": "on or to a higher floor of a building",
+  "hi": "ऊपर, ऊपर की मंज़िल पर",
+  "ex1": "My grandparents live {upstairs} and we live below.",
+  "ex2": "Please take these clothes {upstairs} to dry on the roof."
+ }
+]

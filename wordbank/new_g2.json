@@ -1,0 +1,1137 @@
+[
+ {
+  "w": "marry",
+  "pos": "verb",
+  "emoji": "💍",
+  "def": "to become husband and wife",
+  "hi": "शादी करना, विवाह करना",
+  "ex1": "My cousin will {marry} her college friend next month.",
+  "ex2": "They {married} in a small temple in Jaipur."
+ },
+ {
+  "w": "divorce",
+  "pos": "verb",
+  "emoji": "💔",
+  "def": "to legally end a marriage",
+  "hi": "तलाक़ लेना, तलाक़ देना",
+  "ex1": "Her parents decided to {divorce} after years of fighting.",
+  "ex2": "He {divorced} his wife and moved to Pune."
+ },
+ {
+  "w": "quarrel",
+  "pos": "verb",
+  "emoji": "😠",
+  "def": "to have an angry fight with words",
+  "hi": "झगड़ा करना, लड़ना",
+  "ex1": "My brother and I {quarrel} over the TV remote.",
+  "ex2": "The neighbours {quarrelled} loudly about the parking space.",
+  "alt": [
+   "quarreled"
+  ]
+ },
+ {
+  "w": "forgive",
+  "pos": "verb",
+  "emoji": "🕊️",
+  "def": "to stop being angry with someone for something wrong",
+  "hi": "माफ़ करना, क्षमा करना",
+  "ex1": "Please {forgive} me for missing your birthday party.",
+  "ex2": "She {forgave} her friend after he said sorry."
+ },
+ {
+  "w": "trust",
+  "pos": "verb",
+  "emoji": "🤝",
+  "def": "to believe that someone is good and will not lie",
+  "hi": "भरोसा करना, विश्वास करना",
+  "ex1": "I {trust} my best friend with all my secrets.",
+  "ex2": "Never {trust} strangers who offer you free gifts online."
+ },
+ {
+  "w": "celebrate",
+  "pos": "verb",
+  "emoji": "🎉",
+  "def": "to do something enjoyable for a special day or event",
+  "hi": "मनाना, जश्न मनाना",
+  "ex1": "We {celebrate} Diwali with sweets and diyas every year.",
+  "ex2": "The whole team {celebrated} the cricket win at a dhaba."
+ },
+ {
+  "w": "gather",
+  "pos": "verb",
+  "emoji": "👨‍👩‍👧‍👦",
+  "def": "to come together in one place",
+  "hi": "इकट्ठा होना, जमा होना",
+  "ex1": "The whole family will {gather} at Nani's house for Holi.",
+  "ex2": "People {gathered} outside the station to watch the parade."
+ },
+ {
+  "w": "introduce",
+  "pos": "verb",
+  "emoji": "🙋",
+  "def": "to tell people each other's names when they first meet",
+  "hi": "परिचय कराना, मिलवाना",
+  "ex1": "Let me {introduce} you to my uncle from Lucknow.",
+  "ex2": "Riya {introduced} her new friend to everyone at lunch."
+ },
+ {
+  "w": "behave",
+  "pos": "verb",
+  "emoji": "🙂",
+  "def": "to act in a particular way, especially a good way",
+  "hi": "बर्ताव करना, व्यवहार करना",
+  "ex1": "Please {behave} properly when the guests arrive.",
+  "ex2": "The children {behaved} very well during the long train ride."
+ },
+ {
+  "w": "gossip",
+  "pos": "verb",
+  "emoji": "🗣️",
+  "def": "to talk about other people's private lives",
+  "hi": "गपशप करना, चुगली करना",
+  "ex1": "The aunties love to {gossip} about everyone in the colony.",
+  "ex2": "They {gossiped} about the new couple next door all evening."
+ },
+ {
+  "w": "invite",
+  "pos": "verb",
+  "emoji": "💌",
+  "def": "to ask someone to come to a party or event",
+  "hi": "बुलाना, न्योता देना",
+  "ex1": "We want to {invite} all our relatives to the wedding.",
+  "ex2": "Sameer {invited} me to his sister's engagement party."
+ },
+ {
+  "w": "greet",
+  "pos": "verb",
+  "emoji": "🙏",
+  "def": "to say hello to someone when you meet them",
+  "hi": "नमस्ते करना, अभिवादन करना",
+  "ex1": "Indians often {greet} elders by touching their feet.",
+  "ex2": "She {greeted} the guests with a warm smile."
+ },
+ {
+  "w": "welcome",
+  "pos": "verb",
+  "emoji": "🤗",
+  "def": "to greet someone in a friendly way when they arrive",
+  "hi": "स्वागत करना",
+  "ex1": "We {welcome} guests with tilak and a garland at our home.",
+  "ex2": "The whole colony {welcomed} the soldier back from the border."
+ },
+ {
+  "w": "visit",
+  "pos": "verb",
+  "emoji": "🚶",
+  "def": "to go and spend time with a person or place",
+  "hi": "मिलने जाना, घूमने जाना",
+  "ex1": "We {visit} my grandparents in the village every summer.",
+  "ex2": "My aunt {visited} us during the Navratri holidays."
+ },
+ {
+  "w": "respect",
+  "pos": "verb",
+  "emoji": "🙇",
+  "def": "to think highly of someone and treat them well",
+  "hi": "इज़्ज़त करना, सम्मान करना",
+  "ex1": "We should {respect} our elders and listen to them.",
+  "ex2": "Everyone in the village {respects} the old schoolteacher."
+ },
+ {
+  "w": "obey",
+  "pos": "verb",
+  "emoji": "✅",
+  "def": "to do what someone tells you to do",
+  "hi": "बात मानना, आज्ञा मानना",
+  "ex1": "Children should {obey} their parents on busy roads.",
+  "ex2": "The players {obeyed} the coach and practised every morning."
+ },
+ {
+  "w": "protect",
+  "pos": "verb",
+  "emoji": "🛡️",
+  "def": "to keep someone or something safe from harm",
+  "hi": "बचाना, रक्षा करना",
+  "ex1": "On Raksha Bandhan, brothers promise to {protect} their sisters.",
+  "ex2": "The helmet {protected} his head in the accident."
+ },
+ {
+  "w": "rescue",
+  "pos": "verb",
+  "emoji": "🚒",
+  "def": "to save someone from a dangerous situation",
+  "hi": "बचाना, छुड़ाना",
+  "ex1": "Fishermen helped {rescue} families during the floods in Kerala.",
+  "ex2": "A young man {rescued} the child from the deep well."
+ },
+ {
+  "w": "hug",
+  "pos": "verb",
+  "emoji": "🫂",
+  "def": "to hold someone close in your arms with love",
+  "hi": "गले लगाना",
+  "ex1": "My mother {hugs} me every time I come home.",
+  "ex2": "The friends {hugged} each other at the airport."
+ },
+ {
+  "w": "adopt",
+  "pos": "verb",
+  "emoji": "👶",
+  "def": "to legally take another person's child as your own",
+  "hi": "गोद लेना",
+  "ex1": "The couple decided to {adopt} a baby girl.",
+  "ex2": "They {adopted} a boy from an orphanage in Delhi."
+ },
+ {
+  "w": "tease",
+  "pos": "verb",
+  "emoji": "😜",
+  "def": "to laugh at someone in a playful or unkind way",
+  "hi": "चिढ़ाना, छेड़ना",
+  "ex1": "My sister likes to {tease} me about my curly hair.",
+  "ex2": "The boys {teased} him for wearing his father's old shoes."
+ },
+ {
+  "w": "bully",
+  "pos": "verb",
+  "emoji": "😡",
+  "def": "to frighten or hurt someone weaker again and again",
+  "hi": "धमकाना, सताना",
+  "ex1": "Older students should never {bully} the new kids.",
+  "ex2": "He was {bullied} at his old school for being short."
+ },
+ {
+  "w": "cheat",
+  "pos": "verb",
+  "emoji": "🃏",
+  "def": "to trick someone dishonestly to get something",
+  "hi": "ठगना, बेईमानी करना",
+  "ex1": "The shopkeeper tried to {cheat} the tourists with high prices.",
+  "ex2": "A fake agent {cheated} my uncle out of fifty thousand rupees."
+ },
+ {
+  "w": "betray",
+  "pos": "verb",
+  "emoji": "🗡️",
+  "def": "to hurt someone who trusted you by being disloyal",
+  "hi": "धोखा देना, विश्वासघात करना",
+  "ex1": "I never thought my best friend would {betray} me.",
+  "ex2": "He {betrayed} his partner by sharing their business secrets."
+ },
+ {
+  "w": "ignore",
+  "pos": "verb",
+  "emoji": "🙉",
+  "def": "to pay no attention to someone or something",
+  "hi": "अनदेखा करना, नज़रअंदाज़ करना",
+  "ex1": "Just {ignore} people who say mean things about you.",
+  "ex2": "She {ignored} my messages for a whole week after our fight."
+ },
+ {
+  "w": "accompany",
+  "pos": "verb",
+  "emoji": "🚶‍♂️",
+  "def": "to go somewhere with someone",
+  "hi": "साथ जाना, साथ देना",
+  "ex1": "I will {accompany} Dadi to the hospital tomorrow morning.",
+  "ex2": "Two teachers {accompanied} the students on the school trip."
+ },
+ {
+  "w": "separate",
+  "pos": "verb",
+  "emoji": "↔️",
+  "def": "to stop living together as a couple",
+  "hi": "अलग होना, अलग रहना",
+  "ex1": "Her parents {separated} when she was only five.",
+  "ex2": "Many couples {separate} but stay good friends for their children."
+ },
+ {
+  "w": "impress",
+  "pos": "verb",
+  "emoji": "🌟",
+  "def": "to make someone admire you",
+  "hi": "प्रभावित करना, असर डालना",
+  "ex1": "He wore his best shirt to {impress} her family.",
+  "ex2": "Her singing {impressed} all the guests at the sangeet."
+ },
+ {
+  "w": "insult",
+  "pos": "verb",
+  "emoji": "🤬",
+  "def": "to say or do something rude that hurts someone",
+  "hi": "बेइज़्ज़ती करना, अपमान करना",
+  "ex1": "Never {insult} anyone because of their caste or religion.",
+  "ex2": "He felt bad after he {insulted} the waiter in front of everyone."
+ },
+ {
+  "w": "volunteer",
+  "pos": "verb",
+  "emoji": "🙌",
+  "def": "to offer to do work without being paid",
+  "hi": "स्वयंसेवा करना, अपनी मर्ज़ी से मदद करना",
+  "ex1": "Students {volunteer} at the langar every Sunday.",
+  "ex2": "She {volunteered} to help clean the beach after Ganesh Chaturthi."
+ },
+ {
+  "w": "donate",
+  "pos": "verb",
+  "emoji": "🎁",
+  "def": "to give money or things to help people",
+  "hi": "दान करना, दान देना",
+  "ex1": "We {donate} old clothes to the orphanage every winter.",
+  "ex2": "My father {donated} blood at the camp last week."
+ },
+ {
+  "w": "decorate",
+  "pos": "verb",
+  "emoji": "🎊",
+  "def": "to make a place look pretty for a special event",
+  "hi": "सजाना",
+  "ex1": "We {decorate} the house with lights and rangoli for Diwali.",
+  "ex2": "The hall was {decorated} with marigold flowers for the wedding."
+ },
+ {
+  "w": "participate",
+  "pos": "verb",
+  "emoji": "🙋‍♀️",
+  "def": "to take part in an activity or event",
+  "hi": "भाग लेना, हिस्सा लेना",
+  "ex1": "All the colony kids will {participate} in the Republic Day programme.",
+  "ex2": "She {participated} in the dance competition at the Durga Puja pandal."
+ },
+ {
+  "w": "arrange",
+  "pos": "verb",
+  "emoji": "📋",
+  "def": "to plan and organise something for people",
+  "hi": "इंतज़ाम करना, व्यवस्था करना",
+  "ex1": "Who will {arrange} the food for the party?",
+  "ex2": "My uncle {arranged} a bus for all the wedding guests."
+ },
+ {
+  "w": "postpone",
+  "pos": "verb",
+  "emoji": "⏳",
+  "def": "to change an event to a later time",
+  "hi": "टालना, स्थगित करना",
+  "ex1": "We had to {postpone} the trip because of heavy rain.",
+  "ex2": "The engagement was {postponed} until after Grandpa's surgery."
+ },
+ {
+  "w": "queue",
+  "pos": "verb",
+  "emoji": "🧍",
+  "def": "to wait in a line for your turn",
+  "hi": "लाइन में लगना, क़तार में खड़ा होना",
+  "ex1": "People {queue} for hours outside the temple during festivals.",
+  "ex2": "We {queued} at the ticket counter at the railway station."
+ },
+ {
+  "w": "bless",
+  "pos": "verb",
+  "emoji": "✨",
+  "def": "to ask God to protect someone or wish them good",
+  "hi": "आशीर्वाद देना",
+  "ex1": "My grandmother {blessed} me before my board exams.",
+  "ex2": "The priest will {bless} the newly married couple."
+ },
+ {
+  "w": "pray",
+  "pos": "verb",
+  "emoji": "🛐",
+  "def": "to speak to God to ask for help or say thanks",
+  "hi": "प्रार्थना करना, दुआ माँगना",
+  "ex1": "My mother {prays} every morning before making breakfast.",
+  "ex2": "We {prayed} for Grandpa's quick recovery."
+ },
+ {
+  "w": "worship",
+  "pos": "verb",
+  "emoji": "🪔",
+  "def": "to show love and respect to God through prayer",
+  "hi": "पूजा करना",
+  "ex1": "Many families {worship} Goddess Lakshmi on Diwali night.",
+  "ex2": "Villagers {worship} at the old Shiva temple every Monday."
+ },
+ {
+  "w": "board",
+  "pos": "verb",
+  "emoji": "🚆",
+  "def": "to get on a train, bus or plane",
+  "hi": "सवार होना, चढ़ना",
+  "ex1": "Please {board} the train quickly; it leaves in two minutes.",
+  "ex2": "We {boarded} the flight to Goa at six in the morning."
+ },
+ {
+  "w": "reserve",
+  "pos": "verb",
+  "emoji": "🎫",
+  "def": "to arrange for a seat or room to be kept for you",
+  "hi": "आरक्षित करना, आरक्षण कराना",
+  "ex1": "You should {reserve} train seats early for the Diwali rush.",
+  "ex2": "My father {reserved} a table for twelve at the restaurant."
+ },
+ {
+  "w": "guide",
+  "pos": "verb",
+  "emoji": "🧭",
+  "def": "to show someone the way or help them",
+  "hi": "रास्ता दिखाना, मार्गदर्शन करना",
+  "ex1": "A local boy offered to {guide} us to the fort.",
+  "ex2": "My elder brother {guided} me through my college admission."
+ },
+ {
+  "w": "scold",
+  "pos": "verb",
+  "emoji": "😤",
+  "def": "to speak angrily to someone because they did wrong",
+  "hi": "डाँटना",
+  "ex1": "Mummy will {scold} me if I come home late again.",
+  "ex2": "The teacher {scolded} us for talking during assembly."
+ },
+ {
+  "w": "punish",
+  "pos": "verb",
+  "emoji": "⛔",
+  "def": "to make someone suffer because they did something wrong",
+  "hi": "सज़ा देना",
+  "ex1": "Parents should not {punish} children by hitting them.",
+  "ex2": "He was {punished} for breaking the neighbour's window."
+ },
+ {
+  "w": "spoil",
+  "pos": "verb",
+  "emoji": "🍭",
+  "def": "to give a child too much so they behave badly",
+  "hi": "बिगाड़ना, सिर चढ़ाना",
+  "ex1": "Grandparents often {spoil} their grandchildren with sweets and toys.",
+  "ex2": "Don't {spoil} him by buying everything he asks for."
+ },
+ {
+  "w": "resemble",
+  "pos": "verb",
+  "emoji": "👯",
+  "def": "to look like another person",
+  "hi": "मिलता-जुलता होना, जैसा दिखना",
+  "ex1": "You really {resemble} your father when you smile.",
+  "ex2": "The twins {resemble} each other, but their habits are different."
+ },
+ {
+  "w": "recognise",
+  "pos": "verb",
+  "emoji": "👀",
+  "def": "to know who someone is because you have seen them before",
+  "hi": "पहचानना",
+  "ex1": "I didn't {recognise} my cousin after his new haircut.",
+  "ex2": "Do you {recognise} the woman standing near the gate?",
+  "alt": [
+   "recognize",
+   "recognized"
+  ]
+ },
+ {
+  "w": "wave",
+  "pos": "verb",
+  "emoji": "👋",
+  "def": "to move your hand to say hello or goodbye",
+  "hi": "हाथ हिलाना",
+  "ex1": "The kids {waved} at the train as it passed the village.",
+  "ex2": "Don't forget to {wave} to Nani from the bus window."
+ },
+ {
+  "w": "inherit",
+  "pos": "verb",
+  "emoji": "🏡",
+  "def": "to get money or property from someone who has died",
+  "hi": "विरासत में पाना",
+  "ex1": "She will {inherit} her grandmother's gold jewellery.",
+  "ex2": "He {inherited} a small farm from his father."
+ },
+ {
+  "w": "neglect",
+  "pos": "verb",
+  "emoji": "🥀",
+  "def": "to not give enough care to someone",
+  "hi": "उपेक्षा करना, ध्यान न रखना",
+  "ex1": "Some children {neglect} their old parents after moving to big cities.",
+  "ex2": "The dog looked thin and {neglected}."
+ },
+ {
+  "w": "relative",
+  "pos": "noun",
+  "emoji": "👪",
+  "def": "a person in your family, like an aunt or cousin",
+  "hi": "रिश्तेदार",
+  "ex1": "All our {relatives} came from Bihar for the wedding.",
+  "ex2": "A distant {relative} is staying with us this week."
+ },
+ {
+  "w": "stranger",
+  "pos": "noun",
+  "emoji": "🕵️",
+  "def": "a person you do not know",
+  "hi": "अजनबी, अनजान व्यक्ति",
+  "ex1": "Don't share your OTP with a {stranger} on the phone.",
+  "ex2": "A kind {stranger} helped me carry my bags at the station."
+ },
+ {
+  "w": "guest",
+  "pos": "noun",
+  "emoji": "🛎️",
+  "def": "a person invited to your home or an event",
+  "hi": "मेहमान, अतिथि",
+  "ex1": "In India, a {guest} is treated like God.",
+  "ex2": "We have five {guests} coming for dinner tonight."
+ },
+ {
+  "w": "crowd",
+  "pos": "noun",
+  "emoji": "👥",
+  "def": "a large number of people together in one place",
+  "hi": "भीड़",
+  "ex1": "A huge {crowd} gathered to watch the IPL final.",
+  "ex2": "I lost my little brother in the {crowd} at the mela."
+ },
+ {
+  "w": "cousin",
+  "pos": "noun",
+  "emoji": "🧒",
+  "def": "the child of your aunt or uncle",
+  "hi": "चचेरा-ममेरा भाई या बहन",
+  "ex1": "My {cousin} lives in Canada but visits every December.",
+  "ex2": "All my {cousins} played cricket on the roof after lunch."
+ },
+ {
+  "w": "nephew",
+  "pos": "noun",
+  "emoji": "👦",
+  "def": "the son of your brother or sister",
+  "hi": "भतीजा, भांजा",
+  "ex1": "My {nephew} just started going to nursery school.",
+  "ex2": "She bought a cricket bat for her {nephew}'s birthday."
+ },
+ {
+  "w": "niece",
+  "pos": "noun",
+  "emoji": "👧",
+  "def": "the daughter of your brother or sister",
+  "hi": "भतीजी, भांजी",
+  "ex1": "My little {niece} calls me every evening on video call.",
+  "ex2": "He taught his {niece} how to ride a bicycle."
+ },
+ {
+  "w": "sibling",
+  "pos": "noun",
+  "emoji": "👫",
+  "def": "a brother or sister",
+  "hi": "भाई-बहन, सगा भाई या बहन",
+  "ex1": "I have two {siblings}, an elder sister and a younger brother.",
+  "ex2": "Fights between {siblings} are normal in every home."
+ },
+ {
+  "w": "spouse",
+  "pos": "noun",
+  "emoji": "💑",
+  "def": "a husband or wife",
+  "hi": "पति या पत्नी, जीवनसाथी",
+  "ex1": "Employees can bring their {spouse} to the office Diwali party.",
+  "ex2": "Please write your {spouse}'s name on the form."
+ },
+ {
+  "w": "bride",
+  "pos": "noun",
+  "emoji": "👰",
+  "def": "a woman on her wedding day",
+  "hi": "दुल्हन",
+  "ex1": "The {bride} wore a beautiful red lehenga.",
+  "ex2": "Everyone danced when the {bride} entered the hall."
+ },
+ {
+  "w": "groom",
+  "pos": "noun",
+  "emoji": "🤵",
+  "def": "a man on his wedding day",
+  "hi": "दूल्हा",
+  "ex1": "The {groom} arrived on a white horse with the baraat.",
+  "ex2": "Friends of the {groom} danced all the way to the venue."
+ },
+ {
+  "w": "wedding",
+  "pos": "noun",
+  "emoji": "💒",
+  "def": "a ceremony where two people get married",
+  "hi": "शादी, विवाह समारोह",
+  "ex1": "My sister's {wedding} is in February in Udaipur.",
+  "ex2": "We ate too much food at my cousin's {wedding}."
+ },
+ {
+  "w": "ceremony",
+  "pos": "noun",
+  "emoji": "🎎",
+  "def": "a formal event done in a fixed, traditional way",
+  "hi": "समारोह, रस्म",
+  "ex1": "The haldi {ceremony} will start at ten in the morning.",
+  "ex2": "The prize distribution {ceremony} was held in the town hall."
+ },
+ {
+  "w": "anniversary",
+  "pos": "noun",
+  "emoji": "🥂",
+  "def": "the same date each year when something special happened",
+  "hi": "सालगिरह, वर्षगाँठ",
+  "ex1": "My parents are celebrating their 25th {anniversary} this year.",
+  "ex2": "We gave Dada and Dadi a cake on their {anniversary}."
+ },
+ {
+  "w": "funeral",
+  "pos": "noun",
+  "emoji": "⚱️",
+  "def": "the ceremony held after a person dies",
+  "hi": "अंतिम संस्कार, अंत्येष्टि",
+  "ex1": "The whole village came to the old farmer's {funeral}.",
+  "ex2": "He took leave to attend his uncle's {funeral} in Nagpur."
+ },
+ {
+  "w": "occasion",
+  "pos": "noun",
+  "emoji": "📅",
+  "def": "a special event or time",
+  "hi": "मौक़ा, अवसर",
+  "ex1": "We wear new clothes on every special {occasion}.",
+  "ex2": "Your graduation is a big {occasion} for the whole family."
+ },
+ {
+  "w": "host",
+  "pos": "noun",
+  "emoji": "🏠",
+  "def": "a person who invites guests and looks after them",
+  "hi": "मेज़बान",
+  "ex1": "A good {host} makes sure every guest has eaten.",
+  "ex2": "Our {host} served us hot chai and pakoras."
+ },
+ {
+  "w": "generation",
+  "pos": "noun",
+  "emoji": "👴",
+  "def": "all the people born around the same time",
+  "hi": "पीढ़ी",
+  "ex1": "Three {generations} of our family live in one house.",
+  "ex2": "The younger {generation} spends a lot of time on phones."
+ },
+ {
+  "w": "ancestor",
+  "pos": "noun",
+  "emoji": "🌳",
+  "def": "a family member who lived long ago",
+  "hi": "पूर्वज, पुरखे",
+  "ex1": "Our {ancestors} came from a small village in Rajasthan.",
+  "ex2": "On Shraddh, families pray for their {ancestors}."
+ },
+ {
+  "w": "childhood",
+  "pos": "noun",
+  "emoji": "🪁",
+  "def": "the early years of life before you grow up",
+  "hi": "बचपन",
+  "ex1": "I spent my {childhood} flying kites in Ahmedabad.",
+  "ex2": "She still remembers her {childhood} friends from the village."
+ },
+ {
+  "w": "teenager",
+  "pos": "noun",
+  "emoji": "🧑",
+  "def": "a person between thirteen and nineteen years old",
+  "hi": "किशोर, किशोरी",
+  "ex1": "Most {teenagers} today want their own phone.",
+  "ex2": "As a {teenager}, he loved playing cricket all day."
+ },
+ {
+  "w": "widow",
+  "pos": "noun",
+  "emoji": "🖤",
+  "def": "a woman whose husband has died",
+  "hi": "विधवा",
+  "ex1": "The government gives a monthly pension to every {widow} in need.",
+  "ex2": "After the accident, she became a {widow} at thirty."
+ },
+ {
+  "w": "orphan",
+  "pos": "noun",
+  "emoji": "🧸",
+  "def": "a child whose parents have died",
+  "hi": "अनाथ",
+  "ex1": "The trust runs a home for {orphans} in Kolkata.",
+  "ex2": "He was an {orphan} raised by his grandmother."
+ },
+ {
+  "w": "companion",
+  "pos": "noun",
+  "emoji": "🐕",
+  "def": "a person you spend time or travel with",
+  "hi": "साथी, हमसफ़र",
+  "ex1": "My dog is my best {companion} on evening walks.",
+  "ex2": "My travel {companion} on the train shared his food with me."
+ },
+ {
+  "w": "acquaintance",
+  "pos": "noun",
+  "emoji": "🙂",
+  "def": "a person you know a little but not well",
+  "hi": "जान-पहचान वाला, परिचित",
+  "ex1": "He is just an {acquaintance} from the gym, not a close friend.",
+  "ex2": "I met an old {acquaintance} at the railway station."
+ },
+ {
+  "w": "enemy",
+  "pos": "noun",
+  "emoji": "⚔️",
+  "def": "a person who hates you or fights against you",
+  "hi": "दुश्मन, शत्रु",
+  "ex1": "They were good friends but now they are {enemies}.",
+  "ex2": "Anger is your biggest {enemy}, says my grandfather."
+ },
+ {
+  "w": "rival",
+  "pos": "noun",
+  "emoji": "🥊",
+  "def": "a person you compete against",
+  "hi": "प्रतिद्वंद्वी, विरोधी",
+  "ex1": "India and Pakistan are old {rivals} in cricket.",
+  "ex2": "Her {rival} in the election was her own cousin."
+ },
+ {
+  "w": "friendship",
+  "pos": "noun",
+  "emoji": "🧑‍🤝‍🧑",
+  "def": "the close bond between people who like each other",
+  "hi": "दोस्ती, मित्रता",
+  "ex1": "Our {friendship} started on the first day of school.",
+  "ex2": "Small fights should not end a long {friendship}."
+ },
+ {
+  "w": "argument",
+  "pos": "noun",
+  "emoji": "💢",
+  "def": "an angry talk between people who disagree",
+  "hi": "बहस, कहा-सुनी",
+  "ex1": "My parents had an {argument} about the electricity bill.",
+  "ex2": "The {argument} with the auto driver lasted ten minutes."
+ },
+ {
+  "w": "passenger",
+  "pos": "noun",
+  "emoji": "🧳",
+  "def": "a person travelling in a bus, train or plane",
+  "hi": "यात्री, सवारी",
+  "ex1": "The bus was full, so many {passengers} had to stand.",
+  "ex2": "One {passenger} helped an old woman find her seat."
+ },
+ {
+  "w": "pilgrim",
+  "pos": "noun",
+  "emoji": "🛕",
+  "def": "a person who travels to a holy place",
+  "hi": "तीर्थयात्री",
+  "ex1": "Thousands of {pilgrims} visit Vaishno Devi every year.",
+  "ex2": "The {pilgrims} walked barefoot to the temple."
+ },
+ {
+  "w": "luggage",
+  "pos": "noun",
+  "emoji": "🧳",
+  "def": "the bags you carry when you travel",
+  "hi": "सामान",
+  "ex1": "Keep your {luggage} under the seat in the train.",
+  "ex2": "Our {luggage} was too heavy for the small car."
+ },
+ {
+  "w": "audience",
+  "pos": "noun",
+  "emoji": "🎭",
+  "def": "the people who watch or listen to a show",
+  "hi": "दर्शक, श्रोता",
+  "ex1": "The {audience} clapped loudly after the school play.",
+  "ex2": "The comedy show had a huge {audience} in Mumbai."
+ },
+ {
+  "w": "favour",
+  "pos": "noun",
+  "emoji": "🙏",
+  "def": "something kind you do to help someone",
+  "hi": "एहसान, मदद",
+  "ex1": "Can you do me a {favour} and pick up my parcel?",
+  "ex2": "I owe him a {favour} for helping me move house.",
+  "alt": [
+   "favor"
+  ]
+ },
+ {
+  "w": "reputation",
+  "pos": "noun",
+  "emoji": "🏅",
+  "def": "what people generally think about someone",
+  "hi": "नाम, साख, प्रतिष्ठा",
+  "ex1": "That family has a good {reputation} in the whole town.",
+  "ex2": "One lie can damage your {reputation} forever."
+ },
+ {
+  "w": "appearance",
+  "pos": "noun",
+  "emoji": "🪞",
+  "def": "the way a person looks",
+  "hi": "रूप, शक्ल-सूरत",
+  "ex1": "Don't judge people by their {appearance}.",
+  "ex2": "He changed his {appearance} with a new beard and glasses."
+ },
+ {
+  "w": "beard",
+  "pos": "noun",
+  "emoji": "🧔",
+  "def": "hair growing on a man's chin and cheeks",
+  "hi": "दाढ़ी",
+  "ex1": "My grandfather has a long white {beard}.",
+  "ex2": "He grew a {beard} during the lockdown."
+ },
+ {
+  "w": "wrinkle",
+  "pos": "noun",
+  "emoji": "👵",
+  "def": "a small line on the skin that comes with age",
+  "hi": "झुर्री",
+  "ex1": "Dadi's face has many {wrinkles}, but her smile is bright.",
+  "ex2": "He noticed his first {wrinkle} on his fortieth birthday."
+ },
+ {
+  "w": "venue",
+  "pos": "noun",
+  "emoji": "📍",
+  "def": "the place where an event happens",
+  "hi": "आयोजन की जगह, स्थल",
+  "ex1": "The {venue} for the reception is a big hotel lawn.",
+  "ex2": "They changed the match {venue} because of the rain."
+ },
+ {
+  "w": "tradition",
+  "pos": "noun",
+  "emoji": "🪔",
+  "def": "a custom that people follow for a very long time",
+  "hi": "परंपरा, रिवाज",
+  "ex1": "In our family, it is a {tradition} to eat together on Sundays.",
+  "ex2": "Tying rakhi is an old {tradition} in India."
+ },
+ {
+  "w": "feast",
+  "pos": "noun",
+  "emoji": "🍛",
+  "def": "a big special meal for many people",
+  "hi": "दावत, भोज",
+  "ex1": "After the puja, there was a grand {feast} for everyone.",
+  "ex2": "Eid ended with a delicious {feast} at my friend's house."
+ },
+ {
+  "w": "farewell",
+  "pos": "noun",
+  "emoji": "👋",
+  "def": "the act of saying goodbye when someone leaves",
+  "hi": "विदाई",
+  "ex1": "The juniors organised a {farewell} party for the final-year students.",
+  "ex2": "We said a sad {farewell} to our neighbours at the station."
+ },
+ {
+  "w": "elderly",
+  "pos": "adjective",
+  "emoji": "🧓",
+  "def": "old, used politely about people",
+  "hi": "बुज़ुर्ग, बूढ़ा",
+  "ex1": "Please give your seat to {elderly} passengers on the bus.",
+  "ex2": "My {elderly} neighbour walks in the park every morning."
+ },
+ {
+  "w": "single",
+  "pos": "adjective",
+  "emoji": "🧍‍♂️",
+  "def": "not married",
+  "hi": "अविवाहित, कुंवारा",
+  "ex1": "My aunt is still {single} and very happy.",
+  "ex2": "Relatives keep asking why my brother is {single}."
+ },
+ {
+  "w": "engaged",
+  "pos": "adjective",
+  "emoji": "💍",
+  "def": "having promised to marry someone",
+  "hi": "सगाई हो चुकी, मंगनी हुई",
+  "ex1": "My cousin got {engaged} to her college friend last month.",
+  "ex2": "They have been {engaged} for a year now."
+ },
+ {
+  "w": "handsome",
+  "pos": "adjective",
+  "emoji": "😎",
+  "def": "good-looking, usually said about a man",
+  "hi": "सुंदर, ख़ूबसूरत",
+  "ex1": "The groom looked very {handsome} in his sherwani.",
+  "ex2": "Everyone says my brother is the most {handsome} boy in class."
+ },
+ {
+  "w": "pretty",
+  "pos": "adjective",
+  "emoji": "🌸",
+  "def": "nice to look at, usually said about a girl",
+  "hi": "सुंदर, प्यारी",
+  "ex1": "My little niece looked so {pretty} in her new frock.",
+  "ex2": "She wore a {pretty} yellow dress for the haldi."
+ },
+ {
+  "w": "slim",
+  "pos": "adjective",
+  "emoji": "🧘",
+  "def": "thin in an attractive way",
+  "hi": "दुबला-पतला, छरहरा",
+  "ex1": "She is {slim} because she does yoga every day.",
+  "ex2": "My uncle was {slim} in his college photos."
+ },
+ {
+  "w": "bald",
+  "pos": "adjective",
+  "emoji": "👨‍🦲",
+  "def": "having little or no hair on the head",
+  "hi": "गंजा",
+  "ex1": "My father started going {bald} in his thirties.",
+  "ex2": "The {bald} man in the front row is our principal."
+ },
+ {
+  "w": "cute",
+  "pos": "adjective",
+  "emoji": "🐣",
+  "def": "small and pretty in a way that makes you smile",
+  "hi": "प्यारा, मासूम",
+  "ex1": "The baby looked so {cute} in his tiny kurta.",
+  "ex2": "What a {cute} puppy you have!"
+ },
+ {
+  "w": "curly",
+  "pos": "adjective",
+  "emoji": "➰",
+  "def": "having hair that grows in small round twists",
+  "hi": "घुँघराला",
+  "ex1": "My sister has long, {curly} hair like our mother.",
+  "ex2": "The boy with {curly} hair is my new classmate."
+ },
+ {
+  "w": "attractive",
+  "pos": "adjective",
+  "emoji": "💫",
+  "def": "pleasant to look at",
+  "hi": "आकर्षक, सुंदर",
+  "ex1": "She looked very {attractive} in a simple cotton saree.",
+  "ex2": "He is tall and {attractive}, like a film hero."
+ },
+ {
+  "w": "mutual",
+  "pos": "adjective",
+  "emoji": "🔗",
+  "def": "shared by two or more people",
+  "hi": "आपसी, साझा",
+  "ex1": "We met through a {mutual} friend at a wedding.",
+  "ex2": "Their friendship is based on {mutual} respect."
+ },
+ {
+  "w": "familiar",
+  "pos": "adjective",
+  "emoji": "🫡",
+  "def": "known to you because you have seen it before",
+  "hi": "जाना-पहचाना",
+  "ex1": "Her face looks {familiar}; have we met before?",
+  "ex2": "It was nice to see a {familiar} face in the new city."
+ },
+ {
+  "w": "social",
+  "pos": "adjective",
+  "emoji": "🥳",
+  "def": "related to meeting and spending time with people",
+  "hi": "सामाजिक",
+  "ex1": "Birthdays and weddings are big {social} events in our colony.",
+  "ex2": "College gives you a busy {social} life."
+ },
+ {
+  "w": "distant",
+  "pos": "adjective",
+  "emoji": "🔭",
+  "def": "not closely related in a family",
+  "hi": "दूर का",
+  "ex1": "He is a {distant} cousin of my mother.",
+  "ex2": "Even {distant} relatives came for the wedding."
+ },
+ {
+  "w": "joint",
+  "pos": "adjective",
+  "emoji": "🏘️",
+  "def": "shared by several people or families together",
+  "hi": "संयुक्त, साझा",
+  "ex1": "I grew up in a big {joint} family of fifteen people.",
+  "ex2": "The brothers opened a {joint} bank account."
+ },
+ {
+  "w": "festive",
+  "pos": "adjective",
+  "emoji": "🎆",
+  "def": "happy and full of celebration, as on a holiday",
+  "hi": "त्योहार जैसा, उत्सव का",
+  "ex1": "The whole city is in a {festive} mood during Durga Puja.",
+  "ex2": "Shops are full of {festive} lights in October."
+ },
+ {
+  "w": "formal",
+  "pos": "adjective",
+  "emoji": "👔",
+  "def": "serious and suitable for official occasions",
+  "hi": "औपचारिक",
+  "ex1": "You must wear {formal} clothes to the reception.",
+  "ex2": "He sent a {formal} invitation card to every relative."
+ },
+ {
+  "w": "casual",
+  "pos": "adjective",
+  "emoji": "👕",
+  "def": "relaxed and not formal",
+  "hi": "अनौपचारिक, साधारण",
+  "ex1": "It's just a {casual} dinner, so wear jeans.",
+  "ex2": "We had a {casual} chat with the neighbours on the terrace."
+ },
+ {
+  "w": "grand",
+  "pos": "adjective",
+  "emoji": "🏰",
+  "def": "very big and impressive",
+  "hi": "शानदार, भव्य",
+  "ex1": "They had a {grand} wedding with a thousand guests.",
+  "ex2": "The Ganpati pandal this year is really {grand}."
+ },
+ {
+  "w": "noisy",
+  "pos": "adjective",
+  "emoji": "📢",
+  "def": "making a lot of loud sound",
+  "hi": "शोर भरा, शोरगुल वाला",
+  "ex1": "The baraat was so {noisy} that nobody could sleep.",
+  "ex2": "Our {noisy} neighbours play music until midnight."
+ },
+ {
+  "w": "lively",
+  "pos": "adjective",
+  "emoji": "💃",
+  "def": "full of energy, fun and activity",
+  "hi": "रौनक भरा, जीवंत",
+  "ex1": "The market is very {lively} in the days before Eid.",
+  "ex2": "It was a {lively} party with music and dancing."
+ },
+ {
+  "w": "senior",
+  "pos": "adjective",
+  "emoji": "👵",
+  "def": "older in age",
+  "hi": "वरिष्ठ, उम्र में बड़ा",
+  "ex1": "Railways give ticket discounts to {senior} citizens.",
+  "ex2": "Please let the {senior} members of the family eat first."
+ },
+ {
+  "w": "local",
+  "pos": "adjective",
+  "emoji": "🏙️",
+  "def": "belonging to the area where you live",
+  "hi": "स्थानीय, आसपास का",
+  "ex1": "Ask a {local} shopkeeper for the way to the temple.",
+  "ex2": "We took the {local} train from Dadar to Andheri."
+ },
+ {
+  "w": "foreign",
+  "pos": "adjective",
+  "emoji": "✈️",
+  "def": "from another country",
+  "hi": "विदेशी",
+  "ex1": "Many {foreign} tourists visit the Taj Mahal every day.",
+  "ex2": "She is learning a {foreign} language at college."
+ },
+ {
+  "w": "holy",
+  "pos": "adjective",
+  "emoji": "🕉️",
+  "def": "connected to God or religion and deeply respected",
+  "hi": "पवित्र, पाक",
+  "ex1": "Varanasi is a {holy} city for Hindus.",
+  "ex2": "People take a {holy} dip in the Ganga during Kumbh."
+ },
+ {
+  "w": "fellow",
+  "pos": "adjective",
+  "emoji": "🚌",
+  "def": "being in the same situation or group as you",
+  "hi": "साथी, साथ वाला",
+  "ex1": "I shared my snacks with my {fellow} passengers on the train.",
+  "ex2": "He thanked his {fellow} volunteers after the blood donation camp."
+ },
+ {
+  "w": "former",
+  "pos": "adjective",
+  "emoji": "⏮️",
+  "def": "having been something in the past, not now",
+  "hi": "पूर्व, पहले का",
+  "ex1": "She met her {former} classmates at the reunion.",
+  "ex2": "My {former} neighbour now lives in Bengaluru."
+ },
+ {
+  "w": "abroad",
+  "pos": "adverb",
+  "emoji": "🌍",
+  "def": "in or to another country",
+  "hi": "विदेश में, परदेस में",
+  "ex1": "My elder brother wants to study {abroad} after B.Tech.",
+  "ex2": "Many families have a son or daughter working {abroad}."
+ },
+ {
+  "w": "apart",
+  "pos": "adverb",
+  "emoji": "↕️",
+  "def": "separated by distance or time",
+  "hi": "अलग-अलग, दूर",
+  "ex1": "The two sisters live far {apart}, but they talk every day.",
+  "ex2": "My parents lived {apart} for two years because of work."
+ },
+ {
+  "w": "nearby",
+  "pos": "adverb",
+  "emoji": "📌",
+  "def": "not far away",
+  "hi": "पास में, आसपास",
+  "ex1": "My grandparents live {nearby}, so we visit them often.",
+  "ex2": "Is there a chemist shop {nearby}?"
+ },
+ {
+  "w": "warmly",
+  "pos": "adverb",
+  "emoji": "☀️",
+  "def": "in a friendly and kind way",
+  "hi": "गर्मजोशी से",
+  "ex1": "The family welcomed us {warmly} with tea and snacks.",
+  "ex2": "She hugged her old friend {warmly} at the airport."
+ },
+ {
+  "w": "secretly",
+  "pos": "adverb",
+  "emoji": "🤫",
+  "def": "without other people knowing",
+  "hi": "चुपके से, छुपकर",
+  "ex1": "We {secretly} planned a surprise party for Papa.",
+  "ex2": "He {secretly} met his friends after telling his parents he was studying."
+ },
+ {
+  "w": "publicly",
+  "pos": "adverb",
+  "emoji": "📣",
+  "def": "in front of other people, not in private",
+  "hi": "सबके सामने, खुलेआम",
+  "ex1": "The coach {publicly} praised her for her hard work.",
+  "ex2": "He {publicly} said sorry to his neighbour at the society meeting."
+ }
+]

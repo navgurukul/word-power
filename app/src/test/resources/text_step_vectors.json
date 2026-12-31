@@ -1,0 +1,82 @@
+[
+ {
+  "typed": "आज स्कूल बंद है।",
+  "cleaned": "आज स्कूल बंद है."
+ },
+ {
+  "typed": "एक। दो। तीन।",
+  "cleaned": "एक. दो. तीन."
+ },
+ {
+  "typed": "रुको॥",
+  "cleaned": "रुको."
+ },
+ {
+  "typed": "रुको... अब चलो",
+  "cleaned": "रुको, अब चलो."
+ },
+ {
+  "typed": "रुको… अब चलो।",
+  "cleaned": "रुको, अब चलो."
+ },
+ {
+  "typed": "ठीक है...",
+  "cleaned": "ठीक है."
+ },
+ {
+  "typed": "क्या...?",
+  "cleaned": "क्या?"
+ },
+ {
+  "typed": "हाँ ... , ठीक",
+  "cleaned": "हाँ, ठीक."
+ },
+ {
+  "typed": "उसने कहा, “चलो।”",
+  "cleaned": "उसने कहा, चलो."
+ },
+ {
+  "typed": "She said \"hello\" to me",
+  "cleaned": "She said hello to me."
+ },
+ {
+  "typed": "‘ठीक’ है",
+  "cleaned": "ठीक' है."
+ },
+ {
+  "typed": "it’s fine",
+  "cleaned": "it's fine."
+ },
+ {
+  "typed": "(ठीक है।)",
+  "cleaned": "ठीक है."
+ },
+ {
+  "typed": "ठीक है [शायद]।",
+  "cleaned": "ठीक है शायद."
+ },
+ {
+  "typed": "  दो   जगह \n नई\tलाइन ",
+  "cleaned": "दो जगह नई लाइन."
+ },
+ {
+  "typed": "चलो,",
+  "cleaned": "चलो."
+ },
+ {
+  "typed": "नहीं -",
+  "cleaned": "नहीं."
+ },
+ {
+  "typed": "Really?",
+  "cleaned": "Really?"
+ },
+ {
+  "typed": "वाह!",
+  "cleaned": "वाह!"
+ },
+ {
+  "typed": "",
+  "cleaned": ""
+ }
+]

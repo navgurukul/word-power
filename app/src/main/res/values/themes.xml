@@ -1,0 +1,7 @@
+<resources>
+    <style name="Theme.WordPower" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">@color/bg</item>
+    </style>
+    <color name="bg">#F3F9EB</color>
+    <color name="ic_bg">#E7F4D6</color>
+</resources>

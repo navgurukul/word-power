@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Home-screen widget: today's word. Ella's look: cream card, purple label, Baloo 2 word, Synonym text. -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/widget_root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/widget_bg"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <TextView
+        android:id="@+id/widget_label"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:fontFamily="@font/synonym_bold"
+        android:letterSpacing="0.08"
+        android:text="@string/widget_label"
+        android:textColor="#9347DD"
+        android:textSize="11sp" />
+
+    <TextView
+        android:id="@+id/widget_word"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="2dp"
+        android:ellipsize="end"
+        android:fontFamily="@font/baloo2_extrabold"
+        android:maxLines="1"
+        android:textColor="#262626"
+        android:textSize="28sp" />
+
+    <TextView
+        android:id="@+id/widget_meaning"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:ellipsize="end"
+        android:fontFamily="@font/synonym_semibold"
+        android:maxLines="2"
+        android:textColor="#262626"
+        android:textSize="15sp" />
+
+    <TextView
+        android:id="@+id/widget_example"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="6dp"
+        android:ellipsize="end"
+        android:fontFamily="@font/synonym_semibold"
+        android:maxLines="2"
+        android:textColor="#6B6B6B"
+        android:textSize="13sp" />
+</LinearLayout>

@@ -1,0 +1,860 @@
+[
+ {
+  "w": "jealous",
+  "pos": "adjective",
+  "emoji": "😒",
+  "def": "unhappy because someone has something you want",
+  "hi": "ईर्ष्यालु, जलन रखने वाला",
+  "ex1": "My cousin gets {jealous} when I get new clothes.",
+  "ex2": "She felt {jealous} of her friend's high marks."
+ },
+ {
+  "w": "lonely",
+  "pos": "adjective",
+  "emoji": "🥀",
+  "def": "sad because you have no friends or company",
+  "hi": "अकेला, तनहा",
+  "ex1": "He felt {lonely} in the hostel during the first week.",
+  "ex2": "My grandmother gets {lonely} when we are away."
+ },
+ {
+  "w": "shy",
+  "pos": "adjective",
+  "emoji": "🙈",
+  "def": "nervous and uncomfortable when meeting or talking to people",
+  "hi": "शर्मीला, संकोची",
+  "ex1": "Riya is too {shy} to speak in front of the class.",
+  "ex2": "The new boy was {shy} but very friendly."
+ },
+ {
+  "w": "stubborn",
+  "pos": "adjective",
+  "emoji": "🐐",
+  "def": "not willing to change your ideas or plans",
+  "hi": "ज़िद्दी",
+  "ex1": "My little brother is very {stubborn} about his food.",
+  "ex2": "Don't be so {stubborn}, just listen to Papa once."
+ },
+ {
+  "w": "cheerful",
+  "pos": "adjective",
+  "emoji": "😄",
+  "def": "happy and positive in a way others can see",
+  "hi": "हँसमुख, खुशमिज़ाज",
+  "ex1": "Our school watchman is always {cheerful} in the morning.",
+  "ex2": "She stayed {cheerful} even after missing the train."
+ },
+ {
+  "w": "sincere",
+  "pos": "adjective",
+  "emoji": "💯",
+  "def": "really meaning what you say or feel",
+  "hi": "सच्चा, निष्कपट",
+  "ex1": "Please accept my {sincere} thanks for your help.",
+  "ex2": "He is a {sincere} student who never copies homework."
+ },
+ {
+  "w": "ashamed",
+  "pos": "adjective",
+  "emoji": "😔",
+  "def": "feeling bad because you did something wrong",
+  "hi": "शर्मिंदा, लज्जित",
+  "ex1": "I was {ashamed} of lying to my mother.",
+  "ex2": "He felt {ashamed} after shouting at his little sister."
+ },
+ {
+  "w": "frightened",
+  "pos": "adjective",
+  "emoji": "😨",
+  "def": "afraid of something",
+  "hi": "डरा हुआ, भयभीत",
+  "ex1": "The child was {frightened} by the loud crackers.",
+  "ex2": "Many people are {frightened} of dogs in our lane."
+ },
+ {
+  "w": "calm",
+  "pos": "adjective",
+  "emoji": "😌",
+  "def": "not worried, angry or excited",
+  "hi": "शांत",
+  "ex1": "Stay {calm} and read the question paper carefully.",
+  "ex2": "My father remained {calm} when the car broke down."
+ },
+ {
+  "w": "mature",
+  "pos": "adjective",
+  "emoji": "🧑‍🎓",
+  "def": "thinking and behaving like a sensible adult",
+  "hi": "परिपक्व, समझदार",
+  "ex1": "She is very {mature} for a fifteen-year-old girl.",
+  "ex2": "It was a {mature} decision to save money first."
+ },
+ {
+  "w": "selfish",
+  "pos": "adjective",
+  "emoji": "🤑",
+  "def": "caring only about yourself and not about others",
+  "hi": "स्वार्थी, मतलबी",
+  "ex1": "It was {selfish} of him to eat all the sweets.",
+  "ex2": "Don't be {selfish}, share your notes with Ravi."
+ },
+ {
+  "w": "gentle",
+  "pos": "adjective",
+  "emoji": "🕊️",
+  "def": "kind, calm and soft in the way you behave",
+  "hi": "नरम, कोमल",
+  "ex1": "Our class teacher has a very {gentle} voice.",
+  "ex2": "Be {gentle} with the puppy, it is very small."
+ },
+ {
+  "w": "cruel",
+  "pos": "adjective",
+  "emoji": "😈",
+  "def": "enjoying or causing pain to others",
+  "hi": "क्रूर, निर्दयी",
+  "ex1": "It is {cruel} to throw stones at street dogs.",
+  "ex2": "The villain in the film was a {cruel} man."
+ },
+ {
+  "w": "humble",
+  "pos": "adjective",
+  "emoji": "🙇",
+  "def": "not thinking you are better than other people",
+  "hi": "विनम्र, नम्र",
+  "ex1": "The famous cricketer is still very {humble} and kind.",
+  "ex2": "He stayed {humble} even after becoming rich."
+ },
+ {
+  "w": "loyal",
+  "pos": "adjective",
+  "emoji": "🐕",
+  "def": "always supporting a person, group or cause",
+  "hi": "वफ़ादार",
+  "ex1": "Our dog Moti is very {loyal} to the family.",
+  "ex2": "He has been a {loyal} friend since primary school."
+ },
+ {
+  "w": "arrogant",
+  "pos": "adjective",
+  "emoji": "😤",
+  "def": "behaving as if you are better than everyone",
+  "hi": "घमंडी, अहंकारी",
+  "ex1": "After topping the exam, he became a little {arrogant}.",
+  "ex2": "Nobody likes working with an {arrogant} person."
+ },
+ {
+  "w": "ambitious",
+  "pos": "adjective",
+  "emoji": "🚀",
+  "def": "having a strong wish to be successful",
+  "hi": "महत्वाकांक्षी",
+  "ex1": "She is {ambitious} and wants to become a doctor.",
+  "ex2": "My friend has an {ambitious} plan to start a business."
+ },
+ {
+  "w": "sensible",
+  "pos": "adjective",
+  "emoji": "🧠",
+  "def": "showing good judgement and practical thinking",
+  "hi": "समझदार, सूझबूझ वाला",
+  "ex1": "Taking an umbrella in July is a {sensible} idea.",
+  "ex2": "Priya is {sensible} and never wastes her pocket money."
+ },
+ {
+  "w": "sensitive",
+  "pos": "adjective",
+  "emoji": "🥺",
+  "def": "easily hurt or upset by what others say",
+  "hi": "संवेदनशील, भावुक",
+  "ex1": "He is very {sensitive} about his weight.",
+  "ex2": "Be careful what you say, she is quite {sensitive}."
+ },
+ {
+  "w": "moody",
+  "pos": "adjective",
+  "emoji": "🌦️",
+  "def": "often changing feelings and getting angry or sad quickly",
+  "hi": "तुनकमिज़ाज, चिड़चिड़ा",
+  "ex1": "My sister becomes {moody} when she is hungry.",
+  "ex2": "Teenagers can be {moody} during exam time."
+ },
+ {
+  "w": "furious",
+  "pos": "adjective",
+  "emoji": "😡",
+  "def": "extremely angry",
+  "hi": "आगबबूला, बहुत गुस्से में",
+  "ex1": "Papa was {furious} when he saw my report card.",
+  "ex2": "The passengers were {furious} about the late train."
+ },
+ {
+  "w": "miserable",
+  "pos": "adjective",
+  "emoji": "😩",
+  "def": "very unhappy",
+  "hi": "बहुत दुखी, बेहाल",
+  "ex1": "I felt {miserable} with a cold during Diwali.",
+  "ex2": "He looked {miserable} after India lost the final."
+ },
+ {
+  "w": "bored",
+  "pos": "adjective",
+  "emoji": "🥱",
+  "def": "tired and unhappy because nothing interesting is happening",
+  "hi": "ऊबा हुआ",
+  "ex1": "The children got {bored} during the long speech.",
+  "ex2": "I am {bored} of staying at home all day."
+ },
+ {
+  "w": "delighted",
+  "pos": "adjective",
+  "emoji": "🥰",
+  "def": "very pleased and happy",
+  "hi": "बहुत खुश, प्रसन्न",
+  "ex1": "Grandpa was {delighted} to see us at the station.",
+  "ex2": "We are {delighted} with your exam results."
+ },
+ {
+  "w": "keen",
+  "pos": "adjective",
+  "emoji": "🙋",
+  "def": "wanting to do something very much",
+  "hi": "उत्सुक, इच्छुक",
+  "ex1": "Rahul is {keen} to join the school cricket team.",
+  "ex2": "She is very {keen} on learning English."
+ },
+ {
+  "w": "cautious",
+  "pos": "adjective",
+  "emoji": "⚠️",
+  "def": "careful to avoid danger or problems",
+  "hi": "सतर्क, सावधान",
+  "ex1": "Be {cautious} when crossing the busy road.",
+  "ex2": "My mother is {cautious} about sharing her phone number."
+ },
+ {
+  "w": "modest",
+  "pos": "adjective",
+  "emoji": "🌾",
+  "def": "not talking proudly about your own success",
+  "hi": "विनम्र, सीधा-सादा",
+  "ex1": "Despite winning the prize, she stayed {modest}.",
+  "ex2": "He is {modest} about his singing talent."
+ },
+ {
+  "w": "fond",
+  "pos": "adjective",
+  "emoji": "💕",
+  "def": "liking someone or something very much",
+  "hi": "शौकीन, लगाव रखने वाला",
+  "ex1": "My grandfather is very {fond} of old Hindi songs.",
+  "ex2": "She is {fond} of her little cousins."
+ },
+ {
+  "w": "thoughtful",
+  "pos": "adjective",
+  "emoji": "💭",
+  "def": "caring about other people's feelings and needs",
+  "hi": "ख़याल रखने वाला, विचारशील",
+  "ex1": "It was {thoughtful} of you to bring me tea.",
+  "ex2": "My roommate is {thoughtful} and always keeps the room clean."
+ },
+ {
+  "w": "careless",
+  "pos": "adjective",
+  "emoji": "🤦",
+  "def": "not paying enough attention to what you do",
+  "hi": "लापरवाह",
+  "ex1": "I lost marks because of {careless} spelling mistakes.",
+  "ex2": "He is {careless} with his phone and keeps dropping it."
+ },
+ {
+  "w": "desperate",
+  "pos": "adjective",
+  "emoji": "🆘",
+  "def": "wanting or needing something very much",
+  "hi": "बेताब, बेहद ज़रूरतमंद",
+  "ex1": "After the match, we were {desperate} for cold water.",
+  "ex2": "She was {desperate} to get a seat on the train."
+ },
+ {
+  "w": "hopeful",
+  "pos": "adjective",
+  "emoji": "🌅",
+  "def": "believing that something good will happen",
+  "hi": "आशावान, उम्मीद भरा",
+  "ex1": "Farmers are {hopeful} of a good monsoon this year.",
+  "ex2": "I am {hopeful} about getting the job."
+ },
+ {
+  "w": "sympathy",
+  "pos": "noun",
+  "emoji": "🤝",
+  "def": "a feeling of being sorry for someone's trouble",
+  "hi": "सहानुभूति, हमदर्दी",
+  "ex1": "We all felt {sympathy} for the flood victims.",
+  "ex2": "She showed great {sympathy} when my dog died."
+ },
+ {
+  "w": "temper",
+  "pos": "noun",
+  "emoji": "🌋",
+  "def": "a tendency to become angry quickly",
+  "hi": "गुस्सा, मिज़ाज",
+  "ex1": "My uncle has a very short {temper}.",
+  "ex2": "Try not to lose your {temper} with the shopkeeper."
+ },
+ {
+  "w": "guilt",
+  "pos": "noun",
+  "emoji": "😣",
+  "def": "a bad feeling after doing something wrong",
+  "hi": "अपराधबोध, ग्लानि",
+  "ex1": "He felt deep {guilt} after breaking his friend's phone.",
+  "ex2": "The {guilt} of lying kept her awake at night."
+ },
+ {
+  "w": "pride",
+  "pos": "noun",
+  "emoji": "🦚",
+  "def": "a happy feeling about something good you or others did",
+  "hi": "गर्व",
+  "ex1": "My parents watched my dance with {pride}.",
+  "ex2": "We feel great {pride} in our Indian team."
+ },
+ {
+  "w": "mood",
+  "pos": "noun",
+  "emoji": "🎭",
+  "def": "how someone feels at a particular time",
+  "hi": "मिज़ाज, मन की हालत",
+  "ex1": "Papa is in a good {mood} today.",
+  "ex2": "The rain put everyone in a lazy {mood}."
+ },
+ {
+  "w": "fear",
+  "pos": "noun",
+  "emoji": "😱",
+  "def": "the feeling you have when you think you are in danger",
+  "hi": "डर, भय",
+  "ex1": "She has a {fear} of high places.",
+  "ex2": "His {fear} of exams made him sick."
+ },
+ {
+  "w": "anger",
+  "pos": "noun",
+  "emoji": "💢",
+  "def": "the strong feeling you have when someone treats you badly",
+  "hi": "गुस्सा, क्रोध",
+  "ex1": "He shouted in {anger} at the rude driver.",
+  "ex2": "Try to control your {anger} during arguments."
+ },
+ {
+  "w": "joy",
+  "pos": "noun",
+  "emoji": "🎉",
+  "def": "a feeling of great happiness",
+  "hi": "खुशी, आनंद",
+  "ex1": "The whole village was full of {joy} on Holi.",
+  "ex2": "Tears of {joy} came to her eyes."
+ },
+ {
+  "w": "sorrow",
+  "pos": "noun",
+  "emoji": "😢",
+  "def": "a feeling of deep sadness",
+  "hi": "दुख, शोक",
+  "ex1": "The news of his death brought great {sorrow}.",
+  "ex2": "She hid her {sorrow} behind a smile."
+ },
+ {
+  "w": "affection",
+  "pos": "noun",
+  "emoji": "🤗",
+  "def": "a feeling of liking and caring for someone",
+  "hi": "स्नेह, लगाव, प्यार",
+  "ex1": "Grandma shows her {affection} by cooking our favourite food.",
+  "ex2": "He has a lot of {affection} for his old teacher."
+ },
+ {
+  "w": "courage",
+  "pos": "noun",
+  "emoji": "🦁",
+  "def": "the ability to do something difficult or dangerous",
+  "hi": "हिम्मत, साहस",
+  "ex1": "It takes {courage} to speak in front of everyone.",
+  "ex2": "She showed great {courage} in saving the child."
+ },
+ {
+  "w": "envy",
+  "pos": "noun",
+  "emoji": "💚",
+  "def": "a wish to have what someone else has",
+  "hi": "ईर्ष्या, जलन",
+  "ex1": "His new bike filled his friends with {envy}.",
+  "ex2": "She looked at the topper with {envy}."
+ },
+ {
+  "w": "attitude",
+  "pos": "noun",
+  "emoji": "🧭",
+  "def": "the way you think and feel about something",
+  "hi": "रवैया, नज़रिया",
+  "ex1": "A positive {attitude} helps you in every exam.",
+  "ex2": "His {attitude} towards work has changed a lot."
+ },
+ {
+  "w": "manners",
+  "pos": "noun",
+  "emoji": "🍽️",
+  "def": "polite ways of behaving in front of others",
+  "hi": "तौर-तरीके, शिष्टाचार",
+  "ex1": "Good {manners} are taught at home first.",
+  "ex2": "It is bad {manners} to talk with food in your mouth."
+ },
+ {
+  "w": "character",
+  "pos": "noun",
+  "emoji": "🧩",
+  "def": "the qualities that make a person who they are",
+  "hi": "चरित्र, स्वभाव",
+  "ex1": "My grandfather is a man of strong {character}.",
+  "ex2": "Helping others shows a good {character}."
+ },
+ {
+  "w": "personality",
+  "pos": "noun",
+  "emoji": "🌟",
+  "def": "the type of person you are and how you behave",
+  "hi": "व्यक्तित्व",
+  "ex1": "She has a bright and friendly {personality}.",
+  "ex2": "His {personality} makes him popular in college."
+ },
+ {
+  "w": "emotion",
+  "pos": "noun",
+  "emoji": "❤️",
+  "def": "a strong feeling such as love, fear or anger",
+  "hi": "भावना, जज़्बात",
+  "ex1": "He could not hide his {emotion} at the farewell.",
+  "ex2": "Music can bring out strong {emotions} in people."
+ },
+ {
+  "w": "tension",
+  "pos": "noun",
+  "emoji": "🪢",
+  "def": "a nervous or unfriendly feeling between people",
+  "hi": "तनाव, मनमुटाव",
+  "ex1": "There was {tension} in the house before the results.",
+  "ex2": "The joke helped to reduce the {tension} in the room."
+ },
+ {
+  "w": "stress",
+  "pos": "noun",
+  "emoji": "🤯",
+  "def": "worry caused by problems or too much work",
+  "hi": "तनाव, दबाव",
+  "ex1": "Board exams cause a lot of {stress} for students.",
+  "ex2": "Yoga helps my mother deal with {stress}."
+ },
+ {
+  "w": "pleasure",
+  "pos": "noun",
+  "emoji": "😊",
+  "def": "a feeling of happiness or enjoyment",
+  "hi": "खुशी, आनंद, मज़ा",
+  "ex1": "Reading stories gives me great {pleasure}.",
+  "ex2": "It was a {pleasure} to meet your parents."
+ },
+ {
+  "w": "kindness",
+  "pos": "noun",
+  "emoji": "💝",
+  "def": "the quality of being friendly and helpful to others",
+  "hi": "दयालुता, मेहरबानी",
+  "ex1": "Thank you for your {kindness} during my illness.",
+  "ex2": "Small acts of {kindness} can make someone's day."
+ },
+ {
+  "w": "mercy",
+  "pos": "noun",
+  "emoji": "🙏",
+  "def": "kindness shown to someone instead of punishing them",
+  "hi": "दया, रहम",
+  "ex1": "The thief begged the crowd for {mercy}.",
+  "ex2": "The teacher showed {mercy} and gave him another chance."
+ },
+ {
+  "w": "despair",
+  "pos": "noun",
+  "emoji": "🕳️",
+  "def": "the feeling that there is no hope at all",
+  "hi": "हताशा, घोर निराशा",
+  "ex1": "The farmer cried in {despair} when the crops failed.",
+  "ex2": "Don't give up in {despair}, try once more."
+ },
+ {
+  "w": "hatred",
+  "pos": "noun",
+  "emoji": "🖤",
+  "def": "a very strong feeling of not liking someone",
+  "hi": "नफ़रत, घृणा",
+  "ex1": "Films should not spread {hatred} between communities.",
+  "ex2": "There was no {hatred} in her heart for him."
+ },
+ {
+  "w": "grief",
+  "pos": "noun",
+  "emoji": "💔",
+  "def": "great sadness, especially when someone dies",
+  "hi": "शोक, गहरा दुख",
+  "ex1": "The family was in {grief} after Dadi passed away.",
+  "ex2": "Friends helped him through his {grief}."
+ },
+ {
+  "w": "humour",
+  "pos": "noun",
+  "emoji": "🤡",
+  "def": "the ability to find things funny or make people laugh",
+  "hi": "हास्य, विनोद",
+  "ex1": "Our maths teacher has a great sense of {humour}.",
+  "ex2": "He told the story with a lot of {humour}.",
+  "alt": [
+   "humor"
+  ]
+ },
+ {
+  "w": "enthusiasm",
+  "pos": "noun",
+  "emoji": "🔥",
+  "def": "a strong feeling of interest and excitement",
+  "hi": "जोश, उत्साह",
+  "ex1": "The students prepared for the annual day with {enthusiasm}.",
+  "ex2": "His {enthusiasm} for cricket never ends."
+ },
+ {
+  "w": "frustration",
+  "pos": "noun",
+  "emoji": "😫",
+  "def": "an angry feeling when you cannot do or get something",
+  "hi": "झुंझलाहट, खीज",
+  "ex1": "She cried in {frustration} when the app kept crashing.",
+  "ex2": "Slow internet causes a lot of {frustration}."
+ },
+ {
+  "w": "satisfy",
+  "pos": "verb",
+  "emoji": "👌",
+  "def": "to make someone happy by giving what they want",
+  "hi": "संतुष्ट करना",
+  "ex1": "Nothing seems to {satisfy} my younger brother.",
+  "ex2": "The answer did not {satisfy} the teacher."
+ },
+ {
+  "w": "tolerate",
+  "pos": "verb",
+  "emoji": "😬",
+  "def": "to accept something unpleasant without complaining",
+  "hi": "सहन करना, बर्दाश्त करना",
+  "ex1": "I cannot {tolerate} noise while I am studying.",
+  "ex2": "Our principal does not {tolerate} bad behaviour."
+ },
+ {
+  "w": "panic",
+  "pos": "verb",
+  "emoji": "🫨",
+  "def": "to suddenly feel so afraid you cannot think clearly",
+  "hi": "घबरा जाना",
+  "ex1": "Don't {panic} if you forget an answer in the exam.",
+  "ex2": "She {panicked} when she could not find her ticket."
+ },
+ {
+  "w": "admire",
+  "pos": "verb",
+  "emoji": "🤩",
+  "def": "to like and respect someone very much",
+  "hi": "सराहना करना, कायल होना",
+  "ex1": "I really {admire} my mother's hard work.",
+  "ex2": "Many young people {admire} Dhoni for his calm nature."
+ },
+ {
+  "w": "adore",
+  "pos": "verb",
+  "emoji": "😍",
+  "def": "to love someone or something very much",
+  "hi": "बहुत प्यार करना, जान छिड़कना",
+  "ex1": "All the children in our family {adore} their grandmother.",
+  "ex2": "I {adore} the smell of fresh rain on soil."
+ },
+ {
+  "w": "scare",
+  "pos": "verb",
+  "emoji": "👻",
+  "def": "to make someone feel afraid",
+  "hi": "डराना",
+  "ex1": "Loud thunder can {scare} small children.",
+  "ex2": "My brother tried to {scare} me with a toy snake."
+ },
+ {
+  "w": "disturb",
+  "pos": "verb",
+  "emoji": "🔕",
+  "def": "to stop someone from working, resting or sleeping",
+  "hi": "खलल डालना, परेशान करना",
+  "ex1": "Please don't {disturb} Didi, she is studying.",
+  "ex2": "The loud music {disturbed} our sleep last night."
+ },
+ {
+  "w": "irritate",
+  "pos": "verb",
+  "emoji": "😠",
+  "def": "to make someone a little angry again and again",
+  "hi": "खिझाना, परेशान करना",
+  "ex1": "Loud phone calls on the bus really {irritate} me.",
+  "ex2": "His constant questions {irritated} the shopkeeper."
+ },
+ {
+  "w": "offend",
+  "pos": "verb",
+  "emoji": "😾",
+  "def": "to make someone upset by doing or saying something rude",
+  "hi": "नाराज़ करना, ठेस पहुँचाना",
+  "ex1": "I didn't mean to {offend} you with my joke.",
+  "ex2": "Some people were {offended} by the advertisement."
+ },
+ {
+  "w": "insult",
+  "pos": "verb",
+  "emoji": "🗯️",
+  "def": "to say or do something rude to hurt someone",
+  "hi": "अपमान करना, बेइज़्ज़ती करना",
+  "ex1": "Never {insult} anyone because of their clothes.",
+  "ex2": "He felt {insulted} when they laughed at his accent."
+ },
+ {
+  "w": "forgive",
+  "pos": "verb",
+  "emoji": "🕊️",
+  "def": "to stop being angry with someone who did wrong",
+  "hi": "माफ़ करना",
+  "ex1": "Please {forgive} me for breaking your pen.",
+  "ex2": "She {forgave} her friend after a long talk."
+ },
+ {
+  "w": "blame",
+  "pos": "verb",
+  "emoji": "👉",
+  "def": "to say someone is responsible for something bad",
+  "hi": "दोष देना, इल्ज़ाम लगाना",
+  "ex1": "Don't {blame} your brother for your own mistake.",
+  "ex2": "Everyone {blamed} the rain for the traffic jam."
+ },
+ {
+  "w": "praise",
+  "pos": "verb",
+  "emoji": "👏",
+  "def": "to say that someone has done something well",
+  "hi": "तारीफ़ करना, प्रशंसा करना",
+  "ex1": "The coach {praised} the team after the win.",
+  "ex2": "Teachers should {praise} students for their effort."
+ },
+ {
+  "w": "respect",
+  "pos": "verb",
+  "emoji": "🫡",
+  "def": "to have a good opinion of someone and treat them well",
+  "hi": "इज़्ज़त करना, सम्मान करना",
+  "ex1": "We should always {respect} our elders and teachers.",
+  "ex2": "Everyone in the office {respects} her honesty."
+ },
+ {
+  "w": "trust",
+  "pos": "verb",
+  "emoji": "🤞",
+  "def": "to believe that someone is good and will not lie",
+  "hi": "भरोसा करना, विश्वास करना",
+  "ex1": "I {trust} my best friend with all my secrets.",
+  "ex2": "Never {trust} strangers who call asking for money."
+ },
+ {
+  "w": "tease",
+  "pos": "verb",
+  "emoji": "😜",
+  "def": "to laugh at someone in a playful or unkind way",
+  "hi": "छेड़ना, चिढ़ाना",
+  "ex1": "My cousins {tease} me about my curly hair.",
+  "ex2": "Stop {teasing} your sister, she is about to cry."
+ },
+ {
+  "w": "bully",
+  "pos": "verb",
+  "emoji": "👊",
+  "def": "to frighten or hurt a weaker person again and again",
+  "hi": "डराना-धमकाना, सताना",
+  "ex1": "Older boys should never {bully} the juniors.",
+  "ex2": "He was {bullied} in his old school."
+ },
+ {
+  "w": "frown",
+  "pos": "verb",
+  "emoji": "☹️",
+  "def": "to move your eyebrows together because you are unhappy",
+  "hi": "भौंहें चढ़ाना, त्योरी चढ़ाना",
+  "ex1": "The teacher {frowned} at the noisy students.",
+  "ex2": "Why do you {frown} every time I sing?"
+ },
+ {
+  "w": "sigh",
+  "pos": "verb",
+  "emoji": "😮‍💨",
+  "def": "to breathe out loudly because you are tired or sad",
+  "hi": "आह भरना",
+  "ex1": "She {sighed} when she saw the long queue.",
+  "ex2": "He {sighs} whenever someone mentions maths homework."
+ },
+ {
+  "w": "blush",
+  "pos": "verb",
+  "emoji": "☺️",
+  "def": "to become red in the face because you feel shy",
+  "hi": "शर्म से लाल होना",
+  "ex1": "She {blushed} when everyone sang happy birthday.",
+  "ex2": "He always {blushes} when the teacher praises him."
+ },
+ {
+  "w": "behave",
+  "pos": "verb",
+  "emoji": "🧒",
+  "def": "to act in a particular way, especially politely",
+  "hi": "बर्ताव करना, व्यवहार करना",
+  "ex1": "Please {behave} nicely at your uncle's wedding.",
+  "ex2": "The children {behaved} well during the train journey."
+ },
+ {
+  "w": "suffer",
+  "pos": "verb",
+  "emoji": "🤕",
+  "def": "to feel pain, sadness or difficulty",
+  "hi": "कष्ट सहना, तकलीफ़ झेलना",
+  "ex1": "Many families {suffer} during the floods every year.",
+  "ex2": "She {suffered} a lot after losing her job."
+ },
+ {
+  "w": "overcome",
+  "pos": "verb",
+  "emoji": "🏔️",
+  "def": "to succeed in controlling a problem or feeling",
+  "hi": "काबू पाना, पार पाना",
+  "ex1": "He worked hard to {overcome} his fear of water.",
+  "ex2": "She {overcame} her shyness and joined the drama club."
+ },
+ {
+  "w": "cope",
+  "pos": "verb",
+  "emoji": "🧗",
+  "def": "to deal successfully with something difficult",
+  "hi": "सँभालना, निपटना",
+  "ex1": "How do you {cope} with so much homework?",
+  "ex2": "She is learning to {cope} with life in a big city."
+ },
+ {
+  "w": "deserve",
+  "pos": "verb",
+  "emoji": "🏅",
+  "def": "to have earned something because of what you did",
+  "hi": "हक़दार होना, लायक होना",
+  "ex1": "You {deserve} a holiday after all that hard work.",
+  "ex2": "He did not {deserve} such harsh punishment."
+ },
+ {
+  "w": "ignore",
+  "pos": "verb",
+  "emoji": "🙉",
+  "def": "to pay no attention to someone or something",
+  "hi": "नज़रअंदाज़ करना, अनदेखा करना",
+  "ex1": "Just {ignore} the rude comments on your post.",
+  "ex2": "She {ignored} me when I waved at her."
+ },
+ {
+  "w": "betray",
+  "pos": "verb",
+  "emoji": "🗡️",
+  "def": "to hurt someone who trusted you by being disloyal",
+  "hi": "धोखा देना, विश्वासघात करना",
+  "ex1": "A true friend will never {betray} you.",
+  "ex2": "He felt {betrayed} when his friend told his secret."
+ },
+ {
+  "w": "impress",
+  "pos": "verb",
+  "emoji": "✨",
+  "def": "to make someone admire you",
+  "hi": "प्रभावित करना",
+  "ex1": "Her speech {impressed} all the judges.",
+  "ex2": "He wore a new shirt to {impress} the interviewer."
+ },
+ {
+  "w": "inspire",
+  "pos": "verb",
+  "emoji": "💡",
+  "def": "to give someone the wish and energy to do something",
+  "hi": "प्रेरित करना, प्रेरणा देना",
+  "ex1": "Kalam's life continues to {inspire} young students.",
+  "ex2": "My teacher {inspired} me to start writing poems."
+ },
+ {
+  "w": "bother",
+  "pos": "verb",
+  "emoji": "😟",
+  "def": "to make someone feel worried or upset",
+  "hi": "परेशान करना, तंग करना",
+  "ex1": "Does the noise from the road {bother} you?",
+  "ex2": "It {bothers} me when people throw garbage on the street."
+ },
+ {
+  "w": "gladly",
+  "pos": "adverb",
+  "emoji": "😀",
+  "def": "happily and willingly",
+  "hi": "खुशी-खुशी, खुशी से",
+  "ex1": "I will {gladly} help you with your project.",
+  "ex2": "She {gladly} shared her lunch with the new girl."
+ },
+ {
+  "w": "deliberately",
+  "pos": "adverb",
+  "emoji": "🎯",
+  "def": "on purpose, not by accident",
+  "hi": "जानबूझकर",
+  "ex1": "He {deliberately} left his homework at home.",
+  "ex2": "I think she {deliberately} ignored my message."
+ },
+ {
+  "w": "willingly",
+  "pos": "adverb",
+  "emoji": "🙌",
+  "def": "because you want to, not because you are forced",
+  "hi": "अपनी मर्ज़ी से, स्वेच्छा से",
+  "ex1": "The students {willingly} cleaned the school ground.",
+  "ex2": "He {willingly} gave up his seat for the old woman."
+ },
+ {
+  "w": "reluctantly",
+  "pos": "adverb",
+  "emoji": "🫤",
+  "def": "without wanting to do something",
+  "hi": "बेमन से, अनिच्छा से",
+  "ex1": "He {reluctantly} switched off the TV and studied.",
+  "ex2": "She {reluctantly} agreed to go to the party."
+ },
+ {
+  "w": "eagerly",
+  "pos": "adverb",
+  "emoji": "👀",
+  "def": "in a way that shows you really want something",
+  "hi": "बेसब्री से, उत्सुकता से",
+  "ex1": "We {eagerly} waited for the results to come out.",
+  "ex2": "The kids ran {eagerly} towards the ice cream cart."
+ }
+]

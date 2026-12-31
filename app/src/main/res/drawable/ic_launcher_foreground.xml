@@ -1,0 +1,51 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp" android:viewportWidth="108" android:viewportHeight="108">
+    <!-- Match the artwork in store/icon.html. -->
+    <group android:pivotX="54" android:pivotY="54" android:scaleX="0.95" android:scaleY="0.95">
+        <!-- Original Ella mobile app mark, uniformly scaled and positioned. -->
+        <group android:translateX="29.98" android:translateY="29.56" android:scaleX="0.079" android:scaleY="0.079">
+            <path android:fillColor="#9347DD" android:strokeColor="#FFFFFF" android:strokeWidth="8"
+                android:strokeLineCap="round" android:strokeLineJoin="round"
+                android:pathData="M400 86 C366 73 334 63 299 63 C153 63 35 175 35 316 C35 453 151 563 297 563 C443 563
+                    559 453 559 317 C559 261 541 211 505 168 C522 155 538 137 545 121 C555 98 541 77 518 76
+                    C499 75 483 87 466 110 C471 90 474 70 468 57 C461 39 441 34 423 41 C405 49 398 67 400
+                    86 Z"/>
+            <group android:pivotX="187.5" android:pivotY="236" android:rotation="10">
+                <path android:fillColor="#000000"
+                    android:pathData="M149,236 A38.5,47.5 0,1 0,226,236 A38.5,47.5 0,1 0,149,236 Z"/>
+            </group>
+            <group android:pivotX="313.5" android:pivotY="260.5" android:rotation="10">
+                <path android:fillColor="#000000"
+                    android:pathData="M275,260.5 A38.5,47.5 0,1 0,352,260.5 A38.5,47.5 0,1 0,275,260.5 Z"/>
+            </group>
+            <path android:fillColor="#FFFFFF"
+                android:pathData="M204 216 C207 229 211 233 220 236 C211 239 207 245 204 258 C201 245 197 239 188 236
+                    C197 233 201 229 204 216 Z"/>
+            <path android:fillColor="#FFFFFF"
+                android:pathData="M329 240 C332 253 336 257 345 260 C336 263 332 269 329 282 C326 269 322 263 313 260
+                    C322 257 326 253 329 240 Z"/>
+        </group>
+        <group android:translateX="-6" android:translateY="9.2"
+            android:pivotX="37" android:pivotY="36" android:rotation="-15">
+            <path android:fillColor="#FF3181" android:strokeColor="#FFFFFF"
+                android:strokeWidth="0.85" android:strokeLineJoin="round"
+                android:pathData="M34.2,30.5 C35.3,30.1 36.2,31.6 35.3,32.5 C33.8,33.5 32.9,34.5 32.6,35.6 C34.6,35.4
+                    36.0,36.8 36.0,38.6 C36.0,40.5 34.6,42 32.8,42 C30.9,42 29.5,40.5 29.5,38.4 C29.5,35.3
+                    31.3,32.3 34.2,30.5 Z M42.0,30.5 C43.1,30.1 44.0,31.6 43.1,32.5 C41.6,33.5 40.7,34.5
+                    40.4,35.6 C42.4,35.4 43.8,36.8 43.8,38.6 C43.8,40.5 42.4,42 40.6,42 C38.7,42 37.3,40.5
+                    37.3,38.4 C37.3,35.3 39.1,32.3 42.0,30.5 Z"/>
+        </group>
+        <group android:pivotX="54" android:pivotY="54" android:rotation="180">
+            <group android:translateX="-6" android:translateY="9.2"
+                android:pivotX="37" android:pivotY="36" android:rotation="-15">
+                <path android:fillColor="#FF3181" android:strokeColor="#FFFFFF"
+                    android:strokeWidth="0.85" android:strokeLineJoin="round"
+                    android:pathData="M34.2,30.5 C35.3,30.1 36.2,31.6 35.3,32.5 C33.8,33.5 32.9,34.5 32.6,35.6 C34.6,35.4
+                        36.0,36.8 36.0,38.6 C36.0,40.5 34.6,42 32.8,42 C30.9,42 29.5,40.5 29.5,38.4 C29.5,35.3
+                        31.3,32.3 34.2,30.5 Z M42.0,30.5 C43.1,30.1 44.0,31.6 43.1,32.5 C41.6,33.5 40.7,34.5
+                        40.4,35.6 C42.4,35.4 43.8,36.8 43.8,38.6 C43.8,40.5 42.4,42 40.6,42 C38.7,42 37.3,40.5
+                        37.3,38.4 C37.3,35.3 39.1,32.3 42.0,30.5 Z"/>
+            </group>
+        </group>
+    </group>
+</vector>

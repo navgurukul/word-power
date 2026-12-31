@@ -1,0 +1,276 @@
+[
+ {
+  "w": "borrow",
+  "pos": "verb",
+  "emoji": "📚",
+  "def": "to take something and give it back later",
+  "hi": "उधार लेना",
+  "ex1": "Can I {borrow} your pen for a minute?",
+  "ex2": "She {borrowed} money from her brother."
+ },
+ {
+  "w": "lend",
+  "pos": "verb",
+  "emoji": "🤝",
+  "def": "to give something to someone for a short time",
+  "hi": "उधार देना",
+  "ex1": "Could you {lend} me your notes?",
+  "ex2": "My uncle {lent} us his car."
+ },
+ {
+  "w": "improve",
+  "pos": "verb",
+  "emoji": "📈",
+  "def": "to make or become better",
+  "hi": "सुधारना, बेहतर करना",
+  "ex1": "I read every day to {improve} my English.",
+  "ex2": "His handwriting has {improved} a lot."
+ },
+ {
+  "w": "avoid",
+  "pos": "verb",
+  "emoji": "🚫",
+  "def": "to keep away from something",
+  "hi": "टालना, बचना",
+  "ex1": "Try to {avoid} junk food before exams.",
+  "ex2": "She took another road to {avoid} the traffic."
+ },
+ {
+  "w": "decide",
+  "pos": "verb",
+  "emoji": "🤔",
+  "def": "to choose after thinking",
+  "hi": "तय करना, फ़ैसला करना",
+  "ex1": "We need to {decide} where to eat.",
+  "ex2": "He {decided} to learn coding."
+ },
+ {
+  "w": "explain",
+  "pos": "verb",
+  "emoji": "🗣️",
+  "def": "to make something clear by telling about it",
+  "hi": "समझाना",
+  "ex1": "Can you {explain} this question to me?",
+  "ex2": "The teacher {explained} the rule again."
+ },
+ {
+  "w": "prepare",
+  "pos": "verb",
+  "emoji": "🧳",
+  "def": "to get ready for something",
+  "hi": "तैयारी करना",
+  "ex1": "I {prepare} my bag the night before school.",
+  "ex2": "They are {preparing} for the interview."
+ },
+ {
+  "w": "forget",
+  "pos": "verb",
+  "emoji": "💭",
+  "def": "to not remember",
+  "hi": "भूलना",
+  "ex1": "Don't {forget} to drink water.",
+  "ex2": "I {forgot} my password again."
+ },
+ {
+  "w": "remind",
+  "pos": "verb",
+  "emoji": "⏰",
+  "def": "to help someone remember",
+  "hi": "याद दिलाना",
+  "ex1": "Please {remind} me to call Mom.",
+  "ex2": "This song {reminds} me of my village."
+ },
+ {
+  "w": "expect",
+  "pos": "verb",
+  "emoji": "🔮",
+  "def": "to think that something will happen",
+  "hi": "उम्मीद करना",
+  "ex1": "I {expect} the bus to come at eight.",
+  "ex2": "We didn't {expect} so many people."
+ },
+ {
+  "w": "allow",
+  "pos": "verb",
+  "emoji": "✅",
+  "def": "to let someone do something",
+  "hi": "अनुमति देना",
+  "ex1": "Phones are not {allowed} in the exam hall.",
+  "ex2": "My parents {allow} me to stay out till seven."
+ },
+ {
+  "w": "hurry",
+  "pos": "verb",
+  "emoji": "🏃",
+  "def": "to move or do things quickly",
+  "hi": "जल्दी करना",
+  "ex1": "We must {hurry} or we will be late.",
+  "ex2": "There is no need to {hurry}."
+ },
+ {
+  "w": "nervous",
+  "pos": "adjective",
+  "emoji": "😬",
+  "def": "worried and a little afraid",
+  "hi": "घबराया हुआ",
+  "ex1": "I feel {nervous} before speaking on stage.",
+  "ex2": "She was {nervous} on her first day."
+ },
+ {
+  "w": "proud",
+  "pos": "adjective",
+  "emoji": "🦚",
+  "def": "happy about something you or someone close to you did",
+  "hi": "गर्वित, गर्व महसूस करना",
+  "ex1": "My parents are {proud} of me.",
+  "ex2": "He felt {proud} when he finished the race."
+ },
+ {
+  "w": "upset",
+  "pos": "adjective",
+  "emoji": "😟",
+  "def": "unhappy or worried because of something",
+  "hi": "परेशान, दुखी",
+  "ex1": "She was {upset} about her low marks.",
+  "ex2": "Don't be {upset}, we can try again."
+ },
+ {
+  "w": "polite",
+  "pos": "adjective",
+  "emoji": "🙇",
+  "def": "speaking and acting in a kind, respectful way",
+  "hi": "विनम्र",
+  "ex1": "It is {polite} to say thank you.",
+  "ex2": "The shopkeeper was very {polite}."
+ },
+ {
+  "w": "rude",
+  "pos": "adjective",
+  "emoji": "😤",
+  "def": "not polite",
+  "hi": "असभ्य, बदतमीज़",
+  "ex1": "It is {rude} to interrupt people.",
+  "ex2": "He said something {rude} and left."
+ },
+ {
+  "w": "honest",
+  "pos": "adjective",
+  "emoji": "🤞",
+  "def": "always telling the truth",
+  "hi": "ईमानदार",
+  "ex1": "Be {honest} with your friends.",
+  "ex2": "Thank you for your {honest} answer."
+ },
+ {
+  "w": "careful",
+  "pos": "adjective",
+  "emoji": "⚠️",
+  "def": "thinking about what you do so you avoid mistakes or danger",
+  "hi": "सावधान",
+  "ex1": "Be {careful} with the hot pan.",
+  "ex2": "She is a {careful} driver."
+ },
+ {
+  "w": "quiet",
+  "pos": "adjective",
+  "emoji": "🤫",
+  "def": "making little or no noise",
+  "hi": "शांत",
+  "ex1": "The library is very {quiet}.",
+  "ex2": "Please be {quiet} during the test."
+ },
+ {
+  "w": "crowded",
+  "pos": "adjective",
+  "emoji": "👥",
+  "def": "full of people",
+  "hi": "भीड़-भाड़ वाला",
+  "ex1": "The market is {crowded} on Sundays.",
+  "ex2": "We got into a {crowded} bus."
+ },
+ {
+  "w": "cheap",
+  "pos": "adjective",
+  "emoji": "🏷️",
+  "def": "low in price",
+  "hi": "सस्ता",
+  "ex1": "These shoes were really {cheap}.",
+  "ex2": "Is there a {cheap} hotel nearby?"
+ },
+ {
+  "w": "expensive",
+  "pos": "adjective",
+  "emoji": "💰",
+  "def": "costing a lot of money",
+  "hi": "महँगा",
+  "ex1": "Phones are getting more {expensive}.",
+  "ex2": "That restaurant is too {expensive} for us."
+ },
+ {
+  "w": "healthy",
+  "pos": "adjective",
+  "emoji": "🥗",
+  "def": "good for your body; not sick",
+  "hi": "स्वस्थ, सेहतमंद",
+  "ex1": "Fruit is a {healthy} snack.",
+  "ex2": "Exercise keeps you {healthy}."
+ },
+ {
+  "w": "comfortable",
+  "pos": "adjective",
+  "emoji": "🛋️",
+  "def": "pleasant to wear, sit in, or be in",
+  "hi": "आरामदायक",
+  "ex1": "These shoes are very {comfortable}.",
+  "ex2": "Please make yourself {comfortable}."
+ },
+ {
+  "w": "neighbour",
+  "pos": "noun",
+  "emoji": "🏘️",
+  "def": "a person who lives near you",
+  "hi": "पड़ोसी",
+  "ex1": "Our {neighbour} has a big dog.",
+  "ex2": "I asked my {neighbours} for help.",
+  "alt": [
+   "neighbor",
+   "neighbors"
+  ]
+ },
+ {
+  "w": "journey",
+  "pos": "noun",
+  "emoji": "🚆",
+  "def": "travelling from one place to another",
+  "hi": "यात्रा, सफ़र",
+  "ex1": "The {journey} to Delhi takes ten hours.",
+  "ex2": "Have a safe {journey}!"
+ },
+ {
+  "w": "mistake",
+  "pos": "noun",
+  "emoji": "❌",
+  "def": "something done wrong",
+  "hi": "गलती",
+  "ex1": "Everyone makes {mistakes}.",
+  "ex2": "I made a {mistake} in my answer."
+ },
+ {
+  "w": "advice",
+  "pos": "noun",
+  "emoji": "💡",
+  "def": "an opinion about what someone should do",
+  "hi": "सलाह",
+  "ex1": "Can I give you some {advice}?",
+  "ex2": "My teacher's {advice} helped me a lot."
+ },
+ {
+  "w": "habit",
+  "pos": "noun",
+  "emoji": "🔁",
+  "def": "something you do often, almost without thinking",
+  "hi": "आदत",
+  "ex1": "Reading at night is a good {habit}.",
+  "ex2": "Biting your nails is a bad {habit}."
+ }
+]

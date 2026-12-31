@@ -1,0 +1,59 @@
+# The iPhone app around the shared Kotlin code. Generate the Xcode project with:  cd iosApp && xcodegen
+# Building runs Gradle (:shared:embedAndSignAppleFrameworkForXcode) to compile shared/ into Shared.framework.
+name: WordPower
+options:
+  bundleIdPrefix: org.navgurukul
+  deploymentTarget:
+    iOS: "16.0"
+  createIntermediateGroups: true
+settings:
+  base:
+    DEVELOPMENT_TEAM: 4GR3X2785N
+    CODE_SIGN_STYLE: Automatic
+    MARKETING_VERSION: "1.2.7"
+    CURRENT_PROJECT_VERSION: "1"
+    SWIFT_VERSION: "5.0"
+    ENABLE_USER_SCRIPT_SANDBOXING: NO
+    TARGETED_DEVICE_FAMILY: "1"
+targets:
+  WordPower:
+    type: application
+    platform: iOS
+    sources:
+      - path: WordPower
+      # The word lists that ship inside the app, shared with Android.
+      - path: ../app/src/main/assets/content
+        type: folder
+        buildPhase: resources
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: org.navgurukul.wordpower
+        PRODUCT_NAME: WordPower
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        FRAMEWORK_SEARCH_PATHS: "$(SRCROOT)/../shared/build/xcode-frameworks/$(CONFIGURATION)/$(SDK_NAME)"
+        OTHER_LDFLAGS: ["$(inherited)", "-framework", "Shared"]
+        GENERATE_INFOPLIST_FILE: NO
+    info:
+      path: WordPower/Info.plist
+      properties:
+        CFBundleDisplayName: Word Power
+        CFBundleShortVersionString: "$(MARKETING_VERSION)"
+        CFBundleVersion: "$(CURRENT_PROJECT_VERSION)"
+        # Ella has one light look.
+        UIUserInterfaceStyle: Light
+        UISupportedInterfaceOrientations: [UIInterfaceOrientationPortrait]
+        UILaunchScreen:
+          UIColorName: LaunchBackground
+        CADisableMinimumFrameDurationOnPhone: true
+        ITSAppUsesNonExemptEncryption: false
+        # To open Ella straight into a talk about the learner's words, once Ella on iPhone handles this link.
+        LSApplicationQueriesSchemes: [ellatutor]
+        # The published "levels" tab the word lists are downloaded from: the same as contentUrl in gradle.properties.
+        WordPowerContentURL: "https://docs.google.com/spreadsheets/d/e/2PACX-1vTPIohrS56-nginsIyiEIsTGfemi2zrSjDMTn9GPd1RSpB6O4TM78ovm4iQitYKB3_EXFVKycDF-uDG/pub?gid=1772681828&single=true&output=csv"
+    preBuildScripts:
+      - name: Compile shared Kotlin
+        basedOnDependencyAnalysis: false
+        script: |
+          cd "$SRCROOT/.."
+          if [ -z "$JAVA_HOME" ] && [ -d /opt/homebrew/opt/openjdk@17 ]; then export JAVA_HOME=/opt/homebrew/opt/openjdk@17; fi
+          ./gradlew :shared:embedAndSignAppleFrameworkForXcode

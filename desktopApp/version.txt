@@ -1,0 +1,4 @@
+# Optional: a version to jump to on purpose. CI never reuses a published version: when this and Android's versionName
+# are both already released, it builds the next patch after the newest release (.github/workflows/windows.yml).
+# A line here must look like 1.2.10.
+1.2.11

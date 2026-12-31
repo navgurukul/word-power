@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">Word Power</string>
+    <string name="widget_label">WORD OF THE DAY</string>
+    <string name="widget_description">A new English word every day, with its meaning and a sentence.</string>
+    <string name="widget_empty_word">Word Power</string>
+    <string name="widget_empty_meaning">Open the app to get your word of the day.</string>
+    <!-- Play shows this name if it asks about the download. -->
+    <string name="voice_module">NavGurukul voice</string>
+</resources>

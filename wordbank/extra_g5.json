@@ -1,0 +1,113 @@
+[
+ {
+  "w": "trade",
+  "pos": "verb",
+  "emoji": "⚖️",
+  "def": "to buy and sell goods as a business",
+  "hi": "व्यापार करना",
+  "ex1": "Our family has {traded} in cloth for three generations.",
+  "ex2": "Indian merchants used to {trade} spices with many countries."
+ },
+ {
+  "w": "exchange",
+  "pos": "verb",
+  "emoji": "🔄",
+  "def": "to give something and get something else back",
+  "hi": "बदलना, अदला-बदली करना",
+  "ex1": "Can I {exchange} this shirt for a bigger size?",
+  "ex2": "She {exchanged} her dollars for rupees at the airport."
+ },
+ {
+  "w": "fund",
+  "pos": "verb",
+  "emoji": "🪙",
+  "def": "to give money for a project or activity",
+  "hi": "पैसा देना, खर्च उठाना",
+  "ex1": "The government will {fund} the new hospital.",
+  "ex2": "A local businessman {funded} the village cricket tournament."
+ },
+ {
+  "w": "spend",
+  "pos": "verb",
+  "emoji": "🛍️",
+  "def": "to use money to buy things",
+  "hi": "खर्च करना",
+  "ex1": "How much do you {spend} on mobile recharge every month?",
+  "ex2": "She {spent} all her savings on a new scooter."
+ },
+ {
+  "w": "bill",
+  "pos": "noun",
+  "emoji": "🧾",
+  "def": "a paper showing how much you must pay",
+  "hi": "बिल, भुगतान का पर्चा",
+  "ex1": "The waiter brought the {bill} after dinner.",
+  "ex2": "Did you pay the electricity {bill} this month?"
+ },
+ {
+  "w": "cheque",
+  "pos": "noun",
+  "emoji": "✍️",
+  "def": "a signed paper telling a bank to pay money",
+  "hi": "चेक, धनादेश",
+  "ex1": "My uncle paid the school fees by {cheque}.",
+  "ex2": "Please write your name on the back of the {cheque}.",
+  "alt": [
+   "check"
+  ]
+ },
+ {
+  "w": "pension",
+  "pos": "noun",
+  "emoji": "👵",
+  "def": "money paid regularly to someone after they stop working",
+  "hi": "पेंशन, निवृत्ति वेतन",
+  "ex1": "My grandmother gets a {pension} from the government.",
+  "ex2": "He lives on his {pension} after leaving the railways."
+ },
+ {
+  "w": "insurance",
+  "pos": "noun",
+  "emoji": "🛡️",
+  "def": "an arrangement where you pay to be protected against loss",
+  "hi": "बीमा",
+  "ex1": "Every car on the road must have {insurance}.",
+  "ex2": "My father bought health {insurance} for the whole family."
+ },
+ {
+  "w": "currency",
+  "pos": "noun",
+  "emoji": "💱",
+  "def": "the type of money used in a country",
+  "hi": "मुद्रा",
+  "ex1": "The rupee is the {currency} of India.",
+  "ex2": "You need local {currency} when you travel to Nepal."
+ },
+ {
+  "w": "industry",
+  "pos": "noun",
+  "emoji": "🏭",
+  "def": "all the companies that make or sell one kind of thing",
+  "hi": "उद्योग",
+  "ex1": "The film {industry} in Mumbai employs thousands of people.",
+  "ex2": "Tourism is an important {industry} in Goa."
+ },
+ {
+  "w": "retail",
+  "pos": "adjective",
+  "emoji": "🏪",
+  "def": "selling goods directly to customers in small amounts",
+  "hi": "खुदरा, फुटकर",
+  "ex1": "My cousin works in a {retail} clothes store.",
+  "ex2": "The {retail} price of this phone is twelve thousand rupees."
+ },
+ {
+  "w": "worth",
+  "pos": "adjective",
+  "emoji": "🏷️",
+  "def": "having a certain value in money",
+  "hi": "की क़ीमत का, के लायक",
+  "ex1": "This old bike is {worth} about five thousand rupees.",
+  "ex2": "The gold chain is {worth} more than my salary."
+ }
+]

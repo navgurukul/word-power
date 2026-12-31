@@ -1,0 +1,276 @@
+[
+ {
+  "w": "curious",
+  "pos": "adjective",
+  "emoji": "🧐",
+  "def": "wanting to know or learn about something",
+  "hi": "जिज्ञासु",
+  "ex1": "Children are {curious} about everything.",
+  "ex2": "I was {curious} to see the result."
+ },
+ {
+  "w": "grateful",
+  "pos": "adjective",
+  "emoji": "🙏",
+  "def": "feeling thankful",
+  "hi": "आभारी",
+  "ex1": "I am {grateful} for your help.",
+  "ex2": "We are {grateful} to our teachers."
+ },
+ {
+  "w": "anxious",
+  "pos": "adjective",
+  "emoji": "😰",
+  "def": "worried about what might happen",
+  "hi": "चिंतित, बेचैन",
+  "ex1": "She felt {anxious} before the results.",
+  "ex2": "Don't be {anxious}, you are well prepared."
+ },
+ {
+  "w": "embarrassed",
+  "pos": "adjective",
+  "emoji": "😳",
+  "def": "feeling shy or uncomfortable about something you did",
+  "hi": "शर्मिंदा",
+  "ex1": "I was {embarrassed} when I fell in class.",
+  "ex2": "He felt {embarrassed} about his mistake."
+ },
+ {
+  "w": "disappointed",
+  "pos": "adjective",
+  "emoji": "😞",
+  "def": "sad because something was not as good as you hoped",
+  "hi": "निराश",
+  "ex1": "I was {disappointed} with the movie.",
+  "ex2": "She looked {disappointed} when it rained."
+ },
+ {
+  "w": "excited",
+  "pos": "adjective",
+  "emoji": "🤩",
+  "def": "very happy and eager about something",
+  "hi": "उत्साहित",
+  "ex1": "We are {excited} about the trip.",
+  "ex2": "He was too {excited} to sleep."
+ },
+ {
+  "w": "patient",
+  "pos": "adjective",
+  "emoji": "🐢",
+  "def": "able to wait calmly without getting angry",
+  "hi": "धैर्यवान, सब्र वाला",
+  "ex1": "Be {patient}, the results will come.",
+  "ex2": "Our teacher is very {patient} with us."
+ },
+ {
+  "w": "generous",
+  "pos": "adjective",
+  "emoji": "🎁",
+  "def": "happy to give money, time, or help to others",
+  "hi": "उदार",
+  "ex1": "It was {generous} of you to share your lunch.",
+  "ex2": "He is a {generous} person."
+ },
+ {
+  "w": "brave",
+  "pos": "adjective",
+  "emoji": "🦁",
+  "def": "not afraid to do difficult or dangerous things",
+  "hi": "बहादुर",
+  "ex1": "It was {brave} of her to speak up.",
+  "ex2": "The {brave} boy saved the puppy."
+ },
+ {
+  "w": "lazy",
+  "pos": "adjective",
+  "emoji": "🦥",
+  "def": "not wanting to work or make an effort",
+  "hi": "आलसी",
+  "ex1": "I feel {lazy} on Sunday mornings.",
+  "ex2": "Don't be {lazy}, finish your homework."
+ },
+ {
+  "w": "confused",
+  "pos": "adjective",
+  "emoji": "😵‍💫",
+  "def": "not able to understand something clearly",
+  "hi": "उलझन में, भ्रमित",
+  "ex1": "I am {confused} about this question.",
+  "ex2": "The map made us more {confused}."
+ },
+ {
+  "w": "relieved",
+  "pos": "adjective",
+  "emoji": "😮‍💨",
+  "def": "happy because a worry or problem has gone",
+  "hi": "राहत महसूस करना",
+  "ex1": "I was {relieved} when I passed.",
+  "ex2": "She felt {relieved} to be home."
+ },
+ {
+  "w": "annoyed",
+  "pos": "adjective",
+  "emoji": "😒",
+  "def": "a little angry",
+  "hi": "चिढ़ा हुआ, नाराज़",
+  "ex1": "I get {annoyed} when people are late.",
+  "ex2": "He was {annoyed} by the noise."
+ },
+ {
+  "w": "independent",
+  "pos": "adjective",
+  "emoji": "🦅",
+  "def": "not needing help or money from others",
+  "hi": "आत्मनिर्भर, स्वतंत्र",
+  "ex1": "She wants to be financially {independent}.",
+  "ex2": "Living alone made him more {independent}."
+ },
+ {
+  "w": "creative",
+  "pos": "adjective",
+  "emoji": "🎨",
+  "def": "good at making new ideas or things",
+  "hi": "रचनात्मक",
+  "ex1": "She is very {creative} with colours.",
+  "ex2": "We need a {creative} solution."
+ },
+ {
+  "w": "opinion",
+  "pos": "noun",
+  "emoji": "🗨️",
+  "def": "what you think about something",
+  "hi": "राय",
+  "ex1": "In my {opinion}, this book is great.",
+  "ex2": "What is your {opinion}?"
+ },
+ {
+  "w": "agree",
+  "pos": "verb",
+  "emoji": "👍",
+  "def": "to have the same opinion as someone",
+  "hi": "सहमत होना",
+  "ex1": "I {agree} with you.",
+  "ex2": "They {agreed} to meet at five."
+ },
+ {
+  "w": "complain",
+  "pos": "verb",
+  "emoji": "😤",
+  "def": "to say that you are not happy about something",
+  "hi": "शिकायत करना",
+  "ex1": "He always {complains} about the food.",
+  "ex2": "She {complained} to the manager."
+ },
+ {
+  "w": "apologise",
+  "pos": "verb",
+  "emoji": "🙇‍♀️",
+  "def": "to say sorry",
+  "hi": "माफ़ी माँगना",
+  "ex1": "You should {apologise} to her.",
+  "ex2": "He {apologised} for being late.",
+  "alt": [
+   "apologize",
+   "apologized"
+  ]
+ },
+ {
+  "w": "encourage",
+  "pos": "verb",
+  "emoji": "📣",
+  "def": "to give someone confidence to do something",
+  "hi": "प्रोत्साहित करना",
+  "ex1": "My teacher {encourages} me to ask questions.",
+  "ex2": "We {encouraged} him to try again."
+ },
+ {
+  "w": "admit",
+  "pos": "verb",
+  "emoji": "🙋",
+  "def": "to agree that something is true, often something bad",
+  "hi": "स्वीकार करना, मानना",
+  "ex1": "He {admitted} his mistake.",
+  "ex2": "I {admit} I was wrong."
+ },
+ {
+  "w": "describe",
+  "pos": "verb",
+  "emoji": "🖼️",
+  "def": "to say what something or someone is like",
+  "hi": "वर्णन करना",
+  "ex1": "Can you {describe} your house?",
+  "ex2": "She {described} the place in detail."
+ },
+ {
+  "w": "recommend",
+  "pos": "verb",
+  "emoji": "⭐",
+  "def": "to say that something is good and suggest it to someone",
+  "hi": "सिफ़ारिश करना",
+  "ex1": "I {recommend} this app to all my friends.",
+  "ex2": "The doctor {recommended} more sleep."
+ },
+ {
+  "w": "convince",
+  "pos": "verb",
+  "emoji": "🤝",
+  "def": "to make someone believe or do something",
+  "hi": "मनाना, यक़ीन दिलाना",
+  "ex1": "I {convinced} my parents to let me go.",
+  "ex2": "Can you {convince} him to come?"
+ },
+ {
+  "w": "hesitate",
+  "pos": "verb",
+  "emoji": "⏸️",
+  "def": "to stop for a moment before doing something because you are unsure",
+  "hi": "झिझकना, हिचकिचाना",
+  "ex1": "Don't {hesitate} to ask for help.",
+  "ex2": "She {hesitated} before answering."
+ },
+ {
+  "w": "struggle",
+  "pos": "verb",
+  "emoji": "😓",
+  "def": "to try very hard to do something difficult",
+  "hi": "संघर्ष करना",
+  "ex1": "I {struggle} with spelling.",
+  "ex2": "He {struggled} to open the jar."
+ },
+ {
+  "w": "appreciate",
+  "pos": "verb",
+  "emoji": "💐",
+  "def": "to be thankful for something; to understand its value",
+  "hi": "सराहना करना, क़द्र करना",
+  "ex1": "I really {appreciate} your help.",
+  "ex2": "She {appreciates} good music."
+ },
+ {
+  "w": "compare",
+  "pos": "verb",
+  "emoji": "⚖️",
+  "def": "to look at how things are the same or different",
+  "hi": "तुलना करना",
+  "ex1": "Don't {compare} yourself to others.",
+  "ex2": "We {compared} the prices in two shops."
+ },
+ {
+  "w": "imagine",
+  "pos": "verb",
+  "emoji": "🌈",
+  "def": "to make a picture of something in your mind",
+  "hi": "कल्पना करना",
+  "ex1": "Can you {imagine} a world without phones?",
+  "ex2": "I never {imagined} I would live in a city."
+ },
+ {
+  "w": "regret",
+  "pos": "verb",
+  "emoji": "😔",
+  "def": "to feel sorry about something you did or did not do",
+  "hi": "पछताना",
+  "ex1": "I {regret} not studying harder.",
+  "ex2": "You will not {regret} this choice."
+ }
+]

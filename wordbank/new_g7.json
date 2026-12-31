@@ -1,0 +1,857 @@
+[
+ {
+  "w": "establish",
+  "pos": "verb",
+  "emoji": "🚩",
+  "def": "to start a company, school, or system that will last",
+  "hi": "स्थापित करना, शुरू करना",
+  "ex1": "The school was {established} in 1952 by a local trust.",
+  "ex2": "The government wants to {establish} a hospital in every district."
+ },
+ {
+  "w": "indicate",
+  "pos": "verb",
+  "emoji": "👉",
+  "def": "to show or point to something",
+  "hi": "संकेत देना, इशारा करना, दिखाना",
+  "ex1": "Dark clouds {indicate} that it will rain soon.",
+  "ex2": "The report {indicates} a rise in road accidents this year."
+ },
+ {
+  "w": "involve",
+  "pos": "verb",
+  "emoji": "🔗",
+  "def": "to include something as a necessary part",
+  "hi": "शामिल होना, शामिल करना",
+  "ex1": "The job will {involve} a lot of travel by train.",
+  "ex2": "The project {involves} students from five different colleges."
+ },
+ {
+  "w": "occur",
+  "pos": "verb",
+  "emoji": "⚡",
+  "def": "to happen",
+  "hi": "होना, घटित होना",
+  "ex1": "Floods often {occur} in Assam during the monsoon.",
+  "ex2": "The accident {occurred} near the railway crossing last night."
+ },
+ {
+  "w": "define",
+  "pos": "verb",
+  "emoji": "📖",
+  "def": "to explain the exact meaning of something",
+  "hi": "परिभाषित करना, मतलब बताना",
+  "ex1": "Can you {define} the word 'democracy' in simple words?",
+  "ex2": "The rules clearly {define} who can vote in the election."
+ },
+ {
+  "w": "interpret",
+  "pos": "verb",
+  "emoji": "🧐",
+  "def": "to explain or understand the meaning of something",
+  "hi": "अर्थ निकालना, मतलब समझना, व्याख्या करना",
+  "ex1": "It is hard to {interpret} these graphs without help.",
+  "ex2": "Different people {interpreted} the new law in different ways."
+ },
+ {
+  "w": "assess",
+  "pos": "verb",
+  "emoji": "📝",
+  "def": "to judge how good, bad, or serious something is",
+  "hi": "आंकना, मूल्यांकन करना",
+  "ex1": "Officers came to {assess} the damage after the cyclone.",
+  "ex2": "Doctors {assessed} the effects of the new vaccine."
+ },
+ {
+  "w": "obtain",
+  "pos": "verb",
+  "emoji": "🤲",
+  "def": "to get something, often with effort",
+  "hi": "प्राप्त करना, हासिल करना",
+  "ex1": "You must {obtain} permission before cutting any tree.",
+  "ex2": "Researchers {obtained} water samples from the Ganga."
+ },
+ {
+  "w": "affect",
+  "pos": "verb",
+  "emoji": "🔀",
+  "def": "to change something or have an effect on it",
+  "hi": "असर डालना, प्रभावित करना",
+  "ex1": "Smoke from factories can {affect} your lungs.",
+  "ex2": "The heavy rain {affected} train services in Mumbai."
+ },
+ {
+  "w": "conclude",
+  "pos": "verb",
+  "emoji": "🏁",
+  "def": "to decide something is true after studying the facts",
+  "hi": "नतीजे पर पहुँचना, निष्कर्ष निकालना",
+  "ex1": "The study {concluded} that mobile phones disturb our sleep.",
+  "ex2": "What can we {conclude} from these results?"
+ },
+ {
+  "w": "consist",
+  "pos": "verb",
+  "emoji": "🧩",
+  "def": "to be made of different parts or things",
+  "hi": "से बना होना",
+  "ex1": "Air {consists} mostly of nitrogen and oxygen.",
+  "ex2": "The team will {consist} of six scientists and two engineers."
+ },
+ {
+  "w": "derive",
+  "pos": "verb",
+  "emoji": "🌱",
+  "def": "to come from or be taken from something else",
+  "hi": "से निकलना, से लिया जाना",
+  "ex1": "Many English words are {derived} from Latin.",
+  "ex2": "Many medicines {derive} from plants found in forests."
+ },
+ {
+  "w": "emerge",
+  "pos": "verb",
+  "emoji": "🌅",
+  "def": "to come out or appear",
+  "hi": "उभरना, सामने आना, निकलना",
+  "ex1": "New facts {emerged} after the police inquiry.",
+  "ex2": "India has started to {emerge} as a space power."
+ },
+ {
+  "w": "evolve",
+  "pos": "verb",
+  "emoji": "🐒",
+  "def": "to develop slowly over a long time",
+  "hi": "विकसित होना, धीरे-धीरे बदलना",
+  "ex1": "Languages slowly {evolve} over hundreds of years.",
+  "ex2": "Mobile phones have {evolved} a lot in twenty years."
+ },
+ {
+  "w": "expand",
+  "pos": "verb",
+  "emoji": "↔️",
+  "def": "to become bigger or make something bigger",
+  "hi": "फैलना, बढ़ाना, विस्तार करना",
+  "ex1": "The city plans to {expand} the metro to the airport.",
+  "ex2": "Metal {expands} when it gets hot."
+ },
+ {
+  "w": "investigate",
+  "pos": "verb",
+  "emoji": "🕵️",
+  "def": "to try to find out the facts about something",
+  "hi": "जांच करना, छानबीन करना",
+  "ex1": "The police will {investigate} the theft at the station.",
+  "ex2": "Scientists are {investigating} why bees are dying."
+ },
+ {
+  "w": "observe",
+  "pos": "verb",
+  "emoji": "👀",
+  "def": "to watch something carefully",
+  "hi": "ध्यान से देखना, निरीक्षण करना",
+  "ex1": "We went up to the roof to {observe} the moon.",
+  "ex2": "Scientists {observed} the tigers for two years."
+ },
+ {
+  "w": "predict",
+  "pos": "verb",
+  "emoji": "🔮",
+  "def": "to say what will happen in the future",
+  "hi": "भविष्यवाणी करना, पहले से बताना",
+  "ex1": "The weather office {predicts} heavy rain this week.",
+  "ex2": "Nobody can {predict} the result of this cricket match."
+ },
+ {
+  "w": "prevent",
+  "pos": "verb",
+  "emoji": "🛑",
+  "def": "to stop something from happening",
+  "hi": "रोकना, बचाव करना",
+  "ex1": "Washing hands helps {prevent} many illnesses.",
+  "ex2": "Trees {prevent} soil from being washed away by rain."
+ },
+ {
+  "w": "measure",
+  "pos": "verb",
+  "emoji": "📐",
+  "def": "to find the size, amount, or level of something",
+  "hi": "नापना, मापना",
+  "ex1": "Use this scale to {measure} the length of the table.",
+  "ex2": "Scientists {measured} the level of smoke in Delhi's air."
+ },
+ {
+  "w": "transform",
+  "pos": "verb",
+  "emoji": "🦋",
+  "def": "to change something completely",
+  "hi": "पूरी तरह बदलना, रूप बदलना",
+  "ex1": "The internet has {transformed} the way we shop.",
+  "ex2": "Solar power can {transform} life in remote villages."
+ },
+ {
+  "w": "vary",
+  "pos": "verb",
+  "emoji": "🎚️",
+  "def": "to be different in different situations",
+  "hi": "अलग-अलग होना, बदलना",
+  "ex1": "Prices of vegetables {vary} from season to season.",
+  "ex2": "The temperature in Rajasthan {varies} a lot between day and night."
+ },
+ {
+  "w": "demonstrate",
+  "pos": "verb",
+  "emoji": "🧑‍🔬",
+  "def": "to show clearly how something works or is true",
+  "hi": "दिखाना, साबित करना, प्रदर्शित करना",
+  "ex1": "The engineer will {demonstrate} how the new machine works.",
+  "ex2": "The results {demonstrated} that the medicine was safe."
+ },
+ {
+  "w": "detect",
+  "pos": "verb",
+  "emoji": "📡",
+  "def": "to find or notice something that is hard to see",
+  "hi": "पता लगाना, पकड़ना",
+  "ex1": "This machine can {detect} metal in your bag.",
+  "ex2": "Doctors {detected} the illness at an early stage."
+ },
+ {
+  "w": "eliminate",
+  "pos": "verb",
+  "emoji": "❌",
+  "def": "to remove or get rid of something completely",
+  "hi": "खत्म करना, मिटाना, हटाना",
+  "ex1": "India worked hard for years to {eliminate} polio.",
+  "ex2": "We must {eliminate} plastic bags from our markets."
+ },
+ {
+  "w": "generate",
+  "pos": "verb",
+  "emoji": "🔋",
+  "def": "to produce something such as power or heat",
+  "hi": "पैदा करना, उत्पन्न करना, बनाना",
+  "ex1": "Wind turbines {generate} electricity on the Gujarat coast.",
+  "ex2": "The new factory will {generate} jobs for local people."
+ },
+ {
+  "w": "preserve",
+  "pos": "verb",
+  "emoji": "🫙",
+  "def": "to keep something safe from harm or change",
+  "hi": "बचाकर रखना, सुरक्षित रखना, संरक्षित करना",
+  "ex1": "We must {preserve} our old temples and forts.",
+  "ex2": "Salt and oil help {preserve} mango pickle for months."
+ },
+ {
+  "w": "recycle",
+  "pos": "verb",
+  "emoji": "♻️",
+  "def": "to treat used things so they can be used again",
+  "hi": "दोबारा इस्तेमाल लायक बनाना, पुनर्चक्रण करना",
+  "ex1": "Our society now {recycles} old newspapers and bottles.",
+  "ex2": "Please put the cans in this bin so we can {recycle} them."
+ },
+ {
+  "w": "regulate",
+  "pos": "verb",
+  "emoji": "🎛️",
+  "def": "to control something using rules",
+  "hi": "नियंत्रित करना, नियम से चलाना",
+  "ex1": "The government {regulates} the price of many medicines.",
+  "ex2": "New rules will {regulate} the use of loudspeakers at night."
+ },
+ {
+  "w": "restrict",
+  "pos": "verb",
+  "emoji": "🚧",
+  "def": "to limit or control what someone can do",
+  "hi": "सीमित करना, रोक लगाना",
+  "ex1": "The city {restricts} heavy trucks during the day.",
+  "ex2": "Some apps {restrict} what children can watch."
+ },
+ {
+  "w": "govern",
+  "pos": "verb",
+  "emoji": "👑",
+  "def": "to officially control and run a country or state",
+  "hi": "शासन करना, राज करना",
+  "ex1": "The British {governed} India for nearly two hundred years.",
+  "ex2": "It is not easy to {govern} a country as large as India."
+ },
+ {
+  "w": "consume",
+  "pos": "verb",
+  "emoji": "🔌",
+  "def": "to use up energy, fuel, or time",
+  "hi": "खपत करना, इस्तेमाल करना",
+  "ex1": "Old fans {consume} more electricity than new ones.",
+  "ex2": "India {consumes} a huge amount of coal every year."
+ },
+ {
+  "w": "exist",
+  "pos": "verb",
+  "emoji": "🌍",
+  "def": "to be real or be present",
+  "hi": "मौजूद होना, अस्तित्व में होना",
+  "ex1": "Do you think aliens really {exist}?",
+  "ex2": "This old custom still {exists} in some villages."
+ },
+ {
+  "w": "adapt",
+  "pos": "verb",
+  "emoji": "🦎",
+  "def": "to change to suit a new situation",
+  "hi": "ढलना, ढालना, अनुकूल बनाना",
+  "ex1": "Camels have {adapted} well to life in the desert.",
+  "ex2": "Farmers must {adapt} to changes in the weather."
+ },
+ {
+  "w": "survive",
+  "pos": "verb",
+  "emoji": "🌵",
+  "def": "to stay alive through a difficult time",
+  "hi": "जीवित रहना, बच जाना",
+  "ex1": "Cactus plants can {survive} with very little water.",
+  "ex2": "Only two people {survived} the bus accident."
+ },
+ {
+  "w": "release",
+  "pos": "verb",
+  "emoji": "🎈",
+  "def": "to let something go free or let it out",
+  "hi": "छोड़ना, आज़ाद करना",
+  "ex1": "Factories should not {release} dirty water into rivers.",
+  "ex2": "Forest officers {released} the leopard back into the jungle."
+ },
+ {
+  "w": "invent",
+  "pos": "verb",
+  "emoji": "💡",
+  "def": "to make or design something that did not exist before",
+  "hi": "आविष्कार करना, ईजाद करना",
+  "ex1": "Do you know who {invented} the first telephone?",
+  "ex2": "Students in Pune want to {invent} a cheap water filter."
+ },
+ {
+  "w": "vote",
+  "pos": "verb",
+  "emoji": "☝️",
+  "def": "to formally choose someone or something in an election",
+  "hi": "वोट देना, मतदान करना",
+  "ex1": "You can {vote} once you turn eighteen.",
+  "ex2": "Most people in our village {voted} in the last election."
+ },
+ {
+  "w": "concept",
+  "pos": "noun",
+  "emoji": "💭",
+  "def": "an idea of what something is or how it works",
+  "hi": "विचार, अवधारणा",
+  "ex1": "The {concept} of zero came from ancient India.",
+  "ex2": "It took me time to understand the {concept} of gravity."
+ },
+ {
+  "w": "theory",
+  "pos": "noun",
+  "emoji": "🧠",
+  "def": "an idea that tries to explain why something happens",
+  "hi": "सिद्धांत",
+  "ex1": "Einstein's {theory} changed how we see time and space.",
+  "ex2": "His {theory} about the missing money turned out to be wrong."
+ },
+ {
+  "w": "policy",
+  "pos": "noun",
+  "emoji": "📋",
+  "def": "a plan or set of rules made by a government or company",
+  "hi": "नीति",
+  "ex1": "The government announced a new {policy} for electric cars.",
+  "ex2": "Our company has a strict {policy} against plastic bottles."
+ },
+ {
+  "w": "process",
+  "pos": "noun",
+  "emoji": "🔄",
+  "def": "a series of steps to get a result",
+  "hi": "प्रक्रिया, तरीका",
+  "ex1": "Getting a passport can be a long {process}.",
+  "ex2": "Plants make food through a {process} called photosynthesis."
+ },
+ {
+  "w": "method",
+  "pos": "noun",
+  "emoji": "🛠️",
+  "def": "a way of doing something",
+  "hi": "तरीका, विधि",
+  "ex1": "Drip irrigation is a good {method} of saving water.",
+  "ex2": "Farmers here still use old {methods} to grow rice."
+ },
+ {
+  "w": "source",
+  "pos": "noun",
+  "emoji": "🚰",
+  "def": "the place or thing something comes from",
+  "hi": "स्रोत, ज़रिया",
+  "ex1": "The sun is our main {source} of energy.",
+  "ex2": "Farming is the main {source} of income in our village."
+ },
+ {
+  "w": "structure",
+  "pos": "noun",
+  "emoji": "🏗️",
+  "def": "the way the parts of something are built or arranged",
+  "hi": "ढांचा, बनावट, संरचना",
+  "ex1": "The {structure} of the old bridge is still strong.",
+  "ex2": "We looked at the {structure} of a leaf under a microscope."
+ },
+ {
+  "w": "survey",
+  "pos": "noun",
+  "emoji": "📊",
+  "def": "a set of questions asked to many people to learn something",
+  "hi": "सर्वेक्षण, सर्वे",
+  "ex1": "A {survey} found that most students use phones at night.",
+  "ex2": "The company did a {survey} to know what customers want."
+ },
+ {
+  "w": "pollution",
+  "pos": "noun",
+  "emoji": "🌫️",
+  "def": "damage to air, water, or land by harmful things",
+  "hi": "प्रदूषण",
+  "ex1": "Air {pollution} in Delhi gets worse every winter.",
+  "ex2": "Plastic waste is a major cause of river {pollution}."
+ },
+ {
+  "w": "election",
+  "pos": "noun",
+  "emoji": "🗳️",
+  "def": "a time when people choose their leaders by voting",
+  "hi": "चुनाव",
+  "ex1": "The next {election} in our state is in April.",
+  "ex2": "Huge crowds came to hear the leaders before the {election}."
+ },
+ {
+  "w": "citizen",
+  "pos": "noun",
+  "emoji": "🪪",
+  "def": "a person who legally belongs to a country",
+  "hi": "नागरिक",
+  "ex1": "Every {citizen} has the right to vote.",
+  "ex2": "Good {citizens} follow traffic rules and pay their taxes."
+ },
+ {
+  "w": "technology",
+  "pos": "noun",
+  "emoji": "💻",
+  "def": "science used to make useful machines and tools",
+  "hi": "तकनीक, प्रौद्योगिकी",
+  "ex1": "Mobile {technology} has changed life in our villages.",
+  "ex2": "Farmers are using new {technology} to grow more rice."
+ },
+ {
+  "w": "disease",
+  "pos": "noun",
+  "emoji": "🦠",
+  "def": "an illness that affects people, animals, or plants",
+  "hi": "बीमारी, रोग",
+  "ex1": "Malaria is a {disease} spread by mosquitoes.",
+  "ex2": "Clean drinking water can stop many {diseases} in villages."
+ },
+ {
+  "w": "research",
+  "pos": "noun",
+  "emoji": "🔎",
+  "def": "careful study to find new facts",
+  "hi": "शोध, खोज, अनुसंधान",
+  "ex1": "She is doing {research} on cancer at a Delhi hospital.",
+  "ex2": "New {research} shows that sleep helps memory."
+ },
+ {
+  "w": "economy",
+  "pos": "noun",
+  "emoji": "📈",
+  "def": "the system of money, trade, and jobs in a country",
+  "hi": "अर्थव्यवस्था",
+  "ex1": "Tourism is very important for the {economy} of Goa.",
+  "ex2": "India's {economy} is growing quickly every year."
+ },
+ {
+  "w": "climate",
+  "pos": "noun",
+  "emoji": "🌦️",
+  "def": "the usual weather of a place over a long time",
+  "hi": "जलवायु, मौसम",
+  "ex1": "Kerala has a hot and wet {climate}.",
+  "ex2": "Rising seas are a result of {climate} change."
+ },
+ {
+  "w": "data",
+  "pos": "noun",
+  "emoji": "💾",
+  "def": "facts and numbers collected to study something",
+  "hi": "आंकड़े, जानकारी",
+  "ex1": "The app collects {data} about how much you walk.",
+  "ex2": "Scientists studied rainfall {data} from the last fifty years."
+ },
+ {
+  "w": "principle",
+  "pos": "noun",
+  "emoji": "🧭",
+  "def": "a basic rule or idea behind how something works",
+  "hi": "सिद्धांत, नियम, उसूल",
+  "ex1": "Gandhiji lived by the {principle} of non-violence.",
+  "ex2": "A bicycle pump works on a simple {principle}."
+ },
+ {
+  "w": "region",
+  "pos": "noun",
+  "emoji": "🗺️",
+  "def": "a large area of a country or the world",
+  "hi": "क्षेत्र, इलाका",
+  "ex1": "Tea grows well in the hilly {regions} of Assam.",
+  "ex2": "This {region} gets very little rain in summer."
+ },
+ {
+  "w": "population",
+  "pos": "noun",
+  "emoji": "👥",
+  "def": "the number of people living in a place",
+  "hi": "जनसंख्या, आबादी",
+  "ex1": "India has the largest {population} in the world.",
+  "ex2": "The {population} of our town has doubled in ten years."
+ },
+ {
+  "w": "species",
+  "pos": "noun",
+  "emoji": "🐅",
+  "def": "a group of animals or plants of the same kind",
+  "hi": "प्रजाति, जाति",
+  "ex1": "The tiger is an endangered {species} in India.",
+  "ex2": "Many {species} of birds visit Bharatpur in winter."
+ },
+ {
+  "w": "democracy",
+  "pos": "noun",
+  "emoji": "🏛️",
+  "def": "a system where people choose their government by voting",
+  "hi": "लोकतंत्र, प्रजातंत्र",
+  "ex1": "India is the world's largest {democracy}.",
+  "ex2": "In a {democracy}, everyone has the right to speak freely."
+ },
+ {
+  "w": "justice",
+  "pos": "noun",
+  "emoji": "⚖️",
+  "def": "fair treatment of people under the law",
+  "hi": "न्याय, इंसाफ़",
+  "ex1": "The family waited ten years for {justice}.",
+  "ex2": "Courts exist to give {justice} to ordinary people."
+ },
+ {
+  "w": "authority",
+  "pos": "noun",
+  "emoji": "👮",
+  "def": "the power to give orders or make decisions",
+  "hi": "अधिकार, सत्ता",
+  "ex1": "Only the traffic police have the {authority} to stop vehicles.",
+  "ex2": "The village head has no {authority} over forest land."
+ },
+ {
+  "w": "substance",
+  "pos": "noun",
+  "emoji": "🧴",
+  "def": "a kind of solid, liquid, or gas material",
+  "hi": "पदार्थ, चीज़",
+  "ex1": "Tobacco contains many harmful {substances} that damage the body.",
+  "ex2": "Gold is a soft {substance} that does not rust."
+ },
+ {
+  "w": "function",
+  "pos": "noun",
+  "emoji": "⚙️",
+  "def": "the job or purpose of something",
+  "hi": "काम, कार्य",
+  "ex1": "The main {function} of the heart is to pump blood.",
+  "ex2": "What is the {function} of this button on the remote?"
+ },
+ {
+  "w": "drought",
+  "pos": "noun",
+  "emoji": "🏜️",
+  "def": "a long time with little or no rain",
+  "hi": "सूखा",
+  "ex1": "The {drought} destroyed crops across Maharashtra.",
+  "ex2": "Many farmers lost their cattle during the {drought}."
+ },
+ {
+  "w": "crisis",
+  "pos": "noun",
+  "emoji": "🚨",
+  "def": "a time of serious danger or difficulty",
+  "hi": "संकट, मुसीबत",
+  "ex1": "The city faces a water {crisis} every summer.",
+  "ex2": "The government acted quickly during the fuel {crisis}."
+ },
+ {
+  "w": "constitution",
+  "pos": "noun",
+  "emoji": "📜",
+  "def": "the basic laws and rules of a country",
+  "hi": "संविधान",
+  "ex1": "Dr Ambedkar played a key role in writing India's {constitution}.",
+  "ex2": "The {constitution} gives every citizen equal rights."
+ },
+ {
+  "w": "previous",
+  "pos": "adjective",
+  "emoji": "⏮️",
+  "def": "happening or existing before this one",
+  "hi": "पिछला, पहले का",
+  "ex1": "The {previous} owner of this flat was a doctor.",
+  "ex2": "It rained more this year than in the {previous} year."
+ },
+ {
+  "w": "primary",
+  "pos": "adjective",
+  "emoji": "1️⃣",
+  "def": "main or most important",
+  "hi": "मुख्य, प्राथमिक",
+  "ex1": "Our {primary} aim is to give clean water to every home.",
+  "ex2": "Rice is the {primary} crop in this area."
+ },
+ {
+  "w": "specific",
+  "pos": "adjective",
+  "emoji": "🎯",
+  "def": "exact and clear, about one particular thing",
+  "hi": "खास, निश्चित, विशेष",
+  "ex1": "Can you give me a {specific} date for the meeting?",
+  "ex2": "This medicine is only for a {specific} type of fever."
+ },
+ {
+  "w": "global",
+  "pos": "adjective",
+  "emoji": "🌐",
+  "def": "about or affecting the whole world",
+  "hi": "वैश्विक, दुनिया भर का",
+  "ex1": "Climate change is a {global} problem.",
+  "ex2": "Indian food is becoming popular in the {global} market."
+ },
+ {
+  "w": "industrial",
+  "pos": "adjective",
+  "emoji": "🏭",
+  "def": "connected with factories and making goods",
+  "hi": "औद्योगिक",
+  "ex1": "Pune is a big {industrial} city.",
+  "ex2": "The river is full of {industrial} waste."
+ },
+ {
+  "w": "political",
+  "pos": "adjective",
+  "emoji": "🎤",
+  "def": "connected with government, leaders, and parties",
+  "hi": "राजनीतिक",
+  "ex1": "Every {political} party made big promises before the election.",
+  "ex2": "My uncle loves watching {political} debates on TV."
+ },
+ {
+  "w": "legal",
+  "pos": "adjective",
+  "emoji": "🧑‍⚖️",
+  "def": "allowed by law, or connected with the law",
+  "hi": "कानूनी, वैध",
+  "ex1": "Is it {legal} to fly a drone in the city?",
+  "ex2": "He took {legal} advice before buying the land."
+ },
+ {
+  "w": "scientific",
+  "pos": "adjective",
+  "emoji": "🔭",
+  "def": "based on careful testing and study of facts",
+  "hi": "वैज्ञानिक",
+  "ex1": "There is no {scientific} proof that this oil stops hair loss.",
+  "ex2": "ISRO uses {scientific} methods to study the moon."
+ },
+ {
+  "w": "nuclear",
+  "pos": "adjective",
+  "emoji": "☢️",
+  "def": "connected with the energy released from atoms",
+  "hi": "परमाणु",
+  "ex1": "Tarapur has one of India's oldest {nuclear} power plants.",
+  "ex2": "Some people fear {nuclear} energy because of accidents."
+ },
+ {
+  "w": "artificial",
+  "pos": "adjective",
+  "emoji": "🤖",
+  "def": "made by people, not natural",
+  "hi": "कृत्रिम, नकली, बनावटी",
+  "ex1": "These flowers look real, but they are {artificial}.",
+  "ex2": "Doctors fitted him with an {artificial} leg after the accident."
+ },
+ {
+  "w": "renewable",
+  "pos": "adjective",
+  "emoji": "🌞",
+  "def": "able to be replaced naturally, like sun or wind power",
+  "hi": "नवीकरणीय, फिर से मिलने वाला",
+  "ex1": "Solar power is a {renewable} source of energy.",
+  "ex2": "India wants more {renewable} energy from wind and sun."
+ },
+ {
+  "w": "toxic",
+  "pos": "adjective",
+  "emoji": "☠️",
+  "def": "poisonous and harmful to living things",
+  "hi": "ज़हरीला, विषैला",
+  "ex1": "Burning plastic releases {toxic} smoke into the air.",
+  "ex2": "The factory dumped {toxic} waste into the lake."
+ },
+ {
+  "w": "rural",
+  "pos": "adjective",
+  "emoji": "🌾",
+  "def": "connected with villages and the countryside",
+  "hi": "ग्रामीण, गांव का",
+  "ex1": "Many {rural} areas still do not have good roads.",
+  "ex2": "She works as a doctor in {rural} Bihar."
+ },
+ {
+  "w": "urban",
+  "pos": "adjective",
+  "emoji": "🏙️",
+  "def": "connected with towns and cities",
+  "hi": "शहरी",
+  "ex1": "More people now live in {urban} areas than before.",
+  "ex2": "Traffic is a big problem in {urban} India."
+ },
+ {
+  "w": "major",
+  "pos": "adjective",
+  "emoji": "🔝",
+  "def": "very large or important",
+  "hi": "बड़ा, मुख्य, प्रमुख",
+  "ex1": "Mumbai is a {major} port on the west coast.",
+  "ex2": "Plastic is a {major} cause of dirty rivers."
+ },
+ {
+  "w": "physical",
+  "pos": "adjective",
+  "emoji": "⛰️",
+  "def": "connected with things you can see and touch",
+  "hi": "भौतिक",
+  "ex1": "Mountains and rivers are {physical} features of a land.",
+  "ex2": "Ice melting into water is a {physical} change."
+ },
+ {
+  "w": "chemical",
+  "pos": "adjective",
+  "emoji": "🧪",
+  "def": "connected with how substances change and react together",
+  "hi": "रासायनिक",
+  "ex1": "Farmers use too many {chemical} fertilisers on their fields.",
+  "ex2": "Rusting of iron is a {chemical} change."
+ },
+ {
+  "w": "relevant",
+  "pos": "adjective",
+  "emoji": "✔️",
+  "def": "connected with what is being discussed or needed",
+  "hi": "प्रासंगिक, संबंधित, मतलब का",
+  "ex1": "Please send only {relevant} documents with your form.",
+  "ex2": "Gandhiji's ideas are still {relevant} today."
+ },
+ {
+  "w": "complex",
+  "pos": "adjective",
+  "emoji": "🧶",
+  "def": "having many parts and hard to understand",
+  "hi": "जटिल, पेचीदा",
+  "ex1": "The human brain is very {complex}.",
+  "ex2": "Tax rules in India can be quite {complex}."
+ },
+ {
+  "w": "equal",
+  "pos": "adjective",
+  "emoji": "🟰",
+  "def": "the same in size, amount, or value",
+  "hi": "बराबर, समान",
+  "ex1": "Men and women should get {equal} pay for the same work.",
+  "ex2": "Cut the cake into eight {equal} pieces."
+ },
+ {
+  "w": "constant",
+  "pos": "adjective",
+  "emoji": "➰",
+  "def": "staying the same or happening all the time",
+  "hi": "लगातार, स्थिर",
+  "ex1": "Keep the milk at a {constant} temperature.",
+  "ex2": "The {constant} noise of traffic kept me awake."
+ },
+ {
+  "w": "sustainable",
+  "pos": "adjective",
+  "emoji": "🌳",
+  "def": "able to continue without harming nature",
+  "hi": "टिकाऊ, लंबे समय तक चलने वाला",
+  "ex1": "We need {sustainable} ways to grow food.",
+  "ex2": "Cloth bags are a more {sustainable} choice than plastic."
+ },
+ {
+  "w": "ancient",
+  "pos": "adjective",
+  "emoji": "🏺",
+  "def": "very old, from a long time ago",
+  "hi": "प्राचीन, बहुत पुराना",
+  "ex1": "Hampi is famous for its {ancient} temples.",
+  "ex2": "Yoga is an {ancient} Indian practice."
+ },
+ {
+  "w": "approximately",
+  "pos": "adverb",
+  "emoji": "🔢",
+  "def": "close to a number, but not exactly",
+  "hi": "लगभग, करीब",
+  "ex1": "The train journey takes {approximately} six hours.",
+  "ex2": "Our village has {approximately} two thousand people."
+ },
+ {
+  "w": "gradually",
+  "pos": "adverb",
+  "emoji": "🐢",
+  "def": "slowly, over a period of time",
+  "hi": "धीरे-धीरे",
+  "ex1": "The weather is {gradually} getting cooler in October.",
+  "ex2": "His English improved {gradually} over the year."
+ },
+ {
+  "w": "rapidly",
+  "pos": "adverb",
+  "emoji": "🚀",
+  "def": "very quickly",
+  "hi": "तेज़ी से",
+  "ex1": "The city is growing {rapidly} in every direction.",
+  "ex2": "Prices of onions rose {rapidly} last month."
+ },
+ {
+  "w": "eventually",
+  "pos": "adverb",
+  "emoji": "⏳",
+  "def": "in the end, after a long time",
+  "hi": "आखिरकार, अंत में",
+  "ex1": "After many tries, he {eventually} passed the exam.",
+  "ex2": "The rain {eventually} stopped, and the match started."
+ },
+ {
+  "w": "largely",
+  "pos": "adverb",
+  "emoji": "📦",
+  "def": "mostly or mainly",
+  "hi": "ज़्यादातर, मुख्य रूप से",
+  "ex1": "The flood was {largely} caused by heavy rain.",
+  "ex2": "Our town depends {largely} on tourism for jobs."
+ }
+]

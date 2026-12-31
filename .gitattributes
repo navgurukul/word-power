@@ -1,0 +1,3 @@
+# The NavGurukul voice pack: keep the bytes as they are (tokens.txt with LF line ends, as sherpa-onnx reads it).
+voice/src/main/assets/voice/** -text
+voice/src/main/assets/voice/tokens.txt text eol=lf

@@ -1,0 +1,6 @@
+[
+ {"w": "shave", "pos": "verb", "emoji": "🪒", "def": "to cut hair off your face or body with a blade", "hi": "दाढ़ी बनाना, हजामत करना", "ex1": "Papa {shaves} every morning before going to the office.", "ex2": "My brother forgot to {shave} before the wedding."},
+ {"w": "sprinkle", "pos": "verb", "emoji": "🧂", "def": "to drop small amounts of something over a surface", "hi": "छिड़कना, बुरकना", "ex1": "Please {sprinkle} some chaat masala on the fruit.", "ex2": "She {sprinkled} fresh coriander over the dal."},
+ {"w": "blanket", "pos": "noun", "emoji": "🛏️", "def": "a thick warm cover you use on a bed", "hi": "कंबल", "ex1": "It is very cold tonight, so take an extra {blanket}.", "ex2": "Nani gave me a soft woollen {blanket} for winter."},
+ {"w": "laundry", "pos": "noun", "emoji": "🧺", "def": "clothes and sheets that need washing or have been washed", "hi": "धुलाई के कपड़े, मैले कपड़े", "ex1": "I do my {laundry} every Sunday at the hostel.", "ex2": "Please bring the {laundry} in before it rains."}
+]

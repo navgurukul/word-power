@@ -1,0 +1,137 @@
+[
+ {
+  "w": "hint",
+  "pos": "verb",
+  "emoji": "💡",
+  "def": "to suggest something in an indirect way",
+  "hi": "इशारा करना, संकेत देना",
+  "ex1": "She {hinted} that there might be a surprise party.",
+  "ex2": "Mom {hints} at a gift but never says what it is."
+ },
+ {
+  "w": "repeat",
+  "pos": "verb",
+  "emoji": "🔁",
+  "def": "to say or do something again",
+  "hi": "दोहराना",
+  "ex1": "Could you please {repeat} the question, ma'am?",
+  "ex2": "He {repeated} the same joke at every family dinner."
+ },
+ {
+  "w": "assure",
+  "pos": "verb",
+  "emoji": "🤝",
+  "def": "to tell someone firmly that something is true, to remove worry",
+  "hi": "भरोसा दिलाना, यक़ीन दिलाना",
+  "ex1": "The doctor {assured} us that Grandpa would be fine.",
+  "ex2": "I {assure} you the parcel will reach by Monday."
+ },
+ {
+  "w": "defend",
+  "pos": "verb",
+  "emoji": "🛡️",
+  "def": "to speak in support of someone who is being criticised",
+  "hi": "बचाव करना, पक्ष लेना",
+  "ex1": "My sister always {defends} me when Dad gets angry.",
+  "ex2": "He tried to {defend} his decision to leave the team."
+ },
+ {
+  "w": "justify",
+  "pos": "verb",
+  "emoji": "🧾",
+  "def": "to give good reasons for a decision or action",
+  "hi": "सही ठहराना, औचित्य बताना",
+  "ex1": "How can you {justify} spending so much on a phone?",
+  "ex2": "She could not {justify} missing the final practice match."
+ },
+ {
+  "w": "urge",
+  "pos": "verb",
+  "emoji": "📢",
+  "def": "to strongly advise someone to do something",
+  "hi": "आग्रह करना, ज़ोर देकर कहना",
+  "ex1": "The teacher {urged} us to start revising early.",
+  "ex2": "Doctors {urge} people to drink more water in summer."
+ },
+ {
+  "w": "quote",
+  "pos": "verb",
+  "emoji": "💬",
+  "def": "to repeat the exact words someone else said or wrote",
+  "hi": "उद्धृत करना, हवाला देना",
+  "ex1": "He likes to {quote} Gandhi in his speeches.",
+  "ex2": "The newspaper {quoted} the minister's words wrongly."
+ },
+ {
+  "w": "reporter",
+  "pos": "noun",
+  "emoji": "🎙️",
+  "def": "a person who tells news on TV, radio or in newspapers",
+  "hi": "संवाददाता, पत्रकार",
+  "ex1": "A TV {reporter} came to our village after the flood.",
+  "ex2": "The {reporter} asked the captain about the defeat."
+ },
+ {
+  "w": "verdict",
+  "pos": "noun",
+  "emoji": "⚖️",
+  "def": "an official decision or a final opinion",
+  "hi": "फ़ैसला, निर्णय",
+  "ex1": "The court will give its {verdict} next week.",
+  "ex2": "What's your {verdict} on the new pizza place?"
+ },
+ {
+  "w": "protest",
+  "pos": "noun",
+  "emoji": "🪧",
+  "def": "a public action showing strong disagreement with something",
+  "hi": "विरोध, विरोध प्रदर्शन",
+  "ex1": "Students held a {protest} against the fee increase.",
+  "ex2": "The shopkeepers closed their shops in {protest} against the new tax."
+ },
+ {
+  "w": "dialogue",
+  "pos": "noun",
+  "emoji": "🎭",
+  "def": "the words that characters speak in a film or play",
+  "hi": "संवाद",
+  "ex1": "That film has some very famous {dialogues}.",
+  "ex2": "Learn your {dialogue} before the school play rehearsal."
+ },
+ {
+  "w": "uncertain",
+  "pos": "adjective",
+  "emoji": "❓",
+  "def": "not sure or not decided",
+  "hi": "अनिश्चित, पक्का नहीं",
+  "ex1": "I am still {uncertain} about which college to join.",
+  "ex2": "The date of the match is {uncertain} because of rain."
+ },
+ {
+  "w": "unclear",
+  "pos": "adjective",
+  "emoji": "🌫️",
+  "def": "not easy to understand or know",
+  "hi": "अस्पष्ट, साफ़ नहीं",
+  "ex1": "The instructions on the form were {unclear} to me.",
+  "ex2": "It is {unclear} why the train was cancelled."
+ },
+ {
+  "w": "hopefully",
+  "pos": "adverb",
+  "emoji": "🤞",
+  "def": "used to say what you hope will happen",
+  "hi": "उम्मीद है, आशा है",
+  "ex1": "The rain will {hopefully} stop before the match.",
+  "ex2": "We will {hopefully} get our results by Friday."
+ },
+ {
+  "w": "unfortunately",
+  "pos": "adverb",
+  "emoji": "😞",
+  "def": "used to say something is sad or disappointing",
+  "hi": "दुर्भाग्य से, अफ़सोस की बात है",
+  "ex1": "The shop was {unfortunately} closed when we got there.",
+  "ex2": "I {unfortunately} missed the last bus home."
+ }
+]

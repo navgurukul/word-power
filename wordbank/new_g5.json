@@ -1,0 +1,860 @@
+[
+ {
+  "w": "employ",
+  "pos": "verb",
+  "emoji": "👷",
+  "def": "to give someone a job and pay them",
+  "hi": "नौकरी पर रखना, काम पर रखना",
+  "ex1": "The new factory will {employ} two hundred workers.",
+  "ex2": "My uncle's shop {employs} three young boys."
+ },
+ {
+  "w": "resign",
+  "pos": "verb",
+  "emoji": "🚪",
+  "def": "to leave your job by your own choice",
+  "hi": "इस्तीफ़ा देना",
+  "ex1": "He decided to {resign} and start his own business.",
+  "ex2": "Our manager {resigned} last month to move to Pune."
+ },
+ {
+  "w": "promote",
+  "pos": "verb",
+  "emoji": "📈",
+  "def": "to give someone a higher position at work",
+  "hi": "पदोन्नति देना, तरक्की देना",
+  "ex1": "The company will {promote} her to team leader.",
+  "ex2": "After two years, Ravi was {promoted} to senior clerk."
+ },
+ {
+  "w": "hire",
+  "pos": "verb",
+  "emoji": "🤝",
+  "def": "to choose and pay someone to work for you",
+  "hi": "नियुक्त करना, काम पर रखना",
+  "ex1": "The hotel wants to {hire} more cooks before Diwali.",
+  "ex2": "They {hired} a driver for their family business."
+ },
+ {
+  "w": "owe",
+  "pos": "verb",
+  "emoji": "💸",
+  "def": "to need to pay back money you got from someone",
+  "hi": "कर्ज़दार होना, (किसी का) पैसा देना बाकी होना",
+  "ex1": "I still {owe} my friend five hundred rupees.",
+  "ex2": "How much do we {owe} the shopkeeper for the rice?"
+ },
+ {
+  "w": "invest",
+  "pos": "verb",
+  "emoji": "🌱",
+  "def": "to put money into something to get more money later",
+  "hi": "निवेश करना, पैसा लगाना",
+  "ex1": "My father wants to {invest} his savings in gold.",
+  "ex2": "She {invested} in a small tea stall near the station."
+ },
+ {
+  "w": "deposit",
+  "pos": "verb",
+  "emoji": "🏦",
+  "def": "to put money into a bank account",
+  "hi": "जमा करना",
+  "ex1": "I need to {deposit} this cheque at the bank today.",
+  "ex2": "He {deposited} his first salary in his savings account."
+ },
+ {
+  "w": "withdraw",
+  "pos": "verb",
+  "emoji": "🏧",
+  "def": "to take money out of a bank account",
+  "hi": "(पैसे) निकालना",
+  "ex1": "You can {withdraw} cash from any ATM in the city.",
+  "ex2": "She {withdrew} two thousand rupees for the trip."
+ },
+ {
+  "w": "afford",
+  "pos": "verb",
+  "emoji": "👛",
+  "def": "to have enough money to pay for something",
+  "hi": "खर्च उठा पाना, खरीदने की हैसियत होना",
+  "ex1": "We cannot {afford} a new car this year.",
+  "ex2": "Can your family {afford} the college fees?"
+ },
+ {
+  "w": "waste",
+  "pos": "verb",
+  "emoji": "🗑️",
+  "def": "to use money or time badly or without need",
+  "hi": "बर्बाद करना, फ़िज़ूल खर्च करना",
+  "ex1": "Don't {waste} your pocket money on junk food.",
+  "ex2": "He {wasted} the whole afternoon playing games on his phone."
+ },
+ {
+  "w": "charge",
+  "pos": "verb",
+  "emoji": "🏷️",
+  "def": "to ask someone to pay a certain amount",
+  "hi": "(दाम) लेना, शुल्क लेना",
+  "ex1": "How much do you {charge} for a haircut?",
+  "ex2": "The auto driver {charged} us eighty rupees to the market."
+ },
+ {
+  "w": "purchase",
+  "pos": "verb",
+  "emoji": "🛍️",
+  "def": "to buy something, especially something big or important",
+  "hi": "खरीदना, ख़रीदारी करना",
+  "ex1": "You can {purchase} train tickets on this app.",
+  "ex2": "The school {purchased} twenty new computers last year."
+ },
+ {
+  "w": "bargain",
+  "pos": "verb",
+  "emoji": "🗣️",
+  "def": "to argue with a seller to get a lower price",
+  "hi": "मोलभाव करना",
+  "ex1": "My mother loves to {bargain} with the vegetable seller.",
+  "ex2": "We {bargained} hard and got the shirt for less."
+ },
+ {
+  "w": "negotiate",
+  "pos": "verb",
+  "emoji": "🤝",
+  "def": "to talk with others to reach an agreement",
+  "hi": "बातचीत करके तय करना, समझौता करना",
+  "ex1": "You should {negotiate} your salary before joining a company.",
+  "ex2": "The workers {negotiated} with the owner for better pay."
+ },
+ {
+  "w": "retire",
+  "pos": "verb",
+  "emoji": "👴",
+  "def": "to stop working because of age",
+  "hi": "सेवानिवृत्त होना, नौकरी से अवकाश लेना",
+  "ex1": "My grandfather will {retire} from the railways next year.",
+  "ex2": "She {retired} after thirty years as a bank clerk."
+ },
+ {
+  "w": "recruit",
+  "pos": "verb",
+  "emoji": "📢",
+  "def": "to find new people to join a company or group",
+  "hi": "भर्ती करना",
+  "ex1": "The army is coming to our town to {recruit} soldiers.",
+  "ex2": "The IT company {recruited} fifty students from our college."
+ },
+ {
+  "w": "supervise",
+  "pos": "verb",
+  "emoji": "👀",
+  "def": "to watch over people or work to check it is done right",
+  "hi": "निगरानी करना, देखरेख करना",
+  "ex1": "Her job is to {supervise} the workers in the factory.",
+  "ex2": "A senior engineer {supervised} the building work."
+ },
+ {
+  "w": "dismiss",
+  "pos": "verb",
+  "emoji": "❌",
+  "def": "to officially remove someone from their job",
+  "hi": "नौकरी से निकालना, बर्खास्त करना",
+  "ex1": "The company may {dismiss} anyone who steals from the office.",
+  "ex2": "He was {dismissed} for coming late every day."
+ },
+ {
+  "w": "qualify",
+  "pos": "verb",
+  "emoji": "🎓",
+  "def": "to pass the tests needed to do a job",
+  "hi": "योग्य होना, पात्र बनना",
+  "ex1": "You need a degree to {qualify} for this post.",
+  "ex2": "She {qualified} as a nurse after three years of training."
+ },
+ {
+  "w": "assist",
+  "pos": "verb",
+  "emoji": "🙋",
+  "def": "to help someone with their work",
+  "hi": "मदद करना, सहायता करना",
+  "ex1": "Can you {assist} me with these customer files?",
+  "ex2": "The new trainee {assisted} the chef in the kitchen."
+ },
+ {
+  "w": "cooperate",
+  "pos": "verb",
+  "emoji": "👥",
+  "def": "to work together with others for the same aim",
+  "hi": "सहयोग करना, मिलकर काम करना",
+  "ex1": "All departments must {cooperate} to finish the project.",
+  "ex2": "The shopkeepers {cooperated} to keep the market clean."
+ },
+ {
+  "w": "coordinate",
+  "pos": "verb",
+  "emoji": "🧭",
+  "def": "to organise different people or parts to work well together",
+  "hi": "तालमेल बिठाना, समन्वय करना",
+  "ex1": "Priya will {coordinate} the team for the wedding order.",
+  "ex2": "He {coordinated} the delivery boys during the festival rush."
+ },
+ {
+  "w": "repay",
+  "pos": "verb",
+  "emoji": "↩️",
+  "def": "to pay back money that you borrowed",
+  "hi": "(कर्ज़) चुकाना, लौटाना",
+  "ex1": "I will {repay} the loan in two years.",
+  "ex2": "He {repaid} his brother after getting his first salary."
+ },
+ {
+  "w": "refund",
+  "pos": "verb",
+  "emoji": "💱",
+  "def": "to give back money to a customer",
+  "hi": "पैसे वापस करना",
+  "ex1": "The shop will {refund} your money if the phone is faulty.",
+  "ex2": "The airline {refunded} our tickets after the flight was cancelled."
+ },
+ {
+  "w": "export",
+  "pos": "verb",
+  "emoji": "🚢",
+  "def": "to sell goods to another country",
+  "hi": "निर्यात करना",
+  "ex1": "India {exports} a lot of tea and rice.",
+  "ex2": "Their company plans to {export} handmade bags to Dubai."
+ },
+ {
+  "w": "import",
+  "pos": "verb",
+  "emoji": "📦",
+  "def": "to buy goods from another country and bring them in",
+  "hi": "आयात करना",
+  "ex1": "Many shops {import} toys from China.",
+  "ex2": "We {imported} special machines for the new factory."
+ },
+ {
+  "w": "advertise",
+  "pos": "verb",
+  "emoji": "📺",
+  "def": "to tell people about a product so they buy it",
+  "hi": "विज्ञापन देना, प्रचार करना",
+  "ex1": "The new café will {advertise} on Instagram.",
+  "ex2": "They {advertised} the job in the local newspaper."
+ },
+ {
+  "w": "compete",
+  "pos": "verb",
+  "emoji": "🏁",
+  "def": "to try to be more successful than other businesses",
+  "hi": "मुकाबला करना, प्रतिस्पर्धा करना",
+  "ex1": "Small shops find it hard to {compete} with online stores.",
+  "ex2": "Two tea stalls {compete} for customers outside the station."
+ },
+ {
+  "w": "supply",
+  "pos": "verb",
+  "emoji": "🚚",
+  "def": "to provide goods that people need",
+  "hi": "आपूर्ति करना, (सामान) पहुँचाना",
+  "ex1": "This dairy {supplies} milk to the whole colony.",
+  "ex2": "Who will {supply} the chairs for the function?"
+ },
+ {
+  "w": "calculate",
+  "pos": "verb",
+  "emoji": "🧮",
+  "def": "to find an amount using numbers",
+  "hi": "हिसाब लगाना, गणना करना",
+  "ex1": "Please {calculate} the total cost of the order.",
+  "ex2": "She quickly {calculated} the change for the customer."
+ },
+ {
+  "w": "launch",
+  "pos": "verb",
+  "emoji": "🚀",
+  "def": "to start selling a new product or service",
+  "hi": "शुरू करना, बाज़ार में उतारना",
+  "ex1": "The company will {launch} a new phone next week.",
+  "ex2": "They {launched} their food delivery service in our city."
+ },
+ {
+  "w": "expand",
+  "pos": "verb",
+  "emoji": "↔️",
+  "def": "to make a business bigger",
+  "hi": "बढ़ाना, विस्तार करना",
+  "ex1": "My uncle wants to {expand} his shop next year.",
+  "ex2": "The bakery {expanded} and opened two more branches."
+ },
+ {
+  "w": "transfer",
+  "pos": "verb",
+  "emoji": "📲",
+  "def": "to send money from one account to another",
+  "hi": "(पैसे) भेजना, हस्तांतरित करना",
+  "ex1": "I will {transfer} the money to your account tonight.",
+  "ex2": "He {transferred} the rent to his landlord using UPI."
+ },
+ {
+  "w": "assign",
+  "pos": "verb",
+  "emoji": "📋",
+  "def": "to give someone a job or piece of work",
+  "hi": "(काम) सौंपना",
+  "ex1": "The manager will {assign} each of us a new project.",
+  "ex2": "My boss {assigned} me three reports this week."
+ },
+ {
+  "w": "approve",
+  "pos": "verb",
+  "emoji": "✅",
+  "def": "to officially agree to something or allow it",
+  "hi": "मंज़ूरी देना, स्वीकृत करना",
+  "ex1": "The bank did not {approve} his loan.",
+  "ex2": "The manager {approved} my leave for the wedding."
+ },
+ {
+  "w": "serve",
+  "pos": "verb",
+  "emoji": "🍽️",
+  "def": "to help customers in a shop or restaurant",
+  "hi": "सेवा करना, (ग्राहक को) सामान देना",
+  "ex1": "The waiter took ten minutes to {serve} us.",
+  "ex2": "She {serves} customers at the sweet shop every evening."
+ },
+ {
+  "w": "customer",
+  "pos": "noun",
+  "emoji": "🛒",
+  "def": "a person who buys things from a shop or business",
+  "hi": "ग्राहक",
+  "ex1": "The shopkeeper smiled at every {customer} who came in.",
+  "ex2": "Our shop gets many {customers} during Diwali."
+ },
+ {
+  "w": "invoice",
+  "pos": "noun",
+  "emoji": "🧾",
+  "def": "a paper that lists goods sold and how much to pay",
+  "hi": "चालान, बीजक",
+  "ex1": "Please send the {invoice} by email.",
+  "ex2": "The supplier gave us an {invoice} for the cement."
+ },
+ {
+  "w": "budget",
+  "pos": "noun",
+  "emoji": "📊",
+  "def": "a plan of how much money you will spend",
+  "hi": "खर्च की योजना, आय-व्यय का अनुमान",
+  "ex1": "Our {budget} for the trip is ten thousand rupees.",
+  "ex2": "The office has a small {budget} for snacks."
+ },
+ {
+  "w": "loan",
+  "pos": "noun",
+  "emoji": "🏦",
+  "def": "money that you borrow and must pay back",
+  "hi": "कर्ज़, ऋण",
+  "ex1": "He took a {loan} from the bank to buy a tractor.",
+  "ex2": "Many students need an education {loan} for college."
+ },
+ {
+  "w": "interest",
+  "pos": "noun",
+  "emoji": "💹",
+  "def": "extra money paid to a bank or saver for using money",
+  "hi": "ब्याज",
+  "ex1": "The bank pays {interest} on your savings.",
+  "ex2": "This loan has a high rate of {interest}."
+ },
+ {
+  "w": "discount",
+  "pos": "noun",
+  "emoji": "🏷️",
+  "def": "money taken off the usual price",
+  "hi": "छूट",
+  "ex1": "The shop is giving a big {discount} during the sale.",
+  "ex2": "Students get a ten percent {discount} at this bookshop."
+ },
+ {
+  "w": "profit",
+  "pos": "noun",
+  "emoji": "💰",
+  "def": "money you earn after paying all costs",
+  "hi": "मुनाफ़ा, लाभ",
+  "ex1": "He made a good {profit} by selling mangoes this summer.",
+  "ex2": "The company's {profits} went up last year."
+ },
+ {
+  "w": "loss",
+  "pos": "noun",
+  "emoji": "📉",
+  "def": "money a business loses when costs are more than income",
+  "hi": "नुकसान, घाटा",
+  "ex1": "The farmer suffered a big {loss} because of the rain.",
+  "ex2": "The shop closed after two years of {losses}."
+ },
+ {
+  "w": "receipt",
+  "pos": "noun",
+  "emoji": "🧾",
+  "def": "a paper showing that you have paid for something",
+  "hi": "रसीद",
+  "ex1": "Always keep the {receipt} when you buy a phone.",
+  "ex2": "The cashier gave me a {receipt} for the groceries."
+ },
+ {
+  "w": "client",
+  "pos": "noun",
+  "emoji": "💼",
+  "def": "a person who pays a professional for services",
+  "hi": "ग्राहक, मुवक्किल",
+  "ex1": "The lawyer met his {client} at the court.",
+  "ex2": "Our company has {clients} in Delhi and Mumbai."
+ },
+ {
+  "w": "meeting",
+  "pos": "noun",
+  "emoji": "👥",
+  "def": "a time when people come together to discuss things",
+  "hi": "बैठक",
+  "ex1": "We have a team {meeting} every Monday morning.",
+  "ex2": "The manager called a {meeting} about the new project."
+ },
+ {
+  "w": "task",
+  "pos": "noun",
+  "emoji": "✅",
+  "def": "a piece of work that you must do",
+  "hi": "काम, कार्य",
+  "ex1": "My first {task} today is to reply to emails.",
+  "ex2": "She finished all her {tasks} before lunch."
+ },
+ {
+  "w": "shift",
+  "pos": "noun",
+  "emoji": "🕘",
+  "def": "a fixed period of work, like day or night",
+  "hi": "पाली",
+  "ex1": "My father works the night {shift} at the hospital.",
+  "ex2": "The factory runs three {shifts} every day."
+ },
+ {
+  "w": "brand",
+  "pos": "noun",
+  "emoji": "™️",
+  "def": "the name of a company's products",
+  "hi": "मार्का, कंपनी का नाम",
+  "ex1": "Which {brand} of shampoo do you use?",
+  "ex2": "This {brand} of shoes is popular with college students."
+ },
+ {
+  "w": "career",
+  "pos": "noun",
+  "emoji": "🧗",
+  "def": "the jobs you do over your working life",
+  "hi": "पेशा, कामकाजी जीवन",
+  "ex1": "She wants a {career} in banking.",
+  "ex2": "Choosing the right {career} is an important decision."
+ },
+ {
+  "w": "income",
+  "pos": "noun",
+  "emoji": "💵",
+  "def": "money that you get from work or business",
+  "hi": "आमदनी, आय",
+  "ex1": "His monthly {income} is enough for his family.",
+  "ex2": "Farming is the main {income} for many villages."
+ },
+ {
+  "w": "expense",
+  "pos": "noun",
+  "emoji": "🧾",
+  "def": "money that you spend on something",
+  "hi": "खर्च, व्यय",
+  "ex1": "Rent is our biggest {expense} every month.",
+  "ex2": "The company pays for all travel {expenses}."
+ },
+ {
+  "w": "tax",
+  "pos": "noun",
+  "emoji": "🏛️",
+  "def": "money people must pay to the government",
+  "hi": "कर",
+  "ex1": "Everyone who earns enough must pay income {tax}.",
+  "ex2": "The government raised the {tax} on cigarettes."
+ },
+ {
+  "w": "wage",
+  "pos": "noun",
+  "emoji": "🪙",
+  "def": "money paid for work, usually by day or week",
+  "hi": "मज़दूरी, दिहाड़ी",
+  "ex1": "The labourers get their {wages} every Saturday.",
+  "ex2": "The daily {wage} for farm work has gone up."
+ },
+ {
+  "w": "debt",
+  "pos": "noun",
+  "emoji": "⛓️",
+  "def": "money that you owe to someone",
+  "hi": "कर्ज़, उधार",
+  "ex1": "He worked hard to pay off his {debt}.",
+  "ex2": "Many farmers are in {debt} after a bad harvest."
+ },
+ {
+  "w": "contract",
+  "pos": "noun",
+  "emoji": "📜",
+  "def": "a written legal agreement between people or companies",
+  "hi": "अनुबंध, ठेका, करार",
+  "ex1": "Read the {contract} carefully before you sign it.",
+  "ex2": "The company got a {contract} to build the new road."
+ },
+ {
+  "w": "staff",
+  "pos": "noun",
+  "emoji": "🪪",
+  "def": "all the people who work for a company",
+  "hi": "कर्मचारी",
+  "ex1": "The hotel {staff} were very helpful.",
+  "ex2": "The bank is hiring more {staff} for the new branch."
+ },
+ {
+  "w": "product",
+  "pos": "noun",
+  "emoji": "📦",
+  "def": "something that is made to be sold",
+  "hi": "उत्पाद, सामान",
+  "ex1": "This shop sells only local {products}.",
+  "ex2": "The company is testing a new {product} for kids."
+ },
+ {
+  "w": "bonus",
+  "pos": "noun",
+  "emoji": "🎁",
+  "def": "extra money given to workers as a reward",
+  "hi": "अतिरिक्त इनाम, प्रोत्साहन राशि",
+  "ex1": "Workers get a {bonus} before Diwali every year.",
+  "ex2": "She used her {bonus} to buy a new laptop."
+ },
+ {
+  "w": "deal",
+  "pos": "noun",
+  "emoji": "🤝",
+  "def": "an agreement to buy, sell, or do business",
+  "hi": "सौदा",
+  "ex1": "They made a {deal} to sell the land.",
+  "ex2": "I got a good {deal} on this phone online."
+ },
+ {
+  "w": "fee",
+  "pos": "noun",
+  "emoji": "💳",
+  "def": "money you pay for a service or to join something",
+  "hi": "शुल्क",
+  "ex1": "The {fee} for the coaching class is two thousand rupees.",
+  "ex2": "The bank charges a small {fee} for this service."
+ },
+ {
+  "w": "balance",
+  "pos": "noun",
+  "emoji": "⚖️",
+  "def": "the amount of money left in a bank account",
+  "hi": "शेष राशि, खाते में बची रकम",
+  "ex1": "Check your {balance} before you go shopping.",
+  "ex2": "My bank {balance} is very low this month."
+ },
+ {
+  "w": "cashier",
+  "pos": "noun",
+  "emoji": "🏪",
+  "def": "a person who takes and gives money in a shop or bank",
+  "hi": "खजांची",
+  "ex1": "Please pay the {cashier} at the counter.",
+  "ex2": "My sister works as a {cashier} in a supermarket."
+ },
+ {
+  "w": "department",
+  "pos": "noun",
+  "emoji": "🏢",
+  "def": "a part of a company or organisation with its own work",
+  "hi": "विभाग",
+  "ex1": "She works in the sales {department}.",
+  "ex2": "Which {department} deals with customer complaints in your company?"
+ },
+ {
+  "w": "account",
+  "pos": "noun",
+  "emoji": "📒",
+  "def": "an arrangement to keep your money in a bank",
+  "hi": "खाता",
+  "ex1": "I opened a bank {account} when I got my first job.",
+  "ex2": "Please send the money to my savings {account}."
+ },
+ {
+  "w": "cash",
+  "pos": "noun",
+  "emoji": "💵",
+  "def": "money in coins and notes",
+  "hi": "नकद, नक़दी",
+  "ex1": "The vegetable seller only takes {cash}.",
+  "ex2": "Do you have enough {cash} for the taxi?"
+ },
+ {
+  "w": "wallet",
+  "pos": "noun",
+  "emoji": "👛",
+  "def": "a small flat case for carrying money and cards",
+  "hi": "बटुआ",
+  "ex1": "He lost his {wallet} on the crowded bus.",
+  "ex2": "Keep your {wallet} in your front pocket."
+ },
+ {
+  "w": "professional",
+  "pos": "adjective",
+  "emoji": "👔",
+  "def": "related to a job that needs special training or skill",
+  "hi": "पेशेवर",
+  "ex1": "You should wear {professional} clothes to the interview.",
+  "ex2": "She is a {professional} photographer for weddings."
+ },
+ {
+  "w": "punctual",
+  "pos": "adjective",
+  "emoji": "⏰",
+  "def": "always arriving or doing things at the right time",
+  "hi": "समय का पाबंद",
+  "ex1": "Our boss always praises {punctual} workers in meetings.",
+  "ex2": "Please be {punctual} for the meeting tomorrow."
+ },
+ {
+  "w": "financial",
+  "pos": "adjective",
+  "emoji": "💹",
+  "def": "related to money",
+  "hi": "वित्तीय, पैसों से जुड़ा",
+  "ex1": "The family had {financial} problems after the flood.",
+  "ex2": "She works as a {financial} adviser in Mumbai."
+ },
+ {
+  "w": "commercial",
+  "pos": "adjective",
+  "emoji": "🏬",
+  "def": "related to buying and selling things",
+  "hi": "व्यावसायिक, व्यापारिक",
+  "ex1": "This road has many {commercial} buildings and shops.",
+  "ex2": "The movie was a big {commercial} success."
+ },
+ {
+  "w": "wealthy",
+  "pos": "adjective",
+  "emoji": "🤑",
+  "def": "having a lot of money",
+  "hi": "अमीर, धनी",
+  "ex1": "He comes from a {wealthy} family of traders.",
+  "ex2": "Only {wealthy} people live in that area."
+ },
+ {
+  "w": "costly",
+  "pos": "adjective",
+  "emoji": "💎",
+  "def": "costing a lot of money",
+  "hi": "महंगा",
+  "ex1": "Repairing the car was very {costly}.",
+  "ex2": "A wedding in a big hotel is quite {costly}."
+ },
+ {
+  "w": "valuable",
+  "pos": "adjective",
+  "emoji": "💍",
+  "def": "worth a lot of money or very useful",
+  "hi": "क़ीमती, मूल्यवान",
+  "ex1": "Keep your {valuable} things in the locker.",
+  "ex2": "This internship gave me {valuable} work experience."
+ },
+ {
+  "w": "economical",
+  "pos": "adjective",
+  "emoji": "💡",
+  "def": "using little money; not wasteful",
+  "hi": "किफ़ायती",
+  "ex1": "A scooter is more {economical} than a car.",
+  "ex2": "Cooking at home is an {economical} way to live."
+ },
+ {
+  "w": "annual",
+  "pos": "adjective",
+  "emoji": "📅",
+  "def": "happening or paid once every year",
+  "hi": "सालाना, वार्षिक",
+  "ex1": "The company holds its {annual} meeting in March.",
+  "ex2": "What is your {annual} income from the shop?"
+ },
+ {
+  "w": "urgent",
+  "pos": "adjective",
+  "emoji": "🚨",
+  "def": "needing to be done at once",
+  "hi": "अत्यावश्यक, फ़ौरी",
+  "ex1": "I have an {urgent} message for the manager.",
+  "ex2": "This work is {urgent}, so please finish it today."
+ },
+ {
+  "w": "dedicated",
+  "pos": "adjective",
+  "emoji": "🎯",
+  "def": "working hard because you care about your job",
+  "hi": "समर्पित, लगनशील",
+  "ex1": "She is a {dedicated} teacher who never misses class.",
+  "ex2": "The shop owner has very {dedicated} workers."
+ },
+ {
+  "w": "organised",
+  "pos": "adjective",
+  "emoji": "🗂️",
+  "def": "planning your work and things in a neat, clear way",
+  "hi": "व्यवस्थित, सुव्यवस्थित",
+  "ex1": "An {organised} worker always finishes on time.",
+  "ex2": "Her desk is clean and very {organised}.",
+  "alt": [
+   "organized"
+  ]
+ },
+ {
+  "w": "productive",
+  "pos": "adjective",
+  "emoji": "⚙️",
+  "def": "doing or achieving a lot of work",
+  "hi": "उपयोगी, फलदायक",
+  "ex1": "I had a very {productive} day at the office.",
+  "ex2": "Short breaks help workers stay {productive}."
+ },
+ {
+  "w": "flexible",
+  "pos": "adjective",
+  "emoji": "🤸",
+  "def": "able to change easily, for example working times",
+  "hi": "लचीला",
+  "ex1": "This job has {flexible} working hours.",
+  "ex2": "Our boss is {flexible} about working from home."
+ },
+ {
+  "w": "capable",
+  "pos": "adjective",
+  "emoji": "💪",
+  "def": "having the ability to do something well",
+  "hi": "सक्षम, काबिल",
+  "ex1": "She is {capable} of running the shop alone.",
+  "ex2": "We need a {capable} person for this job."
+ },
+ {
+  "w": "official",
+  "pos": "adjective",
+  "emoji": "🏛️",
+  "def": "approved by a government or someone in power",
+  "hi": "आधिकारिक",
+  "ex1": "You need an {official} letter from the company.",
+  "ex2": "The {official} result will come out on Monday."
+ },
+ {
+  "w": "formal",
+  "pos": "adjective",
+  "emoji": "🎩",
+  "def": "serious and suitable for work or important events",
+  "hi": "औपचारिक",
+  "ex1": "He wore a {formal} shirt to the office.",
+  "ex2": "Write a {formal} email to the manager."
+ },
+ {
+  "w": "senior",
+  "pos": "adjective",
+  "emoji": "🧓",
+  "def": "having a higher position or more experience at work",
+  "hi": "वरिष्ठ",
+  "ex1": "She asked a {senior} officer for help.",
+  "ex2": "He is the most {senior} engineer in the team."
+ },
+ {
+  "w": "junior",
+  "pos": "adjective",
+  "emoji": "🧑",
+  "def": "having a lower position at work",
+  "hi": "कनिष्ठ, छोटे पद वाला",
+  "ex1": "He joined the bank as a {junior} clerk.",
+  "ex2": "The {junior} staff work on weekends too."
+ },
+ {
+  "w": "loyal",
+  "pos": "adjective",
+  "emoji": "🐕",
+  "def": "always supporting a person, shop, or company",
+  "hi": "वफ़ादार",
+  "ex1": "We have many {loyal} customers who come every week.",
+  "ex2": "He stayed {loyal} to the same company for twenty years."
+ },
+ {
+  "w": "due",
+  "pos": "adjective",
+  "emoji": "📆",
+  "def": "expected to be paid or done at a certain time",
+  "hi": "देय, बकाया",
+  "ex1": "The electricity bill is {due} on Friday.",
+  "ex2": "Our rent is {due} at the start of every month."
+ },
+ {
+  "w": "wholesale",
+  "pos": "adjective",
+  "emoji": "🏭",
+  "def": "selling goods in large amounts at low prices",
+  "hi": "थोक",
+  "ex1": "He buys rice from the {wholesale} market.",
+  "ex2": "Shopkeepers get lower prices when they buy {wholesale} goods."
+ },
+ {
+  "w": "unpaid",
+  "pos": "adjective",
+  "emoji": "📮",
+  "def": "not yet paid",
+  "hi": "बकाया, न चुकाया गया",
+  "ex1": "The shop has many {unpaid} bills.",
+  "ex2": "His phone was cut off because of an {unpaid} bill."
+ },
+ {
+  "w": "monthly",
+  "pos": "adverb",
+  "emoji": "🗓️",
+  "def": "once every thirty days or so",
+  "hi": "हर महीने, मासिक",
+  "ex1": "We pay the rent for our flat {monthly}.",
+  "ex2": "My cousin gets paid {monthly} by her company."
+ },
+ {
+  "w": "overtime",
+  "pos": "adverb",
+  "emoji": "🌙",
+  "def": "after the normal hours of work",
+  "hi": "तय समय से ज़्यादा",
+  "ex1": "He worked {overtime} to finish the order.",
+  "ex2": "Nurses often work {overtime} during festivals."
+ },
+ {
+  "w": "online",
+  "pos": "adverb",
+  "emoji": "🌐",
+  "def": "using the internet",
+  "hi": "इंटरनेट के ज़रिए",
+  "ex1": "Most people now pay their bills {online}.",
+  "ex2": "I bought my train ticket {online}."
+ },
+ {
+  "w": "promptly",
+  "pos": "adverb",
+  "emoji": "⚡",
+  "def": "quickly and without delay",
+  "hi": "तुरंत, बिना देर किए",
+  "ex1": "Please pay the college fees {promptly} this term.",
+  "ex2": "The shop replied {promptly} to my complaint."
+ }
+]

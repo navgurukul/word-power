@@ -1,0 +1,92 @@
+[
+ {
+  "w": "attach",
+  "pos": "verb",
+  "emoji": "📎",
+  "def": "to add a file to an email or message",
+  "hi": "अटैच करना, जोड़ना",
+  "ex1": "Don't forget to {attach} your marksheet to the email.",
+  "ex2": "She {attached} her project file and sent it to the teacher."
+ },
+ {
+  "w": "sketch",
+  "pos": "verb",
+  "emoji": "🖌️",
+  "def": "to draw something quickly and simply",
+  "hi": "रेखाचित्र बनाना, ख़ाका खींचना",
+  "ex1": "I like to {sketch} birds in the back of my notebook.",
+  "ex2": "He quickly {sketched} a map of India for the geography test."
+ },
+ {
+  "w": "install",
+  "pos": "verb",
+  "emoji": "💾",
+  "def": "to put a new app or program on a device",
+  "hi": "इंस्टॉल करना, डालना",
+  "ex1": "Please {install} the school app to see your homework.",
+  "ex2": "I {installed} a dictionary app on my phone yesterday."
+ },
+ {
+  "w": "outline",
+  "pos": "verb",
+  "emoji": "🗒️",
+  "def": "to give the main points of something without details",
+  "hi": "रूपरेखा बताना, मुख्य बातें बताना",
+  "ex1": "First {outline} your essay, then write each paragraph.",
+  "ex2": "The teacher {outlined} the topics coming in the exam."
+ },
+ {
+  "w": "handwriting",
+  "pos": "noun",
+  "emoji": "✍️",
+  "def": "the way a person writes by hand",
+  "hi": "लिखावट, लिखाई",
+  "ex1": "Good {handwriting} can help you get better marks.",
+  "ex2": "Nobody can read my brother's {handwriting} except my mother."
+ },
+ {
+  "w": "merit",
+  "pos": "noun",
+  "emoji": "🏆",
+  "def": "high marks or skill that earns a reward or place",
+  "hi": "योग्यता, मेरिट",
+  "ex1": "Admission to this college is based on {merit} alone.",
+  "ex2": "Her name was first in the {merit} list this year."
+ },
+ {
+  "w": "diploma",
+  "pos": "noun",
+  "emoji": "📜",
+  "def": "a certificate for finishing a short or practical course",
+  "hi": "डिप्लोमा, प्रमाणपत्र",
+  "ex1": "He did a two-year {diploma} in electrical engineering.",
+  "ex2": "After Class 10, my cousin joined a {diploma} course in nursing."
+ },
+ {
+  "w": "entrance",
+  "pos": "noun",
+  "emoji": "🚪",
+  "def": "a test you must pass to join a college or course",
+  "hi": "प्रवेश परीक्षा, दाख़िला",
+  "ex1": "She is preparing hard for the medical {entrance} next May.",
+  "ex2": "Lakhs of students sit for the engineering {entrance} every year."
+ },
+ {
+  "w": "brilliant",
+  "pos": "adjective",
+  "emoji": "🌟",
+  "def": "extremely clever or extremely good",
+  "hi": "होनहार, शानदार",
+  "ex1": "Meena is a {brilliant} student who loves solving puzzles.",
+  "ex2": "Our school got {brilliant} results in the board exams."
+ },
+ {
+  "w": "elementary",
+  "pos": "adjective",
+  "emoji": "🔤",
+  "def": "at the first and easiest level of learning",
+  "hi": "प्रारंभिक, बुनियादी",
+  "ex1": "My sister is learning {elementary} French at college.",
+  "ex2": "These {elementary} questions should take only ten minutes."
+ }
+]

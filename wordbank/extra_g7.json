@@ -1,0 +1,92 @@
+[
+ {
+  "w": "classify",
+  "pos": "verb",
+  "emoji": "🗂️",
+  "def": "to put things into groups by their type",
+  "hi": "वर्गीकृत करना, श्रेणी में बांटना",
+  "ex1": "Scientists {classify} animals by the way they live and breed.",
+  "ex2": "The waste is {classified} into wet and dry before collection."
+ },
+ {
+  "w": "verify",
+  "pos": "verb",
+  "emoji": "🔍",
+  "def": "to check that something is true or correct",
+  "hi": "जांचना, पुष्टि करना",
+  "ex1": "The bank will {verify} your address before opening the account.",
+  "ex2": "Always {verify} news on WhatsApp before you share it."
+ },
+ {
+  "w": "convert",
+  "pos": "verb",
+  "emoji": "🔁",
+  "def": "to change something into a different form or use",
+  "hi": "बदलना, परिवर्तित करना",
+  "ex1": "Solar panels {convert} sunlight into electricity.",
+  "ex2": "They {converted} the old cinema hall into a shopping mall."
+ },
+ {
+  "w": "isolate",
+  "pos": "verb",
+  "emoji": "🏝️",
+  "def": "to keep someone or something separate from others",
+  "hi": "अलग करना, अलग रखना",
+  "ex1": "Doctors {isolated} the patient to stop the infection spreading.",
+  "ex2": "Heavy snow can {isolate} villages in the hills for weeks."
+ },
+ {
+  "w": "protest",
+  "pos": "verb",
+  "emoji": "📢",
+  "def": "to show publicly that you strongly disagree with something",
+  "hi": "विरोध करना, विरोध प्रदर्शन करना",
+  "ex1": "Students gathered outside the office to {protest} the fee hike.",
+  "ex2": "Farmers {protested} against the new rules for months."
+ },
+ {
+  "w": "poverty",
+  "pos": "noun",
+  "emoji": "🥣",
+  "def": "the state of being very poor",
+  "hi": "गरीबी, निर्धनता",
+  "ex1": "Many families in the city still live in {poverty}.",
+  "ex2": "Education is the best way out of {poverty}."
+ },
+ {
+  "w": "satellite",
+  "pos": "noun",
+  "emoji": "🛰️",
+  "def": "a machine sent into space to travel around the earth",
+  "hi": "उपग्रह",
+  "ex1": "ISRO launched a new weather {satellite} from Sriharikota.",
+  "ex2": "Our TV signal comes from a {satellite} far above us."
+ },
+ {
+  "w": "extinct",
+  "pos": "adjective",
+  "emoji": "🦕",
+  "def": "no longer existing anywhere in the world",
+  "hi": "विलुप्त, लुप्त",
+  "ex1": "Dinosaurs became {extinct} millions of years ago.",
+  "ex2": "The cheetah was {extinct} in India for many years."
+ },
+ {
+  "w": "dense",
+  "pos": "adjective",
+  "emoji": "🌲",
+  "def": "having many things or people close together",
+  "hi": "घना",
+  "ex1": "The tiger hid in the {dense} forest near the river.",
+  "ex2": "A {dense} fog delayed many trains in north India today."
+ },
+ {
+  "w": "habitat",
+  "pos": "noun",
+  "emoji": "🐅",
+  "def": "the natural home of an animal or plant",
+  "hi": "प्राकृतिक घर, आवास",
+  "ex1": "Tigers are losing their {habitat} as forests are cut down.",
+  "ex2": "Wetlands are an important {habitat} for many birds."
+ }
+]

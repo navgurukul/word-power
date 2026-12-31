@@ -1,0 +1,1142 @@
+[
+ {
+  "w": "argue",
+  "pos": "verb",
+  "emoji": "😤",
+  "def": "to speak angrily to someone because you disagree",
+  "hi": "बहस करना, झगड़ना",
+  "ex1": "My brothers {argue} about the TV remote every evening.",
+  "ex2": "She {argued} with the shopkeeper over the price."
+ },
+ {
+  "w": "mention",
+  "pos": "verb",
+  "emoji": "👄",
+  "def": "to speak or write about something briefly",
+  "hi": "ज़िक्र करना, उल्लेख करना",
+  "ex1": "Did the teacher {mention} the test date today?",
+  "ex2": "He {mentioned} your name at the meeting yesterday."
+ },
+ {
+  "w": "claim",
+  "pos": "verb",
+  "emoji": "🗯️",
+  "def": "to say something is true without giving proof",
+  "hi": "दावा करना",
+  "ex1": "He {claims} that he met Virat Kohli at the airport.",
+  "ex2": "Many shops {claim} to sell the cheapest phones in town."
+ },
+ {
+  "w": "deny",
+  "pos": "verb",
+  "emoji": "🙅",
+  "def": "to say that something is not true",
+  "hi": "इनकार करना, मुकरना",
+  "ex1": "The boy {denied} breaking the classroom window.",
+  "ex2": "You cannot {deny} that the food was delicious."
+ },
+ {
+  "w": "insist",
+  "pos": "verb",
+  "emoji": "☝️",
+  "def": "to say firmly that something must happen or is true",
+  "hi": "ज़िद करना, ज़ोर देना",
+  "ex1": "My mother {insists} that I eat breakfast every day.",
+  "ex2": "He {insisted} on paying for everyone's tea."
+ },
+ {
+  "w": "refuse",
+  "pos": "verb",
+  "emoji": "✋",
+  "def": "to say you will not do or accept something",
+  "hi": "मना करना, इनकार करना",
+  "ex1": "The auto driver {refused} to go to the station.",
+  "ex2": "Never {refuse} help when you really need it."
+ },
+ {
+  "w": "warn",
+  "pos": "verb",
+  "emoji": "⚠️",
+  "def": "to tell someone about a possible danger or problem",
+  "hi": "चेतावनी देना, आगाह करना",
+  "ex1": "The weather office {warned} people about heavy rain.",
+  "ex2": "I must {warn} you, this road is very busy."
+ },
+ {
+  "w": "promise",
+  "pos": "verb",
+  "emoji": "🤞",
+  "def": "to say firmly that you will surely do something",
+  "hi": "वादा करना",
+  "ex1": "I {promise} to call you after the exam.",
+  "ex2": "Dad {promised} to take us to the fair on Sunday."
+ },
+ {
+  "w": "announce",
+  "pos": "verb",
+  "emoji": "📣",
+  "def": "to tell many people something officially",
+  "hi": "घोषणा करना, ऐलान करना",
+  "ex1": "The principal will {announce} the results tomorrow.",
+  "ex2": "They {announced} the train delay on the platform speaker."
+ },
+ {
+  "w": "respond",
+  "pos": "verb",
+  "emoji": "↩️",
+  "def": "to say or do something as an answer",
+  "hi": "जवाब देना, प्रतिक्रिया देना",
+  "ex1": "She did not {respond} to my message last night.",
+  "ex2": "How did your father {respond} to the news?"
+ },
+ {
+  "w": "persuade",
+  "pos": "verb",
+  "emoji": "🗣️",
+  "def": "to make someone agree to do something by talking",
+  "hi": "मनाना, राज़ी करना",
+  "ex1": "I tried to {persuade} my parents to buy a laptop.",
+  "ex2": "Riya {persuaded} her friend to join the dance class."
+ },
+ {
+  "w": "prefer",
+  "pos": "verb",
+  "emoji": "☕",
+  "def": "to like one thing more than another",
+  "hi": "ज़्यादा पसंद करना, तरजीह देना",
+  "ex1": "I {prefer} tea to coffee in the morning.",
+  "ex2": "Do you {prefer} the train or the bus to college?"
+ },
+ {
+  "w": "doubt",
+  "pos": "verb",
+  "emoji": "🤨",
+  "def": "to feel unsure whether something is true",
+  "hi": "शक करना, संदेह करना",
+  "ex1": "I {doubt} that the match will start on time.",
+  "ex2": "Nobody {doubted} her story about the lost wallet."
+ },
+ {
+  "w": "reply",
+  "pos": "verb",
+  "emoji": "📩",
+  "def": "to answer someone in speech or writing",
+  "hi": "जवाब देना, उत्तर देना",
+  "ex1": "Please {reply} to my email by Friday.",
+  "ex2": "He {replied} with a smile and said nothing."
+ },
+ {
+  "w": "inform",
+  "pos": "verb",
+  "emoji": "ℹ️",
+  "def": "to tell someone facts, often officially",
+  "hi": "सूचित करना, जानकारी देना",
+  "ex1": "Please {inform} the office if you will be absent.",
+  "ex2": "The bank {informed} us about the new rules by SMS."
+ },
+ {
+  "w": "confirm",
+  "pos": "verb",
+  "emoji": "✅",
+  "def": "to say that something is definitely true or will happen",
+  "hi": "पुष्टि करना, पक्का करना",
+  "ex1": "Please call the hotel to {confirm} our booking.",
+  "ex2": "The coach {confirmed} that Rahul will play tomorrow."
+ },
+ {
+  "w": "interrupt",
+  "pos": "verb",
+  "emoji": "⛔",
+  "def": "to stop someone speaking by saying something",
+  "hi": "टोकना, बीच में बोलना",
+  "ex1": "Please don't {interrupt} me while I am speaking.",
+  "ex2": "A phone call {interrupted} our dinner conversation."
+ },
+ {
+  "w": "whisper",
+  "pos": "verb",
+  "emoji": "🤫",
+  "def": "to speak very softly so others cannot hear",
+  "hi": "फुसफुसाना, कान में कहना",
+  "ex1": "She {whispered} the answer to her friend in class.",
+  "ex2": "Why are you two {whispering} in the library?"
+ },
+ {
+  "w": "shout",
+  "pos": "verb",
+  "emoji": "🔊",
+  "def": "to say something very loudly",
+  "hi": "चिल्लाना",
+  "ex1": "Please don't {shout}, the baby is sleeping.",
+  "ex2": "The fans {shouted} with joy when India won."
+ },
+ {
+  "w": "criticise",
+  "pos": "verb",
+  "emoji": "😒",
+  "def": "to say what is bad or wrong about someone or something",
+  "hi": "आलोचना करना, नुक्ताचीनी करना",
+  "ex1": "Many people {criticised} the new parking rules.",
+  "ex2": "It is easy to {criticise} other people's mistakes.",
+  "alt": [
+   "criticize",
+   "criticized"
+  ]
+ },
+ {
+  "w": "praise",
+  "pos": "verb",
+  "emoji": "👏",
+  "def": "to say that someone or something is very good",
+  "hi": "तारीफ़ करना, प्रशंसा करना",
+  "ex1": "The teacher {praised} my essay in front of the class.",
+  "ex2": "Parents should {praise} their children for working hard."
+ },
+ {
+  "w": "blame",
+  "pos": "verb",
+  "emoji": "👉",
+  "def": "to say someone is responsible for something bad",
+  "hi": "दोष देना, इल्ज़ाम लगाना",
+  "ex1": "Don't {blame} me, I didn't break the glass.",
+  "ex2": "He {blamed} the traffic for being late again."
+ },
+ {
+  "w": "accuse",
+  "pos": "verb",
+  "emoji": "🫵",
+  "def": "to say someone has done something wrong",
+  "hi": "आरोप लगाना, इल्ज़ाम लगाना",
+  "ex1": "The neighbour {accused} the boys of stealing mangoes.",
+  "ex2": "You cannot {accuse} him without any proof."
+ },
+ {
+  "w": "object",
+  "pos": "verb",
+  "emoji": "🙋",
+  "def": "to say that you do not like or accept something",
+  "hi": "आपत्ति करना, एतराज़ करना",
+  "ex1": "Villagers {objected} to the new factory near the river.",
+  "ex2": "Does anyone {object} to changing the meeting time?"
+ },
+ {
+  "w": "debate",
+  "pos": "verb",
+  "emoji": "🎙️",
+  "def": "to discuss a subject formally, giving different opinions",
+  "hi": "वाद-विवाद करना, बहस करना",
+  "ex1": "Students will {debate} the use of phones in school.",
+  "ex2": "The family {debated} where to go for the Diwali holidays."
+ },
+ {
+  "w": "negotiate",
+  "pos": "verb",
+  "emoji": "🤝",
+  "def": "to discuss something with others to reach an agreement",
+  "hi": "मोलभाव करना, बातचीत से तय करना",
+  "ex1": "My mother loves to {negotiate} prices at the vegetable market.",
+  "ex2": "The union {negotiated} with the company for better pay."
+ },
+ {
+  "w": "judge",
+  "pos": "verb",
+  "emoji": "🧐",
+  "def": "to form an opinion about someone or something",
+  "hi": "परखना, राय बनाना, आँकना",
+  "ex1": "Don't {judge} people by their clothes.",
+  "ex2": "It is too early to {judge} the new captain."
+ },
+ {
+  "w": "consider",
+  "pos": "verb",
+  "emoji": "💭",
+  "def": "to think carefully about something before deciding",
+  "hi": "विचार करना, सोचना",
+  "ex1": "Please {consider} my request for a day's leave.",
+  "ex2": "We are {considering} a trip to Shimla this summer."
+ },
+ {
+  "w": "conclude",
+  "pos": "verb",
+  "emoji": "🏁",
+  "def": "to decide something is true after thinking about it",
+  "hi": "नतीजा निकालना, निष्कर्ष निकालना",
+  "ex1": "The police {concluded} that the fire was an accident.",
+  "ex2": "What did you {conclude} from the survey results?"
+ },
+ {
+  "w": "emphasise",
+  "pos": "verb",
+  "emoji": "❗",
+  "def": "to show that something is especially important",
+  "hi": "ज़ोर देना, महत्व देना",
+  "ex1": "The coach {emphasised} the need for daily practice.",
+  "ex2": "I want to {emphasise} that the exam starts at nine.",
+  "alt": [
+   "emphasize",
+   "emphasized"
+  ]
+ },
+ {
+  "w": "demand",
+  "pos": "verb",
+  "emoji": "✊",
+  "def": "to ask for something firmly, as if it is your right",
+  "hi": "माँग करना, माँगना",
+  "ex1": "The workers {demanded} higher wages and better safety.",
+  "ex2": "Passengers {demanded} a refund for the cancelled train."
+ },
+ {
+  "w": "comment",
+  "pos": "verb",
+  "emoji": "📝",
+  "def": "to give your opinion about something",
+  "hi": "टिप्पणी करना, राय देना",
+  "ex1": "Many people {commented} on her new haircut.",
+  "ex2": "The minister refused to {comment} on the issue."
+ },
+ {
+  "w": "declare",
+  "pos": "verb",
+  "emoji": "📜",
+  "def": "to say something officially or publicly",
+  "hi": "घोषित करना, ऐलान करना",
+  "ex1": "The school {declared} a holiday because of heavy rain.",
+  "ex2": "The umpire {declared} the batsman out."
+ },
+ {
+  "w": "reveal",
+  "pos": "verb",
+  "emoji": "🔓",
+  "def": "to make something secret known to others",
+  "hi": "खुलासा करना, उजागर करना",
+  "ex1": "The magician never {reveals} his secrets.",
+  "ex2": "The report {revealed} that many roads were unsafe."
+ },
+ {
+  "w": "predict",
+  "pos": "verb",
+  "emoji": "🔮",
+  "def": "to say what will happen in the future",
+  "hi": "भविष्यवाणी करना, पहले से बताना",
+  "ex1": "Experts {predict} a very hot summer this year.",
+  "ex2": "Nobody could {predict} the result of the final match."
+ },
+ {
+  "w": "threaten",
+  "pos": "verb",
+  "emoji": "😠",
+  "def": "to say you will hurt or punish someone",
+  "hi": "धमकी देना, धमकाना",
+  "ex1": "The landlord {threatened} to throw them out.",
+  "ex2": "It is wrong to {threaten} people online."
+ },
+ {
+  "w": "oppose",
+  "pos": "verb",
+  "emoji": "🚫",
+  "def": "to disagree with a plan and try to stop it",
+  "hi": "विरोध करना",
+  "ex1": "Many parents {opposed} the increase in school fees.",
+  "ex2": "Why do you {oppose} the new bus route?"
+ },
+ {
+  "w": "approve",
+  "pos": "verb",
+  "emoji": "👌",
+  "def": "to officially say yes to a plan or request",
+  "hi": "मंज़ूरी देना, स्वीकृति देना",
+  "ex1": "The principal {approved} our plan for a science fair.",
+  "ex2": "The bank will {approve} the loan in a week."
+ },
+ {
+  "w": "reject",
+  "pos": "verb",
+  "emoji": "❌",
+  "def": "to say no to an offer, idea or request",
+  "hi": "ठुकराना, अस्वीकार करना",
+  "ex1": "The company {rejected} my job application.",
+  "ex2": "Why did you {reject} such a good offer?"
+ },
+ {
+  "w": "clarify",
+  "pos": "verb",
+  "emoji": "🔍",
+  "def": "to make something easier to understand",
+  "hi": "स्पष्ट करना, साफ़ करना",
+  "ex1": "Can you {clarify} the last question, sir?",
+  "ex2": "The teacher {clarified} the rules before the test."
+ },
+ {
+  "w": "summarise",
+  "pos": "verb",
+  "emoji": "📄",
+  "def": "to tell only the main points of something",
+  "hi": "सार बताना, संक्षेप में बताना",
+  "ex1": "Please {summarise} the story in five lines.",
+  "ex2": "She {summarised} the meeting for those who missed it.",
+  "alt": [
+   "summarize",
+   "summarized"
+  ]
+ },
+ {
+  "w": "exaggerate",
+  "pos": "verb",
+  "emoji": "🎈",
+  "def": "to make something sound bigger or better than it is",
+  "hi": "बढ़ा-चढ़ाकर बताना",
+  "ex1": "Don't {exaggerate}, it was only a small scratch.",
+  "ex2": "He always {exaggerates} his marks to impress others."
+ },
+ {
+  "w": "express",
+  "pos": "verb",
+  "emoji": "🗨️",
+  "def": "to show feelings or ideas in words or actions",
+  "hi": "व्यक्त करना, ज़ाहिर करना",
+  "ex1": "It is hard to {express} my feelings in English.",
+  "ex2": "Fans {expressed} their anger on social media."
+ },
+ {
+  "w": "disagree",
+  "pos": "verb",
+  "emoji": "🆚",
+  "def": "to have a different opinion from someone",
+  "hi": "असहमत होना",
+  "ex1": "I {disagree} with you about the best cricket team.",
+  "ex2": "My parents often {disagree} about where to spend holidays."
+ },
+ {
+  "w": "rumour",
+  "pos": "noun",
+  "emoji": "👂",
+  "def": "a story people pass on that may not be true",
+  "hi": "अफ़वाह",
+  "ex1": "There is a {rumour} that school will close early.",
+  "ex2": "Don't believe every {rumour} you read on WhatsApp.",
+  "alt": [
+   "rumor"
+  ]
+ },
+ {
+  "w": "statement",
+  "pos": "noun",
+  "emoji": "🗒️",
+  "def": "something said or written officially",
+  "hi": "बयान, वक्तव्य",
+  "ex1": "The police made a {statement} about the accident.",
+  "ex2": "The actor's {statement} was shown on every news channel."
+ },
+ {
+  "w": "speech",
+  "pos": "noun",
+  "emoji": "🎤",
+  "def": "a formal talk given to a group of people",
+  "hi": "भाषण",
+  "ex1": "She gave a {speech} on Independence Day.",
+  "ex2": "The chief guest's {speech} was very long."
+ },
+ {
+  "w": "headline",
+  "pos": "noun",
+  "emoji": "📰",
+  "def": "the title of a news story, printed in large letters",
+  "hi": "सुर्ख़ी, शीर्षक",
+  "ex1": "Did you see today's {headline} about train fares?",
+  "ex2": "Many people only read the {headlines}, not the full story."
+ },
+ {
+  "w": "journalist",
+  "pos": "noun",
+  "emoji": "✍️",
+  "def": "a person who collects and writes news",
+  "hi": "पत्रकार",
+  "ex1": "My cousin works as a {journalist} in Delhi.",
+  "ex2": "The {journalist} asked the minister a tough question."
+ },
+ {
+  "w": "gossip",
+  "pos": "noun",
+  "emoji": "🤭",
+  "def": "talk about other people's private lives",
+  "hi": "गपशप, चुगली",
+  "ex1": "Aunties love to share {gossip} at weddings.",
+  "ex2": "Don't spread {gossip} about your classmates."
+ },
+ {
+  "w": "conversation",
+  "pos": "noun",
+  "emoji": "💬",
+  "def": "a talk between two or more people",
+  "hi": "बातचीत",
+  "ex1": "We had a long {conversation} on the train.",
+  "ex2": "Practise English by having a {conversation} with friends."
+ },
+ {
+  "w": "excuse",
+  "pos": "noun",
+  "emoji": "🙈",
+  "def": "a reason you give for a mistake or for not doing something",
+  "hi": "बहाना",
+  "ex1": "He always has an {excuse} for coming late.",
+  "ex2": "Being tired is not a good {excuse} for skipping homework."
+ },
+ {
+  "w": "compliment",
+  "pos": "noun",
+  "emoji": "🌹",
+  "def": "something nice you say to show you like someone or something",
+  "hi": "तारीफ़, प्रशंसा",
+  "ex1": "She smiled when I paid her a {compliment}.",
+  "ex2": "Thank you for the {compliment} on my cooking."
+ },
+ {
+  "w": "topic",
+  "pos": "noun",
+  "emoji": "🏷️",
+  "def": "a subject that people talk or write about",
+  "hi": "विषय",
+  "ex1": "Cricket is our favourite {topic} at lunch.",
+  "ex2": "Choose a {topic} for your speech tomorrow."
+ },
+ {
+  "w": "issue",
+  "pos": "noun",
+  "emoji": "❓",
+  "def": "an important problem that people talk about",
+  "hi": "मुद्दा, समस्या",
+  "ex1": "Water shortage is a big {issue} in our village.",
+  "ex2": "Let's talk about this {issue} after dinner."
+ },
+ {
+  "w": "lie",
+  "pos": "noun",
+  "emoji": "🤥",
+  "def": "something you say that you know is not true",
+  "hi": "झूठ",
+  "ex1": "He told a {lie} about his exam marks.",
+  "ex2": "I could tell from her face it was a {lie}."
+ },
+ {
+  "w": "belief",
+  "pos": "noun",
+  "emoji": "🙏",
+  "def": "a strong feeling that something is true",
+  "hi": "विश्वास, मान्यता",
+  "ex1": "It is my {belief} that hard work always pays.",
+  "ex2": "People of different {beliefs} live together in India."
+ },
+ {
+  "w": "choice",
+  "pos": "noun",
+  "emoji": "🔀",
+  "def": "the act of picking one thing from several",
+  "hi": "चुनाव, पसंद",
+  "ex1": "Science or commerce, the {choice} is yours.",
+  "ex2": "She made the right {choice} by joining that college."
+ },
+ {
+  "w": "option",
+  "pos": "noun",
+  "emoji": "🗂️",
+  "def": "one of the things you can choose",
+  "hi": "विकल्प",
+  "ex1": "There is a vegetarian {option} on the menu.",
+  "ex2": "Taking the metro is the fastest {option} for us."
+ },
+ {
+  "w": "controversy",
+  "pos": "noun",
+  "emoji": "🔥",
+  "def": "a strong public disagreement about something",
+  "hi": "विवाद",
+  "ex1": "The new film caused a lot of {controversy}.",
+  "ex2": "There was {controversy} over the umpire's decision."
+ },
+ {
+  "w": "dispute",
+  "pos": "noun",
+  "emoji": "⚔️",
+  "def": "a serious disagreement between people or groups",
+  "hi": "झगड़ा, तकरार",
+  "ex1": "The brothers had a {dispute} over the family land.",
+  "ex2": "The court will settle the water {dispute} soon."
+ },
+ {
+  "w": "proposal",
+  "pos": "noun",
+  "emoji": "📋",
+  "def": "a plan or idea that you put forward for others",
+  "hi": "प्रस्ताव",
+  "ex1": "The committee accepted our {proposal} for a new library.",
+  "ex2": "His {proposal} to start a cricket club got support."
+ },
+ {
+  "w": "advertisement",
+  "pos": "noun",
+  "emoji": "📺",
+  "def": "a notice or video that tries to sell something",
+  "hi": "विज्ञापन",
+  "ex1": "I saw an {advertisement} for a new phone on TV.",
+  "ex2": "The newspaper was full of {advertisements} for coaching classes."
+ },
+ {
+  "w": "audience",
+  "pos": "noun",
+  "emoji": "👥",
+  "def": "the people who watch or listen to something",
+  "hi": "दर्शक, श्रोता",
+  "ex1": "The {audience} clapped loudly after the song.",
+  "ex2": "The show has a large {audience} in small towns."
+ },
+ {
+  "w": "broadcast",
+  "pos": "noun",
+  "emoji": "📡",
+  "def": "a programme sent out on radio or television",
+  "hi": "प्रसारण",
+  "ex1": "We watched the live {broadcast} of the match.",
+  "ex2": "The prime minister's {broadcast} will start at eight."
+ },
+ {
+  "w": "media",
+  "pos": "noun",
+  "emoji": "📱",
+  "def": "TV, radio, newspapers and the internet together",
+  "hi": "संचार माध्यम, समाचार माध्यम",
+  "ex1": "The {media} reported the flood all day.",
+  "ex2": "Social {media} can spread news very quickly."
+ },
+ {
+  "w": "source",
+  "pos": "noun",
+  "emoji": "🔎",
+  "def": "a person or place that information comes from",
+  "hi": "स्रोत, ज़रिया",
+  "ex1": "Always check the {source} of news before sharing it.",
+  "ex2": "The newspaper did not name its {source}."
+ },
+ {
+  "w": "update",
+  "pos": "noun",
+  "emoji": "🔄",
+  "def": "the newest information about something",
+  "hi": "ताज़ा जानकारी, ताज़ा ख़बर",
+  "ex1": "Give me an {update} on the match score.",
+  "ex2": "The app sends an {update} when your train is late."
+ },
+ {
+  "w": "feedback",
+  "pos": "noun",
+  "emoji": "⭐",
+  "def": "comments about how good or bad someone's work is",
+  "hi": "राय, सुझाव",
+  "ex1": "The teacher gave useful {feedback} on my project.",
+  "ex2": "We want your {feedback} on our new menu."
+ },
+ {
+  "w": "tone",
+  "pos": "noun",
+  "emoji": "🎵",
+  "def": "the way your voice shows your feelings",
+  "hi": "लहजा, स्वर",
+  "ex1": "Please don't speak to me in that {tone}.",
+  "ex2": "Her {tone} was polite but very firm."
+ },
+ {
+  "w": "silence",
+  "pos": "noun",
+  "emoji": "🤐",
+  "def": "a time when nobody speaks or makes a sound",
+  "hi": "चुप्पी, ख़ामोशी",
+  "ex1": "There was complete {silence} in the exam hall.",
+  "ex2": "His {silence} showed that he was upset."
+ },
+ {
+  "w": "query",
+  "pos": "noun",
+  "emoji": "❔",
+  "def": "a question asking for information",
+  "hi": "सवाल, पूछताछ",
+  "ex1": "Call the helpline if you have a {query} about fees.",
+  "ex2": "The bank staff answered all my {queries} patiently."
+ },
+ {
+  "w": "reaction",
+  "pos": "noun",
+  "emoji": "😮",
+  "def": "what you say or do because of something",
+  "hi": "प्रतिक्रिया",
+  "ex1": "What was your mother's {reaction} to your results?",
+  "ex2": "Her first {reaction} was to laugh."
+ },
+ {
+  "w": "viewpoint",
+  "pos": "noun",
+  "emoji": "👓",
+  "def": "a particular way of thinking about something",
+  "hi": "नज़रिया, दृष्टिकोण",
+  "ex1": "Try to understand the problem from my {viewpoint}.",
+  "ex2": "Every student shared a different {viewpoint} in the class debate."
+ },
+ {
+  "w": "slogan",
+  "pos": "noun",
+  "emoji": "🪧",
+  "def": "a short, catchy phrase that is easy to remember",
+  "hi": "नारा",
+  "ex1": "Our class made a {slogan} for clean streets.",
+  "ex2": "Every party has a catchy {slogan} before elections."
+ },
+ {
+  "w": "misunderstanding",
+  "pos": "noun",
+  "emoji": "😕",
+  "def": "a situation where someone gets the wrong idea",
+  "hi": "ग़लतफ़हमी",
+  "ex1": "Sorry, there was a {misunderstanding} about the time.",
+  "ex2": "A small {misunderstanding} led to a big fight."
+ },
+ {
+  "w": "remark",
+  "pos": "noun",
+  "emoji": "🗨️",
+  "def": "something you say about someone or something",
+  "hi": "टिप्पणी, बात",
+  "ex1": "Her rude {remark} hurt my feelings.",
+  "ex2": "He made a funny {remark} about the weather."
+ },
+ {
+  "w": "editor",
+  "pos": "noun",
+  "emoji": "🖊️",
+  "def": "the person who decides what goes in a newspaper",
+  "hi": "संपादक",
+  "ex1": "She wrote a letter to the {editor} about bad roads.",
+  "ex2": "The {editor} changed the title of my story."
+ },
+ {
+  "w": "article",
+  "pos": "noun",
+  "emoji": "🗞️",
+  "def": "a piece of writing in a newspaper or magazine",
+  "hi": "लेख",
+  "ex1": "I read an {article} about cricket in today's paper.",
+  "ex2": "She writes {articles} for the college magazine."
+ },
+ {
+  "w": "truth",
+  "pos": "noun",
+  "emoji": "✨",
+  "def": "the real facts about something",
+  "hi": "सच, सच्चाई",
+  "ex1": "Tell me the {truth}, did you eat the sweets?",
+  "ex2": "The {truth} came out after a week."
+ },
+ {
+  "w": "reasonable",
+  "pos": "adjective",
+  "emoji": "🆗",
+  "def": "fair and sensible; based on good judgement",
+  "hi": "वाजिब, समझदारी भरा",
+  "ex1": "The shop sells good clothes at {reasonable} prices.",
+  "ex2": "Her request for an extra day was quite {reasonable}."
+ },
+ {
+  "w": "fair",
+  "pos": "adjective",
+  "emoji": "⚖️",
+  "def": "treating everyone equally and in the right way",
+  "hi": "उचित, न्यायसंगत",
+  "ex1": "It's not {fair} that he gets more sweets than me.",
+  "ex2": "The umpire was {fair} to both teams."
+ },
+ {
+  "w": "relevant",
+  "pos": "adjective",
+  "emoji": "🎯",
+  "def": "connected with what is being talked about",
+  "hi": "प्रासंगिक, संबंधित",
+  "ex1": "Your answer is not {relevant} to the question.",
+  "ex2": "Bring all {relevant} documents to the interview."
+ },
+ {
+  "w": "false",
+  "pos": "adjective",
+  "emoji": "❎",
+  "def": "not true or correct",
+  "hi": "झूठा, ग़लत, असत्य",
+  "ex1": "The news about the holiday was {false}.",
+  "ex2": "Never give {false} information on a form."
+ },
+ {
+  "w": "valid",
+  "pos": "adjective",
+  "emoji": "✔️",
+  "def": "based on good reasons; acceptable",
+  "hi": "ठोस, जायज़, मान्य",
+  "ex1": "You have a {valid} point about the bus timings.",
+  "ex2": "Being ill is a {valid} reason for missing class."
+ },
+ {
+  "w": "logical",
+  "pos": "adjective",
+  "emoji": "🧠",
+  "def": "based on clear and sensible thinking",
+  "hi": "तर्कसंगत, तार्किक",
+  "ex1": "Give me one {logical} reason to believe you.",
+  "ex2": "Her answer was clear and {logical}."
+ },
+ {
+  "w": "sensible",
+  "pos": "adjective",
+  "emoji": "💡",
+  "def": "showing good judgement and practical thinking",
+  "hi": "समझदार, समझदारी भरा",
+  "ex1": "Carrying an umbrella in July is {sensible}.",
+  "ex2": "It was a {sensible} decision to leave early for the station."
+ },
+ {
+  "w": "ridiculous",
+  "pos": "adjective",
+  "emoji": "🤪",
+  "def": "very silly or unreasonable",
+  "hi": "बेतुका, हास्यास्पद",
+  "ex1": "Paying fifty rupees for one samosa is {ridiculous}.",
+  "ex2": "Stop making {ridiculous} excuses for being late."
+ },
+ {
+  "w": "biased",
+  "pos": "adjective",
+  "emoji": "🧲",
+  "def": "unfairly favouring one person or side",
+  "hi": "पक्षपाती",
+  "ex1": "The referee was clearly {biased} towards the home team.",
+  "ex2": "Some news channels give {biased} reports."
+ },
+ {
+  "w": "neutral",
+  "pos": "adjective",
+  "emoji": "⚪",
+  "def": "not supporting either side in an argument",
+  "hi": "तटस्थ, निष्पक्ष",
+  "ex1": "A good teacher stays {neutral} when students argue.",
+  "ex2": "Please keep a {neutral} tone in your report."
+ },
+ {
+  "w": "frank",
+  "pos": "adjective",
+  "emoji": "🗣️",
+  "def": "honest and direct in what you say",
+  "hi": "स्पष्टवादी, खरा",
+  "ex1": "To be {frank}, I didn't like the film.",
+  "ex2": "We had a {frank} talk about my future."
+ },
+ {
+  "w": "vague",
+  "pos": "adjective",
+  "emoji": "🌫️",
+  "def": "not clear or not detailed",
+  "hi": "अस्पष्ट, धुंधला",
+  "ex1": "His answer was too {vague} to be useful.",
+  "ex2": "I have only a {vague} memory of that trip."
+ },
+ {
+  "w": "brief",
+  "pos": "adjective",
+  "emoji": "⏱️",
+  "def": "short; lasting only a little time",
+  "hi": "संक्षिप्त, छोटा",
+  "ex1": "Please keep your speech {brief} at the school function.",
+  "ex2": "We had a {brief} chat outside the temple."
+ },
+ {
+  "w": "formal",
+  "pos": "adjective",
+  "emoji": "👔",
+  "def": "serious and official in style",
+  "hi": "औपचारिक",
+  "ex1": "Use {formal} language when writing to the principal.",
+  "ex2": "She received a {formal} invitation to the ceremony."
+ },
+ {
+  "w": "informal",
+  "pos": "adjective",
+  "emoji": "👕",
+  "def": "relaxed and friendly, not official",
+  "hi": "अनौपचारिक",
+  "ex1": "We had an {informal} meeting over tea.",
+  "ex2": "Don't use {informal} words in your exam essay."
+ },
+ {
+  "w": "confidential",
+  "pos": "adjective",
+  "emoji": "🔒",
+  "def": "meant to be kept secret",
+  "hi": "गोपनीय, गुप्त",
+  "ex1": "Exam papers are kept {confidential} until the test.",
+  "ex2": "Please keep this information strictly {confidential}."
+ },
+ {
+  "w": "genuine",
+  "pos": "adjective",
+  "emoji": "💎",
+  "def": "real and true, not pretended",
+  "hi": "असली, सच्चा",
+  "ex1": "Is this a {genuine} reason or just an excuse?",
+  "ex2": "He showed {genuine} interest in my project."
+ },
+ {
+  "w": "fake",
+  "pos": "adjective",
+  "emoji": "🎭",
+  "def": "not real; made to look real",
+  "hi": "नकली, फ़र्ज़ी",
+  "ex1": "That video on WhatsApp is completely {fake}.",
+  "ex2": "Be careful of {fake} news during elections."
+ },
+ {
+  "w": "misleading",
+  "pos": "adjective",
+  "emoji": "🧭",
+  "def": "giving people a wrong idea",
+  "hi": "भ्रामक, गुमराह करने वाला",
+  "ex1": "The advertisement was {misleading} about the price.",
+  "ex2": "Some headlines are {misleading} just to get clicks."
+ },
+ {
+  "w": "likely",
+  "pos": "adjective",
+  "emoji": "🎲",
+  "def": "probably going to happen or be true",
+  "hi": "संभावित, मुमकिन",
+  "ex1": "It is {likely} to rain this evening.",
+  "ex2": "Who is the most {likely} winner of the match?"
+ },
+ {
+  "w": "positive",
+  "pos": "adjective",
+  "emoji": "👍",
+  "def": "showing approval, agreement or hope",
+  "hi": "सकारात्मक, अच्छा",
+  "ex1": "The new film got {positive} reviews.",
+  "ex2": "We received a {positive} reply from the college."
+ },
+ {
+  "w": "negative",
+  "pos": "adjective",
+  "emoji": "👎",
+  "def": "showing disapproval or saying no",
+  "hi": "नकारात्मक",
+  "ex1": "His {negative} comments made everyone sad.",
+  "ex2": "We got a {negative} answer from the bank."
+ },
+ {
+  "w": "official",
+  "pos": "adjective",
+  "emoji": "🏛️",
+  "def": "decided or said by people in authority",
+  "hi": "आधिकारिक, सरकारी",
+  "ex1": "Wait for the {official} announcement before celebrating.",
+  "ex2": "Check the {official} website for exam dates."
+ },
+ {
+  "w": "firm",
+  "pos": "adjective",
+  "emoji": "🪨",
+  "def": "strong and not likely to change",
+  "hi": "पक्का, दृढ़",
+  "ex1": "My father gave a {firm} no to the bike.",
+  "ex2": "She has a {firm} belief in hard work."
+ },
+ {
+  "w": "appropriate",
+  "pos": "adjective",
+  "emoji": "🆗",
+  "def": "suitable or right for a situation",
+  "hi": "उचित, ठीक, मुनासिब",
+  "ex1": "Is this dress {appropriate} for a wedding?",
+  "ex2": "Please use {appropriate} words in the class group."
+ },
+ {
+  "w": "silly",
+  "pos": "adjective",
+  "emoji": "🤡",
+  "def": "not sensible; foolish",
+  "hi": "बेवकूफ़ी भरा, मूर्खतापूर्ण",
+  "ex1": "Sorry, that was a {silly} question.",
+  "ex2": "Don't make {silly} mistakes in easy questions."
+ },
+ {
+  "w": "blunt",
+  "pos": "adjective",
+  "emoji": "🔨",
+  "def": "saying what you think without trying to be polite",
+  "hi": "मुँहफट, रूखा",
+  "ex1": "Sorry to be {blunt}, but your plan won't work.",
+  "ex2": "Grandpa's {blunt} words made my cousin cry."
+ },
+ {
+  "w": "latest",
+  "pos": "adjective",
+  "emoji": "🆕",
+  "def": "newest; most recent",
+  "hi": "ताज़ा, नवीनतम",
+  "ex1": "Have you heard the {latest} news about the strike?",
+  "ex2": "He always buys the {latest} phone model."
+ },
+ {
+  "w": "detailed",
+  "pos": "adjective",
+  "emoji": "🔬",
+  "def": "giving many small facts",
+  "hi": "विस्तृत, ब्योरेवार",
+  "ex1": "The teacher wants a {detailed} report on the trip.",
+  "ex2": "Give me a {detailed} plan before we start."
+ },
+ {
+  "w": "probably",
+  "pos": "adverb",
+  "emoji": "🤔",
+  "def": "almost certainly; very likely",
+  "hi": "शायद, संभवतः",
+  "ex1": "It will {probably} rain during the match.",
+  "ex2": "She is {probably} stuck in traffic."
+ },
+ {
+  "w": "definitely",
+  "pos": "adverb",
+  "emoji": "💯",
+  "def": "without any doubt",
+  "hi": "ज़रूर, पक्का, निश्चित रूप से",
+  "ex1": "I will {definitely} come to your wedding.",
+  "ex2": "This is {definitely} the best biryani in town."
+ },
+ {
+  "w": "actually",
+  "pos": "adverb",
+  "emoji": "😲",
+  "def": "used to say what is really true",
+  "hi": "असल में, दरअसल",
+  "ex1": "He looks young but is {actually} forty.",
+  "ex2": "I {actually} enjoyed the maths class today."
+ },
+ {
+  "w": "certainly",
+  "pos": "adverb",
+  "emoji": "👍",
+  "def": "without doubt; surely",
+  "hi": "बेशक, निश्चित रूप से",
+  "ex1": "I will {certainly} help you with the project.",
+  "ex2": "It was {certainly} the hottest day of the year."
+ },
+ {
+  "w": "apparently",
+  "pos": "adverb",
+  "emoji": "👀",
+  "def": "according to what you have heard",
+  "hi": "सुना है, ऐसा लगता है",
+  "ex1": "The exam has {apparently} been postponed.",
+  "ex2": "She is {apparently} moving to Pune next month."
+ },
+ {
+  "w": "seriously",
+  "pos": "adverb",
+  "emoji": "😐",
+  "def": "in a way that is not joking",
+  "hi": "गंभीरता से",
+  "ex1": "Are you {seriously} going to quit college?",
+  "ex2": "Please take your studies {seriously} this year."
+ },
+ {
+  "w": "basically",
+  "pos": "adverb",
+  "emoji": "🧱",
+  "def": "in the most important way; in simple words",
+  "hi": "मूल रूप से, कुल मिलाकर",
+  "ex1": "The film is {basically} a love story.",
+  "ex2": "He {basically} told me to mind my own business."
+ },
+ {
+  "w": "indeed",
+  "pos": "adverb",
+  "emoji": "✔️",
+  "def": "truly; used to make a statement stronger",
+  "hi": "वाकई, सचमुच",
+  "ex1": "It was {indeed} a great day for Indian cricket.",
+  "ex2": "A friend in need is a friend {indeed}."
+ },
+ {
+  "w": "perhaps",
+  "pos": "adverb",
+  "emoji": "🤷",
+  "def": "possibly; maybe",
+  "hi": "शायद, हो सकता है",
+  "ex1": "We could {perhaps} meet after college tomorrow.",
+  "ex2": "She is late, {perhaps} the bus broke down."
+ },
+ {
+  "w": "surely",
+  "pos": "adverb",
+  "emoji": "🙌",
+  "def": "used to show you strongly believe something",
+  "hi": "ज़रूर, यक़ीनन",
+  "ex1": "You {surely} remember our old school teacher?",
+  "ex2": "This is {surely} the longest queue I have ever seen."
+ },
+ {
+  "w": "absolutely",
+  "pos": "adverb",
+  "emoji": "💯",
+  "def": "completely; totally",
+  "hi": "बिल्कुल, पूरी तरह",
+  "ex1": "You are {absolutely} right about the traffic.",
+  "ex2": "The food at the wedding was {absolutely} delicious."
+ },
+ {
+  "w": "exactly",
+  "pos": "adverb",
+  "emoji": "🎯",
+  "def": "used to say something is completely correct",
+  "hi": "बिल्कुल, ठीक-ठीक",
+  "ex1": "The train arrived {exactly} on time.",
+  "ex2": "That's {exactly} what I wanted to say."
+ },
+ {
+  "w": "personally",
+  "pos": "adverb",
+  "emoji": "👤",
+  "def": "used when giving your own opinion",
+  "hi": "निजी तौर पर, मेरे हिसाब से",
+  "ex1": "I {personally} think the film was too long.",
+  "ex2": "Speaking {personally}, I prefer trains to buses."
+ },
+ {
+  "w": "clearly",
+  "pos": "adverb",
+  "emoji": "🔆",
+  "def": "in a way that is easy to see, hear or understand",
+  "hi": "साफ़-साफ़, स्पष्ट रूप से",
+  "ex1": "Please speak {clearly} on the phone.",
+  "ex2": "The teacher explained the rules very {clearly}."
+ },
+ {
+  "w": "anyway",
+  "pos": "adverb",
+  "emoji": "🔁",
+  "def": "despite what has just been said",
+  "hi": "फिर भी, वैसे भी",
+  "ex1": "It was raining, but we played cricket {anyway}.",
+  "ex2": "I wasn't hungry, but I ate the sweets {anyway}."
+ },
+ {
+  "w": "strongly",
+  "pos": "adverb",
+  "emoji": "💪",
+  "def": "in a firm and serious way",
+  "hi": "पुरज़ोर, दृढ़ता से",
+  "ex1": "I {strongly} believe that girls should study further.",
+  "ex2": "Many parents {strongly} disagree with the new timings."
+ }
+]
