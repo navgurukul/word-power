@@ -8,7 +8,11 @@ apk="$1"; pkg="$2"; events="${3:-400}"
 out="${SMOKE_OUT:-smoke}"; mkdir -p "$out"
 
 adb wait-for-device
-adb install -r -g "$apk"
+# Installing can hang on an emulator, for ever. So each try gets two minutes, where the computer has the timeout command.
+limit() { if command -v timeout >/dev/null; then timeout 120 "$@"; else "$@"; fi; }
+installed=0
+for _ in 1 2 3; do limit adb install -r -g "$apk" && installed=1 && break; echo "Installing did not work, trying again."; sleep 5; done
+[ "$installed" = 1 ] || { echo "::error::could not install $apk"; exit 1; }
 for _ in 1 2 3 4 5; do adb logcat -c && break; sleep 1; done  # Some Android versions refuse now and then.
 adb shell monkey -p "$pkg" -c android.intent.category.LAUNCHER 1 >/dev/null
 sleep 10
