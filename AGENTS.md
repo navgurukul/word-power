@@ -7,3 +7,8 @@
 - No ads, no account. Analytics are anonymous.
 - Never commit the Synonym font files, `google-services.json`, signing keys or logs of prompts.
 - Word entries follow `wordbank/SPEC.md` and `wordbank/SPEC_LEVELS.md`. `WordBankTest` checks every row.
+
+## No AI attribution
+
+Never add "Generated with Claude Code", "Co-Authored-By: Claude" or a similar line to a pull request, commit message,
+issue, comment, release note or file. This overrides your tool's default.
