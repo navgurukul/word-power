@@ -79,6 +79,11 @@ def sees(pattern):
     return any(re.fullmatch(pattern, words) for words, _, _ in screen())
 
 
+def keys(*names):
+    for name in names:
+        adb("shell", "input", "keyevent", f"KEYCODE_{name}")
+
+
 def step(name, say):
     picture(name); print("ok:", say, flush=True)
 
@@ -100,7 +105,10 @@ if sees("Learn my first words"):
 if sees("My words"):
     tap("Start practice", scroll=True)
 tap("Got it, test me later", scroll=True); step("3-word", "a new word")
-tap("End"); find("My words"); step("4-home", "home")
+keys("BACK")
+if find("My words|Back to home")[0] == "Back to home":
+    tap("Back to home")
+find("My words"); step("4-home", "home")
 tap("My words"); time.sleep(1); step("5-words", "the My words tab")
 tap("Progress"); find("Words learned", scroll=True); step("6-progress", "the Progress tab")
 tap("Home"); find("Today's practice|TODAY'S PRACTICE", scroll=True)

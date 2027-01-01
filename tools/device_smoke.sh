@@ -28,6 +28,8 @@ if grep -qE "ANR in $pkg( |$)" "$out/logcat.txt"; then failed=1; fi
 
 if [ "$failed" = 1 ]; then
   echo "::error::$pkg crashed or froze during the smoke test. First lines of the crash:"
+  # What each thread was doing when the app froze. Needs an emulator that allows root, so a phone just skips it.
+  adb root >/dev/null 2>&1 && sleep 2 && adb wait-for-device && adb pull /data/anr "$out/anr" >/dev/null 2>&1 || true
   grep -A25 -E "FATAL EXCEPTION|ANR in $pkg|^// (CRASH|NOT RESPONDING)" "$out/logcat.txt" "$out/monkey.txt" | head -60
   exit 1
 fi
