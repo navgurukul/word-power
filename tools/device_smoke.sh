@@ -27,14 +27,19 @@ adb logcat -d > "$out/logcat.txt" || true
 
 failed=0
 if grep -qE "^// (CRASH|NOT RESPONDING): $pkg" "$out/monkey.txt"; then failed=1; fi
-if grep -A3 "FATAL EXCEPTION" "$out/logcat.txt" | grep -q "Process: $pkg"; then failed=1; fi
+# Not grep -q here: it stops reading early, the first grep then ends with an error, and pipefail hides the crash.
+if grep -A3 "FATAL EXCEPTION" "$out/logcat.txt" | grep "Process: $pkg" >/dev/null; then failed=1; fi
 if grep -qE "ANR in $pkg( |$)" "$out/logcat.txt"; then failed=1; fi
 
 if [ "$failed" = 1 ]; then
   echo "::error::$pkg crashed or froze during the smoke test. First lines of the crash:"
   # What each thread was doing when the app froze. Needs an emulator that allows root, so a phone just skips it.
-  adb root >/dev/null 2>&1 && sleep 2 && adb wait-for-device && adb pull /data/anr "$out/anr" >/dev/null 2>&1 || true
-  grep -A25 -E "FATAL EXCEPTION|ANR in $pkg|^// (CRASH|NOT RESPONDING)" "$out/logcat.txt" "$out/monkey.txt" | head -60
+  limit adb root >/dev/null 2>&1 && sleep 2 && limit adb wait-for-device && limit adb pull /data/anr "$out/anr" >/dev/null 2>&1 || true
+  grep -A25 -E "FATAL EXCEPTION|ANR in $pkg|^// (CRASH|NOT RESPONDING)" "$out/logcat.txt" "$out/monkey.txt" | head -60 || true
+  exit 1
+fi
+if ! grep -q "^// Monkey finished" "$out/monkey.txt"; then
+  echo "::error::The random taps stopped early, so nothing is proven. Last lines:"; tail -15 "$out/monkey.txt"
   exit 1
 fi
 echo "Smoke test passed: $pkg opened and survived $events monkey events."

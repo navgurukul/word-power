@@ -109,7 +109,7 @@ keys("BACK")
 if find("My words|Back to home")[0] == "Back to home":
     tap("Back to home")
 find("My words"); step("4-home", "home")
-tap("My words"); time.sleep(1); step("5-words", "the My words tab")
+tap("My words"); find("Search your words.*|No words yet|.*words still to discover.*", scroll=True); step("5-words", "the My words tab")
 tap("Progress"); find("Words learned", scroll=True); step("6-progress", "the Progress tab")
 tap("Home"); find("Today's practice|TODAY'S PRACTICE", scroll=True)
 
