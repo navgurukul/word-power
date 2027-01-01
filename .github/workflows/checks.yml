@@ -27,7 +27,46 @@ jobs:
       - name: Unit and Robolectric tests, then the debug app
         run: ./gradlew --no-daemon testDebugUnitTest :app:assembleDebug
       - uses: actions/upload-artifact@v4
+        with:
+          name: app-debug
+          path: app/build/outputs/apk/debug/app-debug.apk
+      - uses: actions/upload-artifact@v4
         if: failure()
         with:
           name: unit-test-report
           path: "**/build/reports/tests/"
+
+  # Opens the app on real Android, on the oldest version it supports and on a newer one: a walk through the main screens,
+  # then random taps. Fails on a crash, a freeze or a screen that doesn't work. Free, because this repository is public.
+  emulator:
+    needs: test-and-build
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    strategy:
+      fail-fast: false
+      matrix:
+        api: [26, 34]
+    steps:
+      - uses: actions/checkout@v4
+        with: { persist-credentials: false }
+      - uses: actions/download-artifact@v4
+        with: { name: app-debug, path: apk }
+      - name: Let the emulator use hardware acceleration
+        run: |
+          echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' | sudo tee /etc/udev/rules.d/99-kvm4all.rules
+          sudo udevadm control --reload-rules
+          sudo udevadm trigger --name-match=kvm
+      - uses: reactivecircus/android-emulator-runner@v2
+        with:
+          api-level: ${{ matrix.api }}
+          target: google_apis
+          arch: x86_64
+          ram-size: 2048M
+          disable-animations: true
+          emulator-options: -no-window -gpu swiftshader_indirect -noaudio -no-boot-anim -camera-back none -no-snapshot
+          script: bash tools/emulator_check.sh apk/app-debug.apk
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: emulator-android-api-${{ matrix.api }}
+          path: smoke/
