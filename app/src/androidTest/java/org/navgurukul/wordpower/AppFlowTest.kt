@@ -76,7 +76,7 @@ class AppFlowTest {
             }
         }
         rule.onNodeWithTag(if (wrong) "fb_wrong" else "fb_ok", useUnmergedTree = true).assertExists()
-        tap("next")
+        tapNoScroll("next")
     }
 
     private fun playSessionToEnd(maxSteps: Int = 200) {
@@ -253,7 +253,7 @@ class AppFlowTest {
         tap("check")
         rule.onNodeWithTag("know_result", useUnmergedTree = true).assertTextContains("You know it", substring = true)
         tap("know_sentence") // the sentence has audio here too
-        tap("next")
+        tapNoScroll("next")
         assertTrue(vm.state.cards[w.word]!!.known)
         assertTrue(vm.engine!!.queue.none { it.word == w.word })
     }

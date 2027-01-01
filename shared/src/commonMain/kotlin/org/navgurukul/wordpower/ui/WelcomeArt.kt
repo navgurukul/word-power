@@ -77,6 +77,15 @@ internal fun ArtWords(title: String, body: String, label: String? = null) {
     }
 }
 
+/** On a laptop: the picture on the left and its words beside it, both in the middle of the page's height. */
+@Composable
+internal fun ArtBeside(art: Art, modifier: Modifier = Modifier, words: @Composable ColumnScope.() -> Unit) {
+    Row(modifier.fillMaxSize().padding(horizontal = 32.dp, vertical = 16.dp), horizontalArrangement = Arrangement.spacedBy(48.dp), verticalAlignment = Alignment.CenterVertically) {
+        ArtStage(art, Modifier.weight(1.1f).heightIn(max = 460.dp).fillMaxHeight())
+        Column(Modifier.weight(1f).verticalScroll(rememberScrollState()), horizontalAlignment = Alignment.CenterHorizontally, content = words)
+    }
+}
+
 /**
  * A welcome page that is not part of the tour: the picture's stage at the top, its words, and [actions] fixed at
  * the foot of the screen, as the tour's button is. The stage is [tallest] times as high as it is wide when there is
@@ -88,7 +97,15 @@ internal fun ArtPage(
     label: String? = null, tallest: Float = 1f, shortest: Float = 0.75f, room: Dp = 240.dp,
     actions: @Composable ColumnScope.() -> Unit,
 ) {
-    Column(modifier.fillMaxSize().systemBarsPadding()) {
+    if (laptop) {
+        ArtBeside(art, modifier.systemBarsPadding().pane(1080.dp)) {
+            ArtWords(title, body, label)
+            Spacer(Modifier.height(28.dp))
+            Column(verticalArrangement = Arrangement.spacedBy(10.dp), content = actions)
+        }
+        return
+    }
+    Column(modifier.fillMaxSize().systemBarsPadding().pane(680.dp)) {
         BoxWithConstraints(Modifier.weight(1f).fillMaxWidth()) {
             val width = maxWidth - Dims.gutter * 2
             val stage = (maxHeight - room).coerceIn(width * shortest, width * tallest)

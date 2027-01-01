@@ -1,0 +1,22 @@
+The voice
+NavGurukul's Hindi and English voice is free to use and share under the Creative Commons Attribution 4.0 licence (CC BY 4.0). Credit: NavGurukul.
+https://huggingface.co/abhishekgupta92/hindi-english-piper-voice
+https://creativecommons.org/licenses/by/4.0/
+
+The engine that reads it
+sherpa-onnx 1.13.8, by the k2-fsa project, under the Apache License 2.0. It contains:
+• eSpeak NG, under the GNU General Public License, version 3 or later
+• piper-phonemize, copyright Michael Hansen, under the MIT License
+• ONNX Runtime, copyright Microsoft Corporation, under the MIT License
+• smaller parts under the Apache, MIT and BSD licences, listed in its source code
+
+Your rights to eSpeak NG
+eSpeak NG is free software: you can use, study, share and change it under the GPL. It comes with no warranty. Its source code, exactly as used here, is free to download:
+https://github.com/csukuangfj/espeak-ng/tree/ed530aa113046142eb5115cf2fc9157854d0ffe1
+The engine's source code, with the scripts that build it:
+https://github.com/k2-fsa/sherpa-onnx/tree/v1.13.8
+
+The pronunciation data
+It is made from eSpeak NG's data and changed by NavGurukul, also under the GPL, version 3 or later. The data's source code, and the script with our changes:
+https://github.com/espeak-ng/espeak-ng/tree/724808c5a83f9ef95fdd0db886ba7ba537ff224a
+https://github.com/navgurukul/hindi-english-voice/blob/main/source/text_step.py

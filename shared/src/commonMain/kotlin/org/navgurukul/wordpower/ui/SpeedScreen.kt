@@ -40,17 +40,17 @@ fun SpeedScreen(vm: AppViewModel) {
     }
     SystemBack { vm.finishSpeedRound() }
     val left = ((r.msLeft(now) + 999) / 1000).toInt()
-    StudyFrame("Speed round", "${left}s · score ${r.score}", r.msLeft(now).toFloat() / (r.seconds * 1000f), vm::finishSpeedRound) {
+    StudyFrame("Speed round", "${left}s · score ${r.score}", r.msLeft(now).toFloat() / (r.seconds * 1000f), vm::finishSpeedRound, card = r.current) {
         Label("Choose the meaning")
         Txt(r.current, display(40.sp, lineHeight = 42.sp), Modifier.testTag("speed_word"))
-        r.options.forEachIndexed { i, o ->
+        Choices(r.options, r.chosen == null, { vm.answerSpeed(it.word) }) { n, o, m ->
             val st = when {
                 r.chosen == null -> OptState.IDLE
                 o.word == r.current -> OptState.RIGHT
                 o.word == r.chosen -> OptState.WRONG
                 else -> OptState.IDLE
             }
-            OptionRow(i + 1, o.meaningIn(vm.language), Modifier.testTag("speed_opt_${o.word}"), st, enabled = r.chosen == null, native = true) {
+            OptionRow(n, o.meaningIn(vm.language), m.testTag("speed_opt_${o.word}"), st, enabled = r.chosen == null, native = true) {
                 vm.answerSpeed(o.word)
             }
         }

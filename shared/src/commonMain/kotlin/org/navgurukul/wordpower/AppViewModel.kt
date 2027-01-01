@@ -138,6 +138,9 @@ class AppViewModel(private val host: Host) : ViewModel() {
     private fun track(name: String, vararg params: Pair<String, Any>) = host.event(name, params.toList())
     fun now() = clock()
     fun today() = Days.key(now())
+    private var shownDay = today()
+    /** The app stayed open past midnight, or came back the next morning: draw the screens again for the new day. */
+    fun noticeNewDay() { if (today() != shownDay) { shownDay = today(); tick++; refreshWidget() } }
     fun say(text: String) = speaker.say(text)
     fun sayAll(lines: List<String>) = speaker.sayAll(lines)
     /** Reads lines on its own only when the learner has auto-play on. */
@@ -566,6 +569,8 @@ class AppViewModel(private val host: Host) : ViewModel() {
     /** Whether changing level downloads that level's words (a computer has every level inside the app). */
     val downloadsLevels: Boolean get() = host.contentUrl.isNotEmpty()
     fun openUrl(url: String) = host.openUrl(url)
+    /** A licence text to show in Settings; "" where there is none. */
+    fun licence(name: String): String = host.licence(name)
 
     /** Grammar Power cards show only where Grammar Power can be installed (Google Play). */
     val showsGrammarPower: Boolean get() = host.canOpenGrammarPower

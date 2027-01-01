@@ -31,7 +31,7 @@ android {
         targetSdk = 36
         // CI passes -PversionCode=<one more than Play has seen> (see .github/workflows/play-internal.yml).
         versionCode = (project.findProperty("versionCode") as String?)?.toInt() ?: 9
-        versionName = "1.2.14"
+        versionName = "1.2.16"
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
         // Where the word lists are downloaded from: the published "levels" tab of the word sheet (see wordbank/README.md).
         // Empty = use only the lists built into the app. Override with -PcontentUrl=... or in gradle.properties.
@@ -93,6 +93,8 @@ dependencies {
     testImplementation("org.robolectric:robolectric:4.14.1")
     testImplementation("androidx.test:core-ktx:1.6.1")
     testImplementation("androidx.test.ext:junit:1.2.1")
+    // Compose tests under Robolectric: screens at a given size and day, with no emulator.
+    testImplementation("androidx.compose.ui:ui-test-junit4:1.11.2")
     androidTestImplementation("androidx.test.ext:junit:1.2.1")
     androidTestImplementation("androidx.test:runner:1.6.2")
     androidTestImplementation("androidx.test:rules:1.6.1")

@@ -1,5 +1,7 @@
 package org.navgurukul.wordpower.ui
 
+import androidx.compose.ui.input.pointer.pointerHoverIcon
+import androidx.compose.ui.input.pointer.PointerIcon
 import androidx.compose.animation.AnimatedVisibility
 import androidx.compose.animation.core.Animatable
 import androidx.compose.animation.core.CubicBezierEasing
@@ -104,8 +106,13 @@ fun Modifier.press(enabled: Boolean = true, role: Role? = Role.Button, shrink: B
         .graphicsLayer {
             if (shrink) { val s = if (on) 0.95f else 1f; scaleX = s; scaleY = s } else translationY = if (on) 2.dp.toPx() else 0f
         }
+        .then(if (enabled) Modifier.pointerHoverIcon(PointerIcon.Hand) else Modifier)
         .clickable(src, indication = null, enabled = enabled, role = role, onClick = onClick)
 }
+
+/** A button fills a phone's width; on a wide window it stops at a comfortable size, in the middle. */
+@Composable
+private fun Modifier.buttonWidth() = if (wide) pane(Wide.button) else fillMaxWidth()
 
 // ---------------------------------------------------------------- buttons
 
@@ -116,7 +123,7 @@ fun PrimaryButton(
     enabled: Boolean = true, icon: EllaIconData? = null, onClick: () -> Unit,
 ) {
     Row(
-        modifier.fillMaxWidth().heightIn(min = Dims.pill).alpha(if (enabled) 1f else 0.4f)
+        modifier.buttonWidth().heightIn(min = Dims.pill).alpha(if (enabled) 1f else 0.4f)
             .press(enabled, onClick = onClick).clip(CircleShape).background(color).padding(horizontal = 20.dp, vertical = 12.dp),
         horizontalArrangement = Arrangement.Center, verticalAlignment = Alignment.CenterVertically,
     ) {
@@ -129,7 +136,7 @@ fun PrimaryButton(
 @Composable
 fun SecondaryButton(text: String, modifier: Modifier = Modifier, enabled: Boolean = true, icon: EllaIconData? = null, iconColor: Color = Ella.ink, onClick: () -> Unit) {
     Row(
-        modifier.fillMaxWidth().heightIn(min = 50.dp).alpha(if (enabled) 1f else 0.4f)
+        modifier.buttonWidth().heightIn(min = 50.dp).alpha(if (enabled) 1f else 0.4f)
             .press(enabled, onClick = onClick).clip(CircleShape).background(Ella.white).border(1.5.dp, Ella.edge, CircleShape)
             .padding(horizontal = 20.dp, vertical = 11.dp),
         horizontalArrangement = Arrangement.Center, verticalAlignment = Alignment.CenterVertically,
@@ -303,7 +310,7 @@ internal object OpenSheets { var count by mutableIntStateOf(0) }
 
 /**
  * Ella's tall white sheet, rising over the whole app, tab bar included: a word, a badge, a question.
- * Tapping the scrim, the handle or Back closes it.
+ * Tapping the scrim, the handle or Back closes it. On a wide window it is a card in the middle, with a close button.
  */
 @Composable
 fun Sheet(onDismiss: () -> Unit, modifier: Modifier = Modifier, content: @Composable ColumnScope.() -> Unit) {
@@ -315,7 +322,18 @@ fun Sheet(onDismiss: () -> Unit, modifier: Modifier = Modifier, content: @Compos
         AnimatedVisibility(shown, enter = fadeIn(tween(200))) {
             Box(Modifier.fillMaxSize().background(Ella.inkA(0.38f)).clickable(remember { MutableInteractionSource() }, null) { onDismiss() })
         }
-        AnimatedVisibility(shown, Modifier.align(Alignment.BottomCenter), enter = slideInVertically(tween(320, easing = SheetUp)) { it }) {
+        if (wide) AnimatedVisibility(shown, Modifier.align(Alignment.Center), enter = fadeIn(tween(200)) + slideInVertically(tween(320, easing = SheetUp)) { it / 12 }) {
+            Box(
+                modifier.padding(24.dp).widthIn(max = Wide.sheet).fillMaxWidth().heightIn(max = maxH).clip(RoundedCornerShape(30.dp)).background(Ella.white)
+                    .pointerInput(Unit) { awaitPointerEventScope { while (true) awaitPointerEvent() } },
+            ) {
+                Column(
+                    Modifier.verticalScroll(rememberScrollState()).padding(start = 28.dp, end = 28.dp, top = 28.dp, bottom = 28.dp),
+                    verticalArrangement = Arrangement.spacedBy(14.dp), content = content,
+                )
+                RoundButton(EllaIcons.close, "Close", Modifier.align(Alignment.TopEnd).padding(14.dp), onClick = onDismiss)
+            }
+        } else AnimatedVisibility(shown, Modifier.align(Alignment.BottomCenter), enter = slideInVertically(tween(320, easing = SheetUp)) { it }) {
             Column(
                 modifier.fillMaxWidth().heightIn(max = maxH).clip(RoundedCornerShape(topStart = 30.dp, topEnd = 30.dp)).background(Ella.white)
                     .pointerInput(Unit) { awaitPointerEventScope { while (true) awaitPointerEvent() } },

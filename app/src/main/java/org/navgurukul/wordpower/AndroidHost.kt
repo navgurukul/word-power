@@ -6,6 +6,7 @@ import android.content.Intent
 import android.net.Uri
 import android.speech.tts.TextToSpeech
 import android.speech.tts.UtteranceProgressListener
+import android.util.Log
 import org.navgurukul.wordpower.data.ContentDir
 import org.navgurukul.wordpower.domain.Codec
 import org.navgurukul.wordpower.domain.LearnerState
@@ -114,7 +115,10 @@ class Speaker(ctx: Context, savedAccent: String) : TextToSpeech.OnInitListener, 
                 if (i > 0) { Thread.sleep(GAP_MS); if (stopped()) return }
                 val clip = clips[i]?.let { f -> runCatching { f.get(30, TimeUnit.SECONDS) }.getOrNull() }
                 if (stopped()) return
-                if (clip != null) NavVoice.play(clip, stopped) else phoneSay(line, mine)
+                // Android can refuse the sound (out of audio tracks, a failed sound service): the phone's voice reads the line.
+                val said = clip != null && runCatching { NavVoice.play(clip, stopped) }
+                    .onFailure { Log.w("NavVoice", "Could not play a line; the phone's voice reads it", it) }.isSuccess
+                if (!said && !stopped()) phoneSay(line, mine)
             }
         } finally {
             clips.forEach { it?.cancel(false) }
@@ -175,6 +179,8 @@ class AndroidHost(private val app: Application) : Host {
     override val contentDir: ContentDir = FileDir(File(app.filesDir, "content"))
     override fun bundled(name: String): String? =
         runCatching { app.assets.open("content/$name").use { it.readBytes().toString(Charsets.UTF_8) } }.getOrNull()
+    override fun licence(name: String): String =
+        runCatching { app.assets.open("licences/$name.txt").bufferedReader().use { it.readText() } }.getOrDefault("")
     override val contentUrl: String = BuildConfig.CONTENT_URL
 
     override val voice: Voice = Speaker(app, store.load().accent)

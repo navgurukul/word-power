@@ -43,97 +43,185 @@ private val MONTHS = listOf("January", "February", "March", "April", "May", "Jun
 /** "Thursday, 10 December". */
 internal fun longDate(d: LocalDate) = "${dayName(d.dayOfWeek)}, ${d.day} ${MONTHS[d.month.ordinal]}"
 
+/** Home. A phone shows its parts one under another; a laptop puts practice and topics on the left, the learner's week and extras on the right. */
 @Composable
 fun HomeTab(vm: AppViewModel, onOpenWord: (String) -> Unit) {
     vm.tick // recompose when learner data changes
     val st = vm.state
     val now = vm.now()
     val today = Days.key(now)
-    val due = st.dueWords(now).size
-    val newLeft = st.newLeftToday()
     val streak = st.currentStreak(today, Days.key(now - DAY_MS))
-    val hasWork = due + newLeft > 0
-    val doneToday = st.streakLast == today
-    val tricky = st.trickyWords()
     val recent = st.recentWords()
+    val wordOfTheDay = st.wordOfTheDay(today)
 
+    BoxWithConstraints {
+    // Two columns need more than a laptop's side bar leaves in a narrow window; until then the parts stay under each other.
+    val room = LocalRoom.current.let { if (it == Room.LAPTOP && maxWidth < 960.dp) Room.TABLET else it }
+    val ella = maxWidth >= 640.dp // room for things side by side, and for Ella in the card
     Column(
-        Modifier.fillMaxSize().verticalScroll(rememberScrollState()).statusBarsPadding()
-            .padding(horizontal = Dims.gutter).padding(top = 14.dp, bottom = TabBarClearance),
+        Modifier.fillMaxSize().verticalScroll(rememberScrollState()).statusBarsPadding().pane(if (room == Room.TABLET) 860.dp else Wide.page)
+            .padding(horizontal = gutter).padding(top = pageTop, bottom = pageEnd),
     ) {
         Row(verticalAlignment = Alignment.CenterVertically) {
             Column(Modifier.weight(1f)) {
-                Txt("Namaste!", display(30.sp, lineHeight = 32.sp))
-                Txt(longDate(localDate(now)), sans(14.sp, FontWeight.SemiBold), color = Ella.muted)
+                Txt("Namaste!", if (wide) display(36.sp, lineHeight = 38.sp) else display(30.sp, lineHeight = 32.sp))
+                Txt(longDate(localDate(now)), sans(if (wide) 16.sp else 14.sp, FontWeight.SemiBold), color = Ella.muted)
             }
-            RoundButton(EllaIcons.info, "How Word Power works", Modifier.testTag("open_tour")) { vm.openTour() }
-            Spacer(Modifier.width(8.dp))
-            RoundButton(EllaIcons.settings, "Settings", Modifier.testTag("open_settings")) { vm.openSettings() }
-        }
-        Spacer(Modifier.height(16.dp))
-        LevelSwitcher(vm)
-        Spacer(Modifier.height(10.dp))
-        WeekStrip(vm, streak)
-
-        // Ella peeks over today's practice, as she stands over her cards in the Ella app.
-        EllaMascot(Modifier.width(150.dp).align(Alignment.CenterHorizontally).padding(top = 18.dp).offset(y = 2.dp))
-        Card(Modifier.fillMaxWidth(), radius = Dims.bigCardRadius, gap = 10.dp) {
-            Label("Today's practice")
-            val title = when {
-                !hasWork -> "All done for today"
-                due > 0 && newLeft > 0 -> "$due to review · $newLeft new"
-                due > 0 -> "$due ${if (due == 1) "word" else "words"} to review"
-                else -> "$newLeft new words"
-            }
-            Txt(title, display(26.sp, lineHeight = 28.sp), Modifier.testTag("today_title"))
-            Note(
-                when {
-                    hasWork -> "About ${maxOf(2, (due * 8 + newLeft * 40) / 60)} minutes. Words you're about to forget come first."
-                    doneToday -> "Nice work today! Come back tomorrow: that gap is what makes words stick."
-                    else -> "Come back tomorrow. That gap is what makes words stick."
-                },
-            )
-            Spacer(Modifier.height(2.dp))
-            if (hasWork) PrimaryButton("Start practice", Modifier.testTag("start_practice")) { vm.startSession() }
-            else SecondaryButton("Learn 5 extra words", Modifier.testTag("extra_words")) { vm.startSession(5) }
-            Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
-                val mine = st.learnedInLevel()
-                Stat("${mine.size}", "learned", Modifier.weight(1f))
-                Stat("${mine.count { st.cards.getValue(it).s >= 30 }}", "mastered", Modifier.weight(1f))
-                Stat("${st.history[today] ?: 0}", "answers today", Modifier.weight(1.25f))
+            if (!wide) { // the side bar has these
+                RoundButton(EllaIcons.info, "How Word Power works", Modifier.testTag("open_tour")) { vm.openTour() }
+                Spacer(Modifier.width(8.dp))
+                RoundButton(EllaIcons.settings, "Settings", Modifier.testTag("open_settings")) { vm.openSettings() }
             }
         }
-
-        if (!st.reminderAsked && st.cards.isNotEmpty() && vm.hasReminders) AskToNotifyOnce(vm)
-
-        if (st.levelFinished()) LevelUpCard(vm)
-
-        SectionTitle("Topics")
-        Note("Pick a topic to learn and practise just those words.", Modifier.padding(start = 2.dp, bottom = 10.dp).offset(y = (-4).dp), size = 14f)
-        TopicGrid(vm)
-
-        st.wordOfTheDay(today)?.let { w ->
-            Spacer(Modifier.height(14.dp))
-            WordOfTheDay(vm, w, learned = w in st.cards) { onOpenWord(w) }
+        Spacer(Modifier.height(if (wide) 22.dp else 16.dp))
+        when (room) {
+            Room.PHONE -> {
+                LevelSwitcher(vm)
+                Spacer(Modifier.height(10.dp))
+                WeekStrip(vm, streak)
+                // Ella peeks over today's practice, as she stands over her cards in the Ella app.
+                EllaMascot(Modifier.width(150.dp).align(Alignment.CenterHorizontally).padding(top = 18.dp).offset(y = 2.dp))
+                TodayCard(vm, ella)
+                AskAndLevelUp(vm)
+                Topics(vm)
+                wordOfTheDay?.let { w -> Spacer(Modifier.height(14.dp)); WordOfTheDay(vm, w, learned = w in st.cards) { onOpenWord(w) } }
+                if (vm.showRateCard) RateCard(vm)
+                Spacer(Modifier.height(14.dp))
+                TalkToElla(vm, recent)
+                MorePractice(vm)
+                if (vm.showsGrammarPower) AlsoFromNavGurukul(vm, recent)
+            }
+            Room.TABLET -> {
+                if (ella) Row(Modifier.height(IntrinsicSize.Max), horizontalArrangement = Arrangement.spacedBy(12.dp)) {
+                    LevelSwitcher(vm, Modifier.weight(1f).fillMaxHeight())
+                    Box(Modifier.weight(1.2f)) { WeekStrip(vm, streak) }
+                } else { LevelSwitcher(vm); Spacer(Modifier.height(10.dp)); WeekStrip(vm, streak) }
+                Spacer(Modifier.height(14.dp))
+                TodayCard(vm, ella)
+                AskAndLevelUp(vm)
+                Topics(vm)
+                wordOfTheDay?.let { w -> Spacer(Modifier.height(14.dp)); WordOfTheDay(vm, w, learned = w in st.cards) { onOpenWord(w) } }
+                if (vm.showRateCard) RateCard(vm)
+                Spacer(Modifier.height(14.dp))
+                TalkToElla(vm, recent)
+                MorePractice(vm)
+                if (vm.showsGrammarPower) AlsoFromNavGurukul(vm, recent)
+            }
+            Room.LAPTOP -> Row(horizontalArrangement = Arrangement.spacedBy(28.dp)) {
+                Column(Modifier.weight(1f)) {
+                    TodayCard(vm, ella)
+                    AskAndLevelUp(vm)
+                    Topics(vm)
+                    MorePractice(vm)
+                }
+                Column(Modifier.width(340.dp)) {
+                    LevelSwitcher(vm)
+                    Spacer(Modifier.height(12.dp))
+                    WeekStrip(vm, streak)
+                    wordOfTheDay?.let { w -> Spacer(Modifier.height(12.dp)); WordOfTheDay(vm, w, learned = w in st.cards) { onOpenWord(w) } }
+                    if (vm.showRateCard) RateCard(vm)
+                    Spacer(Modifier.height(12.dp))
+                    TalkToElla(vm, recent)
+                    if (vm.showsGrammarPower) AlsoFromNavGurukul(vm, recent)
+                }
+            }
         }
+        Txt("Your progress is saved on this ${vm.device}.", sans(13.sp), Modifier.fillMaxWidth().padding(top = if (wide) 34.dp else 22.dp), color = Ella.inkA(0.5f), align = TextAlign.Center)
+        PrivacyLink(vm, Modifier.align(Alignment.CenterHorizontally))
+    }
+    }
+}
 
-        if (vm.showRateCard) RateCard(vm)
-
-        Spacer(Modifier.height(14.dp))
-        EllaCard(
-            vm, recent,
-            title = if (recent.isEmpty()) "Practise speaking English" else "Use your words in a real talk",
-            body = if (recent.isEmpty()) "Ella is NavGurukul's free AI speaking partner. Learn a few words here first, then talk about them with her."
-            else "Ella starts a conversation that gets you saying these words out loud, in your own sentences.",
-            tag = "tile_ella",
-        )
-
-        SectionTitle("More practice")
-        Row(horizontalArrangement = Arrangement.spacedBy(10.dp)) {
-            ModeTile("5 extra words", "Learn · ~4 min", Ella.doneWash, Ella.green, EllaIcons.star, Modifier.weight(1f).testTag("tile_extra"), enabled = st.nextNew(1).isNotEmpty()) { vm.startSession(5) }
-            ModeTile("Tricky words", if (tricky.isEmpty()) "None yet" else "${tricky.size} to strengthen", Ella.missWash, Ella.pink, EllaIcons.again, Modifier.weight(1f).testTag("tile_tricky"), enabled = tricky.isNotEmpty()) { vm.startSession(only = tricky.take(15)) }
+/** Today's practice: what is due, the button that starts it, and three numbers. On a wide window with room for her ([ella]), Ella peeks over the numbers, inside the card. */
+@Composable
+private fun TodayCard(vm: AppViewModel, ella: Boolean) {
+    vm.tick // recompose when learner data changes
+    val st = vm.state
+    val now = vm.now()
+    val today = Days.key(now)
+    val due = st.dueWords(now).size
+    val newLeft = st.newLeftToday(today)
+    val hasWork = due + newLeft > 0
+    val doneToday = st.streakLast == today
+    val title = when {
+        !hasWork -> "All done for today"
+        due > 0 && newLeft > 0 -> "$due to review · $newLeft new"
+        due > 0 -> "$due ${if (due == 1) "word" else "words"} to review"
+        else -> "$newLeft new words"
+    }
+    val note = when {
+        hasWork -> "About ${maxOf(2, (due * 8 + newLeft * 40) / 60)} minutes. Words you're about to forget come first."
+        doneToday -> "Nice work today! Come back tomorrow: that gap is what makes words stick."
+        else -> "Come back tomorrow. That gap is what makes words stick."
+    }
+    @Composable
+    fun Start(modifier: Modifier = Modifier) =
+        if (hasWork) PrimaryButton("Start practice", modifier.testTag("start_practice")) { vm.startSession() }
+        else SecondaryButton("Learn 5 extra words", modifier.testTag("extra_words")) { vm.startSession(5) }
+    @Composable
+    fun Numbers() = Row(horizontalArrangement = Arrangement.spacedBy(if (wide) 12.dp else 8.dp)) {
+        val mine = st.learnedInLevel()
+        Stat("${mine.size}", "learned", Modifier.weight(1f))
+        Stat("${mine.count { st.cards.getValue(it).s >= 30 }}", "mastered", Modifier.weight(1f))
+        Stat("${st.history[today] ?: 0}", "answers today", Modifier.weight(1.25f))
+    }
+    if (wide) Card(Modifier.fillMaxWidth(), radius = Dims.bigCardRadius, padding = 28.dp, gap = 0.dp) {
+        Row(verticalAlignment = Alignment.Bottom) {
+            Column(Modifier.weight(1f).padding(bottom = 24.dp), verticalArrangement = Arrangement.spacedBy(10.dp)) {
+                Label("Today's practice")
+                Txt(title, display(34.sp, lineHeight = 37.sp), Modifier.testTag("today_title"))
+                Note(note, size = 16f)
+                Spacer(Modifier.height(4.dp))
+                Start(Modifier.width(260.dp))
+            }
+            if (ella) { Spacer(Modifier.width(24.dp)); EllaMascot(Modifier.padding(end = 16.dp).width(200.dp)) }
         }
-        Spacer(Modifier.height(10.dp))
+        Numbers()
+    } else Card(Modifier.fillMaxWidth(), radius = Dims.bigCardRadius, gap = 10.dp) {
+        Label("Today's practice")
+        Txt(title, display(26.sp, lineHeight = 28.sp), Modifier.testTag("today_title"))
+        Note(note)
+        Spacer(Modifier.height(2.dp))
+        Start()
+        Numbers()
+    }
+}
+
+@Composable
+private fun AskAndLevelUp(vm: AppViewModel) {
+    val st = vm.state
+    if (!st.reminderAsked && st.cards.isNotEmpty() && vm.hasReminders) AskToNotifyOnce(vm)
+    if (st.levelFinished()) LevelUpCard(vm)
+}
+
+@Composable
+private fun Topics(vm: AppViewModel) {
+    SectionTitle("Topics")
+    Note("Pick a topic to learn and practise just those words.", Modifier.padding(start = 2.dp, bottom = 10.dp).offset(y = (-4).dp), size = 14f)
+    TopicGrid(vm)
+}
+
+@Composable
+private fun TalkToElla(vm: AppViewModel, recent: List<String>) = EllaCard(
+    vm, recent,
+    title = if (recent.isEmpty()) "Practise speaking English" else "Use your words in a real talk",
+    body = if (recent.isEmpty()) "Ella is NavGurukul's free AI speaking partner. Learn a few words here first, then talk about them with her."
+    else "Ella starts a conversation that gets you saying these words out loud, in your own sentences.",
+    tag = "tile_ella",
+)
+
+/** The other ways to practise: two tiles and two wide ones on a phone, four equal tiles on a wide window. */
+@Composable
+private fun MorePractice(vm: AppViewModel) {
+    val st = vm.state
+    val tricky = st.trickyWords()
+    SectionTitle("More practice")
+    @Composable
+    fun Extra(m: Modifier) = ModeTile("5 extra words", "Learn · ~4 min", Ella.doneWash, Ella.green, EllaIcons.star, m.testTag("tile_extra"), enabled = st.nextNew(1).isNotEmpty()) { vm.startSession(5) }
+    @Composable
+    fun Tricky(m: Modifier) = ModeTile("Tricky words", if (tricky.isEmpty()) "None yet" else "${tricky.size} to strengthen", Ella.missWash, Ella.pink, EllaIcons.again, m.testTag("tile_tricky"), enabled = tricky.isNotEmpty()) { vm.startSession(only = tricky.take(15)) }
+    @Composable
+    fun Speed(m: Modifier) {
         val speedWords = SpeedRound.pool(st).size
         ModeTile(
             "Speed round",
@@ -142,15 +230,23 @@ fun HomeTab(vm: AppViewModel, onOpenWord: (String) -> Unit) {
                 st.speedBest > 0 -> "60 seconds · your best is ${st.speedBest}"
                 else -> "60 seconds · match as many as you can"
             },
-            Ella.blueWash, Ella.blue, EllaIcons.bolt, Modifier.fillMaxWidth().testTag("tile_speed"), enabled = vm.canPlaySpeed,
+            Ella.blueWash, Ella.blue, EllaIcons.bolt, m.testTag("tile_speed"), enabled = vm.canPlaySpeed,
         ) { vm.startSpeedRound() }
-        Spacer(Modifier.height(10.dp))
-        val (lvLearned, lvTotal) = st.levelProgress(st.activeLevel)
-        ModeTile("My words", "$lvLearned of $lvTotal learned in this level", Ella.orangeWash, Ella.orange, EllaIcons.book, Modifier.fillMaxWidth().testTag("tile_words")) { vm.tab = Tab.WORDS }
-        if (vm.showsGrammarPower) AlsoFromNavGurukul(vm, recent)
-        Txt("Your progress is saved on this ${vm.device}.", sans(13.sp), Modifier.fillMaxWidth().padding(top = 22.dp), color = Ella.inkA(0.5f), align = TextAlign.Center)
-        PrivacyLink(vm, Modifier.align(Alignment.CenterHorizontally))
     }
+    @Composable
+    fun Mine(m: Modifier) {
+        val (learned, total) = st.levelProgress(st.activeLevel)
+        ModeTile("My words", "$learned of $total learned in this level", Ella.orangeWash, Ella.orange, EllaIcons.book, m.testTag("tile_words")) { vm.tab = Tab.WORDS }
+    }
+    if (wide) {
+        TileGrid(listOf(0, 1, 2, 3), phone = 2, min = 240.dp) { i, m -> when (i) { 0 -> Extra(m); 1 -> Tricky(m); 2 -> Speed(m); else -> Mine(m) } }
+        return
+    }
+    Row(horizontalArrangement = Arrangement.spacedBy(10.dp)) { Extra(Modifier.weight(1f)); Tricky(Modifier.weight(1f)) }
+    Spacer(Modifier.height(10.dp))
+    Speed(Modifier.fillMaxWidth())
+    Spacer(Modifier.height(10.dp))
+    Mine(Modifier.fillMaxWidth())
 }
 
 /**
@@ -245,15 +341,24 @@ private fun WordOfTheDay(vm: AppViewModel, word: String, learned: Boolean, onOpe
     val w = WordBank[word]
     val ex = Example.parse(w.examples[0])
     Card(Modifier.fillMaxWidth().press(onClick = onOpen).testTag("word_of_day"), color = Ella.missWash, radius = Dims.bigCardRadius) {
-        Label("Word of the day", color = Ella.missText)
+        @Composable
+        fun Buttons() {
+            ShareButton("Share this word", Modifier.testTag("wotd_share"), light = true) { vm.shareWord(word) }
+            SayButton({ vm.sayAll(listOf(w.word, ex.full)) }, Modifier.testTag("wotd_audio"), desc = "Hear the word and a sentence", light = true)
+        }
+        // A laptop's side column is narrow: the buttons go above, so a long word keeps to one line.
+        val above = laptop
+        if (above) Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+            Label("Word of the day", Modifier.weight(1f), color = Ella.missText)
+            Buttons()
+        } else Label("Word of the day", color = Ella.missText)
         Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(12.dp)) {
             Box(Modifier.size(54.dp).clip(CircleShape).background(Ella.white), contentAlignment = Alignment.Center) { Txt(w.emoji, sans(28.sp)) }
             Column(Modifier.weight(1f)) {
-                Txt(w.word, display(32.sp, lineHeight = 34.sp))
+                Txt(w.word, if (above && w.word.length > 11) display(25.sp, lineHeight = 28.sp) else display(32.sp, lineHeight = 34.sp))
                 Txt(if (learned) "${w.pos} · one of your words" else "${w.pos} · coming up next", sans(13.sp, FontWeight.SemiBold), color = Ella.muted)
             }
-            ShareButton("Share this word", Modifier.testTag("wotd_share"), light = true) { vm.shareWord(word) }
-            SayButton({ vm.sayAll(listOf(w.word, ex.full)) }, Modifier.testTag("wotd_audio"), desc = "Hear the word and a sentence", light = true)
+            if (!above) Buttons()
         }
         Txt(w.meaningIn(vm.language), sans(18.sp, FontWeight.Bold, lineHeight = 24.sp))
         SentenceRow(ex, vm, tag = "wotd_sentence")
