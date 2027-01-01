@@ -9,7 +9,7 @@ out="${SMOKE_OUT:-smoke}"; mkdir -p "$out"
 
 adb wait-for-device
 adb install -r -g "$apk"
-adb logcat -c
+for _ in 1 2 3 4 5; do adb logcat -c && break; sleep 1; done  # Some Android versions refuse now and then.
 adb shell monkey -p "$pkg" -c android.intent.category.LAUNCHER 1 >/dev/null
 sleep 10
 adb shell screencap -p /sdcard/first.png && adb pull /sdcard/first.png "$out/first-screen.png" >/dev/null || true
