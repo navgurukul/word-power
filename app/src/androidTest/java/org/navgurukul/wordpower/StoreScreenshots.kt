@@ -115,25 +115,25 @@ class StoreScreenshots {
                 q.type == null -> { if (!gotIntro) { shot("06_intro"); gotIntro = true }; tap("got_it") }
                 q.type == QType.RECOG && !gotRecog -> {
                     shot("05_choose_meaning_hindi"); gotRecog = true
-                    tap("opt_$w"); shot("07_correct_feedback"); gotFeedback = true; tap("next")
+                    tap("opt_$w"); shot("07_correct_feedback"); gotFeedback = true; tapNoScroll("next")
                 }
-                q.type in setOf(QType.RECOG, QType.PRODUCE_MCQ, QType.CLOZE_MCQ, QType.LISTEN_MCQ, QType.PICTURE_MCQ) -> { tap("opt_$w"); tap("next") }
-                q.type == QType.TRUE_FALSE -> { tap(if (q.shown!!.word == w) "tf_yes" else "tf_no"); tap("next") }
+                q.type in setOf(QType.RECOG, QType.PRODUCE_MCQ, QType.CLOZE_MCQ, QType.LISTEN_MCQ, QType.PICTURE_MCQ) -> { tap("opt_$w"); tapNoScroll("next") }
+                q.type == QType.TRUE_FALSE -> { tap(if (q.shown!!.word == w) "tf_yes" else "tf_no"); tapNoScroll("next") }
                 q.type == QType.SPELL_TILES -> {
                     val free = q.tiles.indices.toMutableList()
                     w.forEachIndexed { i, ch ->
                         if (!gotTiles && i == (w.length + 1) / 2) { shot("16_letter_tiles"); gotTiles = true }
                         free.firstOrNull { q.tiles[it] == ch }?.let { free.remove(it); tap("tile_$it") }
                     }
-                    tap("check"); tap("next")
+                    tap("check"); tapNoScroll("next")
                 }
-                q.type == QType.SPEAK -> { tap("cant_speak"); rule.onNodeWithTag("answer_input").performTextInput(w); tap("check"); tap("next") }
+                q.type == QType.SPEAK -> { tap("cant_speak"); rule.onNodeWithTag("answer_input").performTextInput(w); tap("check"); tapNoScroll("next") }
                 q.type == QType.CLOZE_TYPE -> {
                     if (!File(rule.activity.getExternalFilesDir(null), "shots/08_fill_gap.png").exists()) shot("08_fill_gap")
-                    rule.onNodeWithTag("answer_input").performTextInput(q.example!!.form); tap("check"); tap("next")
+                    rule.onNodeWithTag("answer_input").performTextInput(q.example!!.form); tap("check"); tapNoScroll("next")
                 }
-                q.type == QType.USE_IT -> { rule.onNodeWithTag("answer_input").performTextInput("I want to ${w} every day"); tap("check"); tap("next") }
-                else -> { rule.onNodeWithTag("answer_input").performTextInput(w); tap("check"); tap("next") }
+                q.type == QType.USE_IT -> { rule.onNodeWithTag("answer_input").performTextInput("I want to ${w} every day"); tap("check"); tapNoScroll("next") }
+                else -> { rule.onNodeWithTag("answer_input").performTextInput(w); tap("check"); tapNoScroll("next") }
             }
         }
         rule.runOnUiThread { if (vm.screen == Screen.Study) vm.endSession() }

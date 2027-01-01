@@ -53,7 +53,7 @@ fun FeedbackScreen(vm: AppViewModel) {
 
     Column(Modifier.fillMaxSize().systemBarsPadding().imePadding().testTag("feedback_screen")) {
         Column(
-            Modifier.weight(1f).verticalScroll(rememberScrollState()).padding(horizontal = Dims.gutter).padding(top = 12.dp, bottom = 12.dp),
+            Modifier.weight(1f).verticalScroll(rememberScrollState()).pane(Wide.reading).padding(horizontal = gutter).padding(top = if (wide) 28.dp else 12.dp, bottom = 12.dp),
             verticalArrangement = Arrangement.spacedBy(14.dp),
         ) {
             BackHeader("Send feedback", "feedback_back") { vm.openSettings() }

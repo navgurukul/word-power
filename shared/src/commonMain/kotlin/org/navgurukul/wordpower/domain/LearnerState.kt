@@ -79,7 +79,8 @@ class LearnerState {
     fun groupProgress(group: String): Pair<Int, Int> =
         WordBank.inLevel(activeLevel).filter { it.group == group }.let { ws -> ws.count { it.word in cards } to ws.size }
 
-    fun newLeftToday(): Int = minOf(maxOf(0, newPerDay - newDone), nextNew(Int.MAX_VALUE).size)
+    /** New words still to learn on [today]. [newDone] is yesterday's count until the day's first practice, so it counts only on its own [day]. */
+    fun newLeftToday(today: String): Int = minOf(maxOf(0, newPerDay - if (day == today) newDone else 0), nextNew(Int.MAX_VALUE).size)
 
     /** Words learned (or known) in level [n], and how many it has. */
     fun levelProgress(n: Int): Pair<Int, Int> = WordBank.inLevel(n).let { ws -> ws.count { it.word in cards } to ws.size }

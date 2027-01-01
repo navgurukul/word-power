@@ -58,12 +58,7 @@ fun LevelSwitcher(vm: AppViewModel, modifier: Modifier = Modifier) {
 fun TopicGrid(vm: AppViewModel) {
     vm.tick // recompose when learner data changes
     val groups = WordBank.groupsIn(vm.state.activeLevel).sortedBy { it.second.size < SMALL_TOPIC }
-    groups.chunked(2).forEach { row ->
-        Row(Modifier.padding(bottom = 10.dp), horizontalArrangement = Arrangement.spacedBy(10.dp)) {
-            row.forEach { (g, _) -> TopicTile(vm, g.slug, Modifier.weight(1f)) }
-            if (row.size == 1) Spacer(Modifier.weight(1f))
-        }
-    }
+    TileGrid(groups, phone = 2, min = 180.dp, Modifier.padding(bottom = 10.dp)) { (g, _), m -> TopicTile(vm, g.slug, m) }
 }
 
 /** A topic with fewer words than this in a level goes to the end of the grid. */
@@ -80,7 +75,7 @@ private fun TopicTile(vm: AppViewModel, slug: String, modifier: Modifier) {
             .padding(horizontal = 14.dp, vertical = 14.dp).testTag("topic_$slug"),
         verticalArrangement = Arrangement.spacedBy(6.dp),
     ) {
-        Txt(g.name, display(17.sp, lineHeight = 19.sp), maxLines = 2, overflow = TextOverflow.Ellipsis)
+        Txt(g.name, display(17.sp, lineHeight = 19.sp), if (wide) Modifier.weight(1f) else Modifier, maxLines = 2, overflow = TextOverflow.Ellipsis)
         Txt(if (learned == total) "All $total learned" else "$learned of $total learned", sans(12.5.sp, FontWeight.SemiBold), color = look.label, maxLines = 1)
         Bar(if (total == 0) 0f else learned.toFloat() / total, color = look.color, track = Ella.whiteA(0.8f), height = 6.dp)
     }
@@ -100,9 +95,9 @@ fun TopicScreen(vm: AppViewModel, slug: String, onOpenWord: (String) -> Unit) {
     val due = st.dueWords(vm.now()).count { w -> words.any { it.word == w } }
     SystemBack { vm.goHome() }
 
-    LazyColumn(
+    BoxWithConstraints { val side = sidePadding(maxWidth); val columns = if (wide) columnsIn(maxWidth - side * 2, 300.dp, 10.dp) else 1; LazyColumn(
         Modifier.fillMaxSize().systemBarsPadding().testTag("topic_screen"),
-        contentPadding = PaddingValues(start = Dims.gutter, end = Dims.gutter, top = 12.dp, bottom = 24.dp),
+        contentPadding = PaddingValues(start = side, end = side, top = if (wide) 28.dp else 12.dp, bottom = 24.dp),
         verticalArrangement = Arrangement.spacedBy(8.dp),
     ) {
         item {
@@ -127,7 +122,7 @@ fun TopicScreen(vm: AppViewModel, slug: String, onOpenWord: (String) -> Unit) {
                 }
                 if (label.isNotEmpty()) {
                     Note(note, color = Ella.ink, size = 14f)
-                    PrimaryButton(label, Modifier.testTag("topic_practise")) { vm.startSession(group = slug) }
+                    PrimaryButton(label, Modifier.then(if (wide) Modifier.widthIn(max = Wide.button) else Modifier).testTag("topic_practise")) { vm.startSession(group = slug) }
                 }
             }
         }
@@ -135,7 +130,7 @@ fun TopicScreen(vm: AppViewModel, slug: String, onOpenWord: (String) -> Unit) {
             Note("Words you learn in this topic will collect here.", Modifier.fillMaxWidth().padding(vertical = 18.dp).testTag("topic_empty"))
         } else {
             item { SectionTitle("Your ${g.name.lowercase()} words") }
-            items(learned, key = { it.word }) { w -> WordRow(vm, w, Modifier.testTag("word_${w.word}")) { onOpenWord(w.word) } }
+            rows(learned, columns, key = { it.word }) { w, m -> WordRow(vm, w, m.testTag("word_${w.word}")) { onOpenWord(w.word) } }
         }
         if (left > 0 && learned.isNotEmpty()) item {
             Row(Modifier.padding(top = 10.dp).testTag("topic_left"), verticalAlignment = Alignment.CenterVertically) {
@@ -147,5 +142,5 @@ fun TopicScreen(vm: AppViewModel, slug: String, onOpenWord: (String) -> Unit) {
         if (vm.showsGrammarPower) item {
             GrammarCard(vm, vm.grammarFor(slug), "Grammar for ${g.name.lowercase()} words", "topic", Modifier.padding(top = 14.dp))
         }
-    }
+    } }
 }

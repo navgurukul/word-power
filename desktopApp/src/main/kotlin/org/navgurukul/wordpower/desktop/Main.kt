@@ -1,5 +1,10 @@
 package org.navgurukul.wordpower.desktop
 
+import androidx.compose.ui.input.key.isMetaPressed
+import androidx.compose.ui.input.key.isCtrlPressed
+import androidx.compose.ui.input.key.isAltPressed
+import androidx.compose.ui.input.key.KeyEvent
+import androidx.compose.ui.platform.LocalWindowInfo
 import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.*
 import androidx.compose.foundation.shape.RoundedCornerShape
@@ -33,7 +38,7 @@ import java.awt.Dimension
 import java.awt.Toolkit
 import javax.imageio.ImageIO
 
-/** Word Power for Windows and Linux: the shared app in a window, phone-width in the middle of a wide one. */
+/** Word Power for Windows and Linux: the shared app in a window, laid out for its width (see Wide.kt). */
 fun main() {
     // One copy at a time: two would overwrite each other's progress. A second start (a double click on a slow laptop)
     // just ends.
@@ -50,7 +55,7 @@ fun main() {
     Runtime.getRuntime().addShutdownHook(Thread { runCatching { host.analytics.flushSoon() } })
     val screen = Toolkit.getDefaultToolkit().screenSize
     // A landscape window, like other laptop apps: nearly the whole screen of a 1366 × 768 laptop above its taskbar, at
-    // most 1280 × 800 on bigger screens. The screens stay a readable column in the middle.
+    // most 1280 × 800 on bigger screens.
     val width = minOf(1280, screen.width - 40).coerceAtLeast(720)
     val height = minOf(800, screen.height - 90).coerceAtLeast(520)
     val icon = AppViewModel::class.java.getResourceAsStream("/icon.png")?.use { BitmapPainter(ImageIO.read(it).toComposeImageBitmap()) }
@@ -62,9 +67,11 @@ fun main() {
             state = state,
             title = "Word Power",
             icon = icon,
-            onPreviewKeyEvent = { e -> e.key == Key.Escape && e.type == KeyEventType.KeyDown && DesktopBack.press() },
+            onPreviewKeyEvent = { e -> if (e.key == Key.Escape) e.type == KeyEventType.KeyDown && DesktopBack.press() else LearnerKey.press(e) },
         ) {
             LaunchedEffect(Unit) { window.minimumSize = Dimension(360, 560) }
+            val focused = LocalWindowInfo.current.isWindowFocused
+            LaunchedEffect(focused) { if (!focused) LearnerKey.letGo() }
             // Hindi, Marathi and Gujarati, before the first screen draws (in-memory fonts load at once).
             val fonts = LocalFontFamilyResolver.current
             remember(fonts) { runBlocking { preloadScriptFonts(fonts) } }
@@ -72,7 +79,7 @@ fun main() {
             LaunchedEffect(Unit) { host.onCopied = { copies++ } }
             WordPowerTheme {
                 Box(Modifier.fillMaxSize().background(Ella.bg), contentAlignment = Alignment.TopCenter) {
-                    Box(Modifier.fillMaxHeight().widthIn(max = 560.dp)) { App(vm) }
+                    App(vm)
                     // IT keeps all-users copies (Sama laptops) up to date, and learners there can't install anyway.
                     if (!DesktopHost.isMachineInstall) UpdateBar(host.versionName, Modifier.align(Alignment.BottomCenter)) { host.openUrl(it) }
                     CopiedBar(copies, Modifier.align(Alignment.BottomCenter))
@@ -80,6 +87,25 @@ fun main() {
             }
         }
     }
+}
+
+/** A learner's keys (1 to 9, Enter) go to the app first. Holding a key down counts once. */
+private object LearnerKey {
+    private val names = listOf(Key.One, Key.Two, Key.Three, Key.Four, Key.Five, Key.Six, Key.Seven, Key.Eight, Key.Nine)
+        .mapIndexed { i, k -> k to "${i + 1}" }.toMap() +
+        listOf(Key.NumPad1, Key.NumPad2, Key.NumPad3, Key.NumPad4, Key.NumPad5, Key.NumPad6, Key.NumPad7, Key.NumPad8, Key.NumPad9)
+            .mapIndexed { i, k -> k to "${i + 1}" } + mapOf(Key.Tab to "Tab", Key.Enter to "Enter", Key.NumPadEnter to "Enter")
+    /** The keys that are down, and whether the app used them: their repeats and their release go the same way. */
+    private val held = mutableMapOf<Key, Boolean>()
+    fun press(e: KeyEvent): Boolean {
+        val name = names[e.key] ?: return false
+        if (e.type == KeyEventType.KeyUp) return held.remove(e.key) ?: false
+        held[e.key]?.let { return it }
+        if (e.type != KeyEventType.KeyDown || e.isCtrlPressed || e.isAltPressed || e.isMetaPressed) return false
+        return LearnerKeys.press(name).also { held[e.key] = it }
+    }
+    /** The window lost the keyboard, so it won't hear the keys come up. */
+    fun letGo() = held.clear()
 }
 
 /** Holds a lock file in the app's data folder for as long as this copy runs. */

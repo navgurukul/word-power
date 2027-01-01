@@ -42,38 +42,21 @@ fun ProgressTab(vm: AppViewModel, onOpenBadge: (Milestone) -> Unit) {
     val st = vm.state
     val now = vm.now()
     val streak = st.currentStreak(Days.key(now), Days.key(now - DAY_MS))
-    Column(
-        Modifier.fillMaxSize().verticalScroll(rememberScrollState()).statusBarsPadding()
-            .padding(horizontal = Dims.gutter).padding(top = 18.dp, bottom = TabBarClearance).testTag("progress_tab"),
-    ) {
-        Txt("Progress", display(30.sp))
-        Note("Every answer makes a memory a little stronger.")
-        Spacer(Modifier.height(16.dp))
-        Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
-            Stat("${st.cards.size}", "words learned", Modifier.weight(1f).testTag("p_learned"))
-            Stat("${st.mastered()}", "mastered", Modifier.weight(1f), color = Ella.blueWash)
+    val ms = Milestones.of(st)
+    @Composable
+    fun Share(modifier: Modifier = Modifier) {
+        if (streak >= 2 || st.cards.size >= 10) SecondaryButton(if (streak >= 2) "Share my $streak-day streak" else "Share my progress", modifier.testTag("share_streak"), icon = EllaIcons.share) {
+            vm.share(if (streak >= 2) Growth.streak(streak, st.cards.size) else Growth.invite(st.cards.size))
         }
-        Spacer(Modifier.height(8.dp))
-        Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
-            Stat("$streak", "day streak", Modifier.weight(1f), color = Ella.orangeWash) { StreakFlame(22.dp, lit = streak > 0) }
-            Stat("${maxOf(st.bestStreak, streak)}", "best streak", Modifier.weight(1f), color = Ella.orangeWash)
-        }
-        if (streak >= 2 || st.cards.size >= 10) {
-            Spacer(Modifier.height(10.dp))
-            SecondaryButton(if (streak >= 2) "Share my $streak-day streak" else "Share my progress", Modifier.testTag("share_streak"), icon = EllaIcons.share) {
-                vm.share(if (streak >= 2) Growth.streak(streak, st.cards.size) else Growth.invite(st.cards.size))
-            }
-        }
-
-        SectionTitle("Last 5 weeks")
-        Card(Modifier.fillMaxWidth()) { Calendar(vm) }
-
-        SectionTitle("Word strength")
-        Card(Modifier.fillMaxWidth()) { Strength(vm) }
-
-        SectionTitle("Reviews coming up")
-        Card(Modifier.fillMaxWidth()) { Forecast(vm) }
-
+    }
+    @Composable
+    fun Weeks() { SectionTitle("Last 5 weeks"); Card(Modifier.fillMaxWidth()) { Calendar(vm) } }
+    @Composable
+    fun Strengths() { SectionTitle("Word strength"); Card(Modifier.fillMaxWidth()) { Strength(vm) } }
+    @Composable
+    fun Coming() { SectionTitle("Reviews coming up"); Card(Modifier.fillMaxWidth()) { Forecast(vm) } }
+    @Composable
+    fun Level() {
         SectionTitle("Your level")
         LevelSwitcher(vm)
         Spacer(Modifier.height(10.dp))
@@ -88,18 +71,46 @@ fun ProgressTab(vm: AppViewModel, onOpenBadge: (Milestone) -> Unit) {
             val done = topics.count { (_, ws) -> ws.all { it.word in st.cards } }
             Txt("$done of ${topics.size} topics complete", sans(13.sp, FontWeight.SemiBold), color = Ella.muted)
         }
-
-        SectionTitle("Badges")
-        val ms = Milestones.of(st)
-        Note("${ms.count { it.earned }} of ${ms.size} earned. Tap one to share it.", Modifier.padding(start = 2.dp, bottom = 10.dp), size = 14f)
-        ms.chunked(3).forEach { row ->
-            Row(Modifier.padding(bottom = 8.dp), horizontalArrangement = Arrangement.spacedBy(8.dp)) {
-                row.forEach { m -> BadgeTile(m, Modifier.weight(1f)) { onOpenBadge(m) } }
-                repeat(3 - row.size) { Spacer(Modifier.weight(1f)) }
+    }
+    BoxWithConstraints {
+    val two = wide && maxWidth >= 640.dp // narrower, the cards' words don't fit beside each other
+    Column(
+        Modifier.fillMaxSize().verticalScroll(rememberScrollState()).statusBarsPadding().pane(Wide.page)
+            .padding(horizontal = gutter).padding(top = if (wide) 28.dp else 18.dp, bottom = pageEnd).testTag("progress_tab"),
+    ) {
+        Row(verticalAlignment = Alignment.CenterVertically) {
+            Column(Modifier.weight(1f)) {
+                Txt("Progress", display(if (wide) 36.sp else 30.sp))
+                Note("Every answer makes a memory a little stronger.")
+            }
+            if (wide) Share(Modifier.width(270.dp))
+        }
+        Spacer(Modifier.height(16.dp))
+        TileGrid(listOf(0, 1, 2, 3), phone = 2, min = if (laptop) 190.dp else 130.dp, gap = if (wide) 12.dp else 8.dp) { i, m ->
+            when (i) {
+                0 -> Stat("${st.cards.size}", "words learned", m.testTag("p_learned"))
+                1 -> Stat("${st.mastered()}", "mastered", m, color = Ella.blueWash)
+                2 -> Stat("$streak", "day streak", m, color = Ella.orangeWash) { StreakFlame(22.dp, lit = streak > 0) }
+                else -> Stat("${maxOf(st.bestStreak, streak)}", "best streak", m, color = Ella.orangeWash)
             }
         }
+        if (!two) {
+            if (!wide) {
+                if (streak >= 2 || st.cards.size >= 10) Spacer(Modifier.height(10.dp))
+                Share()
+            }
+            Weeks(); Strengths(); Coming(); Level()
+        } else Row(horizontalArrangement = Arrangement.spacedBy(20.dp)) {
+            Column(Modifier.weight(1f)) { Weeks(); Level() }
+            Column(Modifier.weight(1f)) { Strengths(); Coming() }
+        }
+
+        SectionTitle("Badges")
+        Note("${ms.count { it.earned }} of ${ms.size} earned. Tap one to share it.", Modifier.padding(start = 2.dp, bottom = 10.dp), size = 14f)
+        TileGrid(ms, phone = 3, min = 130.dp, Modifier.padding(bottom = 8.dp), gap = if (wide) 10.dp else 8.dp) { m, mod -> BadgeTile(m, mod) { onOpenBadge(m) } }
         Spacer(Modifier.height(14.dp))
         InviteCard(vm)
+    }
     }
 }
 
@@ -137,7 +148,7 @@ private fun Calendar(vm: AppViewModel) {
                 val level = when { n == 0 -> 0f; n < 10 -> .35f; n < 25 -> .65f; else -> 1f }
                 val shape = RoundedCornerShape(8.dp)
                 Box(
-                    Modifier.weight(1f).aspectRatio(1f).clip(shape)
+                    Modifier.weight(1f).then(if (wide) Modifier.height(34.dp) else Modifier.aspectRatio(1f)).clip(shape)
                         .background(if (d > today) Color.Transparent else if (level == 0f) Ella.inkA(0.06f) else Ella.purple.copy(alpha = level))
                         .then(if (d == today) Modifier.border(2.dp, Ella.purple, shape) else Modifier),
                 )
@@ -164,7 +175,7 @@ private fun Strength(vm: AppViewModel) {
             Box(Modifier.size(12.dp).clip(CircleShape).background(Ella.purple.copy(alpha = shades[i])))
             Spacer(Modifier.width(10.dp))
             Txt(Scheduler.STAGE_NAMES[s], sans(14.sp, FontWeight.Bold), Modifier.width(78.dp))
-            Txt(Scheduler.STAGE_DESC[s], sans(13.sp), Modifier.weight(1f), color = Ella.muted)
+            Txt(Scheduler.STAGE_DESC[s], sans(13.sp), Modifier.weight(1f).padding(end = if (wide) 10.dp else 0.dp), color = Ella.muted)
             Txt("$n", display(17.sp))
         }
     }
@@ -182,7 +193,7 @@ private fun Forecast(vm: AppViewModel) {
         vm.state.cards.values.count { it.due in start until end }
     }
     val max = maxOf(4, counts.max())
-    Row(Modifier.fillMaxWidth().height(104.dp), horizontalArrangement = Arrangement.spacedBy(8.dp), verticalAlignment = Alignment.Bottom) {
+    Row(Modifier.fillMaxWidth().height(104.dp), horizontalArrangement = Arrangement.spacedBy(if (wide) 2.dp else 8.dp), verticalAlignment = Alignment.Bottom) {
         counts.forEachIndexed { i, n ->
             Column(Modifier.weight(1f).fillMaxHeight(), horizontalAlignment = Alignment.CenterHorizontally, verticalArrangement = Arrangement.spacedBy(4.dp, Alignment.Bottom)) {
                 Txt(if (n > 0) "$n" else "", display(13.sp))

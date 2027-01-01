@@ -65,7 +65,7 @@ fun TourScreen(vm: AppViewModel, firstRun: Boolean) {
     fun go(to: Int) { scope.launch { pager.animateScrollToPage(to) } }
     SystemBack { if (page > 0) go(page - 1) else vm.finishTour() }
 
-    Column(Modifier.fillMaxSize().systemBarsPadding().testTag("tour")) {
+    Column(Modifier.fillMaxSize().systemBarsPadding().pane(if (laptop) 1080.dp else 680.dp).padding(vertical = if (wide) 20.dp else 0.dp).testTag("tour")) {
         Row(Modifier.fillMaxWidth().padding(horizontal = Dims.gutter, vertical = 8.dp), verticalAlignment = Alignment.CenterVertically) {
             Box(Modifier.size(Dims.round)) {
                 if (page > 0) RoundButton(EllaIcons.back, "Back", Modifier.testTag("tour_back")) { go(page - 1) }
@@ -81,6 +81,13 @@ fun TourScreen(vm: AppViewModel, firstRun: Boolean) {
             val stage = (maxHeight - (if (firstRun) 232.dp else 262.dp)).coerceIn(width * 0.55f, width)
             HorizontalPager(pager, Modifier.fillMaxSize()) { i ->
                 val item = HOW_ITEMS[i]
+                if (laptop) {
+                    ArtBeside(item.art, Modifier.testTag("tour_page_$i")) {
+                        ArtWords(item.title, item.body)
+                        if (!firstRun && item.cite != null) { Spacer(Modifier.height(14.dp)); Txt(item.cite, mono(), align = TextAlign.Center) }
+                    }
+                    return@HorizontalPager
+                }
                 Column(
                     Modifier.fillMaxSize().verticalScroll(rememberScrollState()).padding(horizontal = Dims.gutter, vertical = 8.dp).testTag("tour_page_$i"),
                     horizontalAlignment = Alignment.CenterHorizontally,

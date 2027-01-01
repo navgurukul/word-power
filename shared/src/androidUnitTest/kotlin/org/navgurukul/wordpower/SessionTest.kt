@@ -39,6 +39,20 @@ class SessionTest {
         assertEquals(100, e.finish().accuracy)
     }
 
+    /** Home counts the new words before any practice of the day has started, so yesterday's count must not hold them back. */
+    @Test fun aNewDayBringsNewWordsBeforePracticeStarts() {
+        val st = state(); st.newPerDay = 7
+        val e = engine(st); e.start(); play(e)
+        assertEquals(0, st.newLeftToday(Days.key(now)))
+        now += DAY_MS
+        assertTrue("nothing is due yet, so new words are all there is", st.dueWords(now - DAY_MS / 2).isEmpty())
+        assertEquals(7, st.newLeftToday(Days.key(now)))
+        // The same after the app is closed and opened again, and once practice starts.
+        assertEquals(7, Codec.decode(Codec.encode(st)).newLeftToday(Days.key(now)))
+        assertTrue(engine(st).start())
+        assertEquals(7, st.newLeftToday(Days.key(now)))
+    }
+
     @Test fun introAlwaysComesBeforeItsQuiz() {
         val st = state(); val e = engine(st); e.start()
         val seen = mutableSetOf<String>()

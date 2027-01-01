@@ -29,12 +29,13 @@ import org.navgurukul.wordpower.web.resources.Res
 import kotlin.js.Promise
 
 /**
- * Word Power on the web: fetches the word lists and the fonts for Indian scripts, then shows the shared app in a
- * readable column in the middle of the page.
+ * Word Power on the web: fetches the word lists and the fonts for Indian scripts, then shows the shared app over the
+ * whole page (its own layout follows the width: see Wide.kt).
  */
 @OptIn(ExperimentalComposeUiApi::class)
 fun main() {
     listenForBack { WebBack.press() }
+    listenForKeys { LearnerKeys.press(it) }
     // Its own box: Compose empties the one it gets, and the loading screen has to stay until there is something to see.
     ComposeViewport(document.getElementById("app")!!) {
         var host by remember { mutableStateOf<WebHost?>(null) }
@@ -78,7 +79,7 @@ private fun WebApp(host: WebHost) {
     }
     WordPowerTheme {
         Box(Modifier.fillMaxSize().background(Ella.bg), contentAlignment = Alignment.TopCenter) {
-            Box(Modifier.fillMaxHeight().widthIn(max = 560.dp)) { App(vm) }
+            App(vm)
             CopiedBar(copies, Modifier.align(Alignment.BottomCenter))
         }
     }
@@ -137,4 +138,20 @@ private fun listenForBack(back: () -> Boolean): Unit = js("""{
         if (window.wordPowerBack && window.wordPowerBack()) history.pushState({ wp: 1 }, ''); else history.back();
     });
     window.addEventListener('keydown', function (e) { if (e.key === 'Escape' && window.wordPowerBack) window.wordPowerBack(); });
+}""")
+
+/**
+ * A learner's keys (1 to 9, Enter): the app hears each new press before the focused control does, and only a key it
+ * used stops there. So Enter never presses Continue twice, and typing an answer is left alone.
+ */
+private fun listenForKeys(press: (String) -> Boolean): Unit = js("""{
+    var used = {}; // the keys that are down, and whether the app used them: repeats and the release go the same way
+    var stop = function (e) { e.preventDefault(); e.stopImmediatePropagation(); };
+    window.addEventListener('keydown', function (e) {
+        if (e.isComposing || e.ctrlKey || e.metaKey || e.altKey || !(/^([1-9]|Enter|Tab)$/).test(e.key)) return;
+        if (!e.repeat) used[e.key] = press(e.key);
+        if (used[e.key]) stop(e);
+    }, true);
+    window.addEventListener('keyup', function (e) { if (used[e.key]) stop(e); delete used[e.key]; }, true);
+    window.addEventListener('blur', function () { used = {}; });
 }""")

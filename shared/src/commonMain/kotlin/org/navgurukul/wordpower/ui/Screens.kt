@@ -35,6 +35,9 @@ import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.SolidColor
 import androidx.compose.ui.graphics.StrokeCap
 import androidx.compose.ui.graphics.drawscope.Stroke
+import androidx.compose.ui.layout.LayoutCoordinates
+import androidx.compose.ui.layout.onGloballyPositioned
+import androidx.compose.ui.platform.LocalDensity
 import androidx.compose.ui.platform.LocalFocusManager
 import androidx.compose.ui.platform.LocalSoftwareKeyboardController
 import androidx.compose.ui.platform.testTag
@@ -56,6 +59,8 @@ import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import kotlinx.coroutines.delay
+import kotlinx.coroutines.flow.collectLatest
+import kotlinx.coroutines.withTimeoutOrNull
 import org.navgurukul.wordpower.*
 import org.navgurukul.wordpower.data.Example
 import org.navgurukul.wordpower.data.Language
@@ -63,6 +68,7 @@ import org.navgurukul.wordpower.data.Groups
 import org.navgurukul.wordpower.data.Word
 import org.navgurukul.wordpower.data.WordBank
 import org.navgurukul.wordpower.domain.*
+import kotlin.math.roundToInt
 
 const val PRIVACY_URL = "https://navgurukul.notion.site/Word-Power-English-Vocabulary-Privacy-Policy-42ea93c7c39181b4be86ec5acf80cbcb"
 
@@ -84,6 +90,7 @@ internal val TabBarClearance = TabBarHeight / 2 + 20.dp
 @Composable
 fun App(vm: AppViewModel) {
     vm.tick // recompose on any state change
+    LaunchedEffect(Unit) { while (true) { delay(30_000); vm.noticeNewDay() } }
     // Leaving a practice session closes any open keyboard.
     val keyboard = LocalSoftwareKeyboardController.current
     val focus = LocalFocusManager.current
@@ -91,7 +98,24 @@ fun App(vm: AppViewModel) {
     LaunchedEffect(vm.screen) {
         if (vm.screen != Screen.Study) { focus.clearFocus(force = true); keyboard?.hide(); hideKeyboard() }
     }
-    Box(Modifier.fillMaxSize().background(Ella.bg)) {
+    BoxWithConstraints(Modifier.fillMaxSize().background(Ella.bg).noticePointer(), contentAlignment = Alignment.TopCenter) {
+        // The tallest it has been at this width: a tablet's keyboard makes the window short, and must not turn it into a phone.
+        val width = maxWidth
+        val tallest = remember(width) { arrayOf(0.dp) }.also { it[0] = maxOf(it[0], maxHeight) }[0]
+        val room = roomFor(width, tallest)
+        CompositionLocalProvider(LocalRoom provides room) {
+            Row(if (room == Room.PHONE && width >= 600.dp) Modifier.fillMaxHeight().width(560.dp) else Modifier.fillMaxSize()) {
+                if (room != Room.PHONE && hasSideBar(vm)) SideBar(vm)
+                Box(Modifier.weight(1f).fillMaxHeight()) { Screens(vm) }
+            }
+        }
+    }
+}
+
+/** The screen showing, beside the side bar on a wide window. */
+@Composable
+private fun Screens(vm: AppViewModel) {
+    Box(Modifier.fillMaxSize()) {
         when (val s = vm.screen) {
             Screen.ChooseLanguage -> LanguageScreen(vm)
             is Screen.Tour -> TourScreen(vm, s.firstRun)
@@ -129,9 +153,9 @@ internal fun PrivacyLink(vm: AppViewModel, modifier: Modifier = Modifier) =
 
 /** A plain page that scrolls, inside the phone's bars. */
 @Composable
-private fun Page(modifier: Modifier = Modifier, gap: Int = 0, content: @Composable ColumnScope.() -> Unit) =
+private fun Page(modifier: Modifier = Modifier, gap: Int = 0, max: Dp = Wide.reading, content: @Composable ColumnScope.() -> Unit) =
     Column(
-        modifier.fillMaxSize().verticalScroll(rememberScrollState()).systemBarsPadding().padding(horizontal = Dims.gutter, vertical = 16.dp),
+        modifier.fillMaxSize().verticalScroll(rememberScrollState()).systemBarsPadding().pane(max).padding(horizontal = gutter, vertical = if (wide) 28.dp else 16.dp),
         verticalArrangement = Arrangement.spacedBy(gap.dp), content = content,
     )
 
@@ -144,52 +168,74 @@ fun LanguageScreen(vm: AppViewModel) {
     val firstRun = vm.language == null
     var picked by remember { mutableStateOf(vm.language ?: Language.ENGLISH) }
     val list = rememberScrollState()
+    val pitch = "Useful words first, with meanings in your language. You practise each one until it sticks. A few minutes a day is enough."
+    if (laptop && firstRun) Row(
+        Modifier.fillMaxSize().systemBarsPadding().pane(1080.dp).padding(horizontal = gutter, vertical = 28.dp).testTag("hello"),
+        horizontalArrangement = Arrangement.spacedBy(48.dp), verticalAlignment = Alignment.CenterVertically,
+    ) {
+        Column(Modifier.weight(1f)) {
+            ArtStage(Art.HELLO, Modifier.fillMaxWidth().weight(1f, fill = false).heightIn(max = 340.dp).fillMaxHeight())
+            Spacer(Modifier.height(28.dp))
+            Txt("English words that stay with you", display(38.sp, lineHeight = 41.sp))
+            Spacer(Modifier.height(10.dp))
+            Note(pitch, size = 17f)
+        }
+        LanguageCard(vm, picked, list, Modifier.weight(1f)) { picked = it }
+    }
     // Ella, the question and Continue stay put; only the list of languages scrolls.
-    Column(Modifier.fillMaxSize().systemBarsPadding().padding(horizontal = Dims.gutter, vertical = 16.dp).testTag(if (firstRun) "hello" else "languages")) {
+    else Column(Modifier.fillMaxSize().systemBarsPadding().pane(640.dp).padding(horizontal = gutter, vertical = if (wide) 28.dp else 16.dp).testTag(if (firstRun) "hello" else "languages")) {
         if (firstRun) {
             Row(Modifier.fillMaxWidth().padding(top = 4.dp, bottom = 14.dp), verticalAlignment = Alignment.CenterVertically) {
                 EllaMascot(Modifier.width(76.dp))
                 Spacer(Modifier.width(14.dp))
                 Column(Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(6.dp)) {
                     Txt("English words that stay with you", display(22.sp, lineHeight = 25.sp))
-                    Note("Useful words first, with meanings in your language. You practise each one until it sticks. A few minutes a day is enough.", size = 14f)
+                    Note(pitch, size = 14f)
                 }
             }
         } else EllaMascot(Modifier.width(170.dp).align(Alignment.CenterHorizontally).padding(top = 18.dp).offset(y = 2.dp))
-        Card(Modifier.weight(1f, fill = false), radius = Dims.bigCardRadius, padding = 0.dp, gap = 0.dp) {
-            Column(Modifier.padding(start = 20.dp, end = 20.dp, top = 20.dp, bottom = 8.dp), verticalArrangement = Arrangement.spacedBy(12.dp)) {
-                Label("Your language")
-                Txt("Which language do you think in?", display(26.sp, lineHeight = 29.sp))
-                Note("When you choose a meaning, the choices will be in this language. You can change it later.")
-            }
-            Column(
-                Modifier.weight(1f, fill = false).fadeEdges(list).verticalScroll(list)
-                    .padding(horizontal = 20.dp, vertical = 8.dp),
-                verticalArrangement = Arrangement.spacedBy(12.dp),
-            ) { Language.entries.forEach { lang ->
-                val sel = picked == lang
-                val shape = RoundedCornerShape(20.dp)
-                Row(
-                    Modifier.fillMaxWidth().press(lang.available, role = Role.RadioButton) { picked = lang }
-                        .semantics { selected = sel }.clip(shape).background(if (sel) Ella.lilac else Ella.white)
-                        .border(if (sel) 2.dp else 1.5.dp, if (sel) Ella.purple else Ella.edge, shape)
-                        .padding(horizontal = 14.dp, vertical = 12.dp).testTag("lang_${lang.code}"),
-                    verticalAlignment = Alignment.CenterVertically,
-                ) {
-                    Radio(sel)
-                    Spacer(Modifier.width(12.dp))
-                    Column(Modifier.weight(1f)) {
-                        Txt(lang.nativeName, sans(18.sp, FontWeight.Bold), color = if (lang.available) Ella.ink else Ella.inkA(0.4f))
-                        Txt(lang.englishName, sans(13.sp), color = Ella.muted)
-                    }
-                    if (!lang.available) Chip("Coming soon", bg = Ella.lockedWash, fg = Ella.muted)
-                }
-            } }
-            PrimaryButton(
-                if (firstRun) "Start" else "Continue", Modifier.padding(start = 20.dp, end = 20.dp, top = 8.dp, bottom = 20.dp).testTag("lang_continue"),
-                enabled = picked.available,
-            ) { vm.chooseLanguage(picked) }
+        LanguageCard(vm, picked, list, Modifier.weight(1f, fill = false)) { picked = it }
+    }
+}
+
+/** The one question of the first screen: the languages, and the button that goes on. */
+@Composable
+private fun LanguageCard(vm: AppViewModel, picked: Language, list: ScrollState, modifier: Modifier, onPick: (Language) -> Unit) {
+    Card(modifier, radius = Dims.bigCardRadius, padding = 0.dp, gap = 0.dp) {
+        Column(Modifier.padding(start = 20.dp, end = 20.dp, top = 20.dp, bottom = 8.dp), verticalArrangement = Arrangement.spacedBy(12.dp)) {
+            Label("Your language")
+            Txt("Which language do you think in?", display(26.sp, lineHeight = 29.sp))
+            Note("When you choose a meaning, the choices will be in this language. You can change it later.")
         }
+        Column(
+            Modifier.weight(1f, fill = false).fadeEdges(list).verticalScroll(list)
+                .padding(horizontal = 20.dp, vertical = 8.dp),
+            verticalArrangement = Arrangement.spacedBy(12.dp),
+        ) { Language.entries.forEach { lang ->
+            val sel = picked == lang
+            val shape = RoundedCornerShape(20.dp)
+            Row(
+                Modifier.fillMaxWidth().press(lang.available, role = Role.RadioButton) { onPick(lang) }
+                    .semantics { selected = sel }.clip(shape).background(if (sel) Ella.lilac else Ella.white)
+                    .border(if (sel) 2.dp else 1.5.dp, if (sel) Ella.purple else Ella.edge, shape)
+                    .padding(horizontal = 14.dp, vertical = 12.dp).testTag("lang_${lang.code}"),
+                verticalAlignment = Alignment.CenterVertically,
+            ) {
+                Radio(sel)
+                Spacer(Modifier.width(12.dp))
+                Column(Modifier.weight(1f)) {
+                    // The web app has fonts only for the languages it teaches in; the others would show as empty boxes.
+                    val drawn = lang.available || vm.device != "browser"
+                    Txt(if (drawn) lang.nativeName else lang.englishName, sans(18.sp, FontWeight.Bold), color = if (lang.available) Ella.ink else Ella.inkA(0.4f))
+                    if (drawn) Txt(lang.englishName, sans(13.sp), color = Ella.muted)
+                }
+                if (!lang.available) Chip("Coming soon", bg = Ella.lockedWash, fg = Ella.muted)
+            }
+        } }
+        PrimaryButton(
+            if (vm.language == null) "Start" else "Continue", Modifier.padding(start = 20.dp, end = 20.dp, top = 8.dp, bottom = 20.dp).testTag("lang_continue"),
+            enabled = picked.available,
+        ) { vm.chooseLanguage(picked) }
     }
 }
 
@@ -241,17 +287,18 @@ fun MainScreen(vm: AppViewModel) {
     LaunchedEffect(vm.wordToOpen) { vm.wordToOpen?.let { detail = it; badge = null; vm.wordToOpen = null } }
     SystemBack(enabled = vm.tab != Tab.HOME && detail == null && badge == null) { vm.tab = Tab.HOME }
     Box(Modifier.fillMaxSize()) {
+        val phone = !wide
         val lift = TabBarLift
-        // A page ends halfway down the tab bar: it slides behind the bar's top, and nothing of it shows below the
-        // bar or around its lower corners.
-        Box(Modifier.fillMaxSize().padding(bottom = lift + TabBarHeight / 2).clipToBounds()) {
+        // On a wide window the side bar takes the tab bar's place. On a phone, a page ends halfway down the tab bar: it
+        // slides behind the bar's top, and nothing of it shows below the bar or around its lower corners.
+        Box(Modifier.fillMaxSize().padding(bottom = if (phone) lift + TabBarHeight / 2 else 0.dp).clipToBounds()) {
             when (vm.tab) {
                 Tab.HOME -> HomeTab(vm) { detail = it }
                 Tab.WORDS -> WordsTab(vm) { detail = it }
                 Tab.PROGRESS -> ProgressTab(vm) { badge = it }
             }
         }
-        TabBar(vm.tab, Modifier.align(Alignment.BottomCenter).padding(bottom = lift)) { vm.tab = it }
+        if (phone) TabBar(vm.tab, Modifier.align(Alignment.BottomCenter).padding(bottom = lift)) { vm.tab = it }
         // Sheets rise over the tab bar too.
         detail?.let { WordSheet(vm, it) { detail = null } }
         badge?.let { BadgeSheet(vm, it) { badge = null } }
@@ -368,14 +415,35 @@ internal fun Meanings(w: Word, lang: Language?) {
 
 // ---------------------------------------------------------------- study frame
 
-/** A practice's frame: its name and state at the top with End, the progress bar, and one white card. */
+/**
+ * A practice's frame: its name and state at the top with End, the progress bar, and one white card.
+ * Each new [card] opens at its top. Once it is answered, [result] shows under the question, scrolled into view,
+ * and Continue ([onNext]) stays fixed at the bottom, so a small phone never hides either.
+ */
 @Composable
 internal fun StudyFrame(
     title: String, chip: String, progress: Float, onEnd: (() -> Unit)?,
+    card: Any? = null, result: (@Composable ColumnScope.() -> Unit)? = null, onNext: (() -> Unit)? = null,
     content: @Composable ColumnScope.() -> Unit,
 ) {
+    val scroll = key(card) { rememberScrollState() }
+    val answered = result != null
+    var page by remember { mutableStateOf<LayoutCoordinates?>(null) }
+    var resultTop by remember(card, answered) { mutableIntStateOf(-1) }
+    val above = WindowInsets.statusBars.getTop(LocalDensity.current) + with(LocalDensity.current) { 12.dp.roundToPx() }
+    LaunchedEffect(card, answered) {
+        if (!answered) scroll.scrollTo(0)
+        // The keyboard may still be closing, so follow the layout until it settles.
+        else withTimeoutOrNull(1500) {
+            snapshotFlow { if (resultTop < 0) -1 else minOf(scroll.maxValue, resultTop - above).coerceAtLeast(0) }
+                .collectLatest { if (it >= 0) scroll.animateScrollTo(it) }
+        }
+    }
     Column(Modifier.fillMaxSize().navigationBarsPadding().imePadding()) {
-        Column(Modifier.weight(1f).fillMaxWidth().verticalScroll(rememberScrollState()).statusBarsPadding().padding(horizontal = Dims.gutter).padding(top = 12.dp, bottom = 16.dp)) {
+        Column(
+            Modifier.weight(1f).fillMaxWidth().verticalScroll(scroll).onGloballyPositioned { page = it }
+                .statusBarsPadding().pane(Wide.reading + 64.dp).padding(horizontal = gutter).padding(top = if (wide) 28.dp else 12.dp, bottom = 16.dp),
+        ) {
             Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(8.dp)) {
                 TopicChip(title); Chip(chip, Modifier.testTag("state_chip")); Spacer(Modifier.weight(1f))
                 if (onEnd != null) GhostButton("End", Modifier.testTag("end"), onClick = onEnd) else Spacer(Modifier.height(36.dp))
@@ -383,7 +451,14 @@ internal fun StudyFrame(
             Spacer(Modifier.height(14.dp))
             Bar(progress, height = 10.dp)
             Spacer(Modifier.height(16.dp))
-            Card(Modifier.fillMaxWidth().testTag("qcard"), radius = Dims.bigCardRadius, gap = 14.dp, content = content)
+            Card(Modifier.fillMaxWidth().testTag("qcard"), radius = Dims.bigCardRadius, gap = if (wide) 18.dp else 14.dp, padding = if (wide) 32.dp else 20.dp) {
+                content()
+                if (result != null) Column(Modifier.fillMaxWidth().onGloballyPositioned { at -> page?.let { resultTop = it.localPositionOf(at, Offset.Zero).y.roundToInt() } }, content = result)
+            }
+        }
+        if (onNext != null) {
+            OnKey { key -> (key == "Enter").also { if (it) onNext() } }
+            PrimaryButton("Continue", Modifier.padding(horizontal = Dims.gutter, vertical = if (wide) 18.dp else 10.dp).testTag("next"), onClick = onNext)
         }
     }
 }
@@ -396,16 +471,17 @@ fun LevelCheckScreen(vm: AppViewModel) {
     val p = vm.placement ?: return
     val w = p.current?.word ?: return
     SystemBack { vm.quitLevelCheck() }
-    StudyFrame("Level test", "Word ${p.asked + 1} of up to ${p.maxQuestions}", p.fraction, vm::quitLevelCheck) {
+    StudyFrame("Level test", "Word ${p.asked + 1} of up to ${p.maxQuestions}", p.fraction, vm::quitLevelCheck, card = p.asked) {
         Label("What does this word mean?")
         Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(12.dp)) {
             Txt(w, display(40.sp, lineHeight = 42.sp), Modifier.testTag("word_title"))
             SayButton({ vm.say(w) })
         }
         Note("Choose \"I don't know\" rather than guessing.", size = 14f)
-        vm.placementOptions.forEachIndexed { i, o ->
-            OptionRow(i + 1, o.meaningIn(vm.language), Modifier.testTag("opt_${o.word}"), native = true) { vm.answerLevelCheck(o.word) }
+        Choices(vm.placementOptions, enabled = true, { vm.answerLevelCheck(it.word) }) { n, o, m ->
+            OptionRow(n, o.meaningIn(vm.language), m.testTag("opt_${o.word}"), native = true) { vm.answerLevelCheck(o.word) }
         }
+        OnKey { key -> (key == "5").also { if (it) vm.answerLevelCheck(null) } }
         OptionRow(5, "I don't know this word", Modifier.testTag("opt_idk")) { vm.answerLevelCheck(null) }
     }
 }
@@ -460,16 +536,16 @@ fun ChooseLevelScreen(vm: AppViewModel, fromSettings: Boolean) {
     vm.tick // recompose when learner data changes
     val back = { if (fromSettings) vm.openSettings() else if (vm.state.placed) vm.goHome() else vm.openWelcome() }
     SystemBack { back() }
-    Page(Modifier.testTag("levels"), gap = 10) {
+    Page(Modifier.testTag("levels"), gap = 10, max = if (laptop) Wide.page else Wide.reading) {
         BackHeader("Choose your level", "levels_back") { back() }
         Note("The app shows one level at a time: its topics, its new words and your words from it. Words you've learned in other levels still come back in your reviews.", Modifier.padding(vertical = 4.dp))
-        WordBank.levels.forEach { lv ->
+        TileGrid(WordBank.levels, phone = 1, min = 400.dp) { lv, m ->
             val sel = vm.state.placed && vm.state.activeLevel == lv.n
             val (learned, total) = vm.state.levelProgress(lv.n)
             val look = LevelLook.of(lv.n)
             val shape = RoundedCornerShape(Dims.cardRadius)
             Column(
-                Modifier.fillMaxWidth().press(role = Role.RadioButton) { vm.chooseLevel(lv.n, fromSettings) }.clip(shape)
+                m.fillMaxWidth().press(role = Role.RadioButton) { vm.chooseLevel(lv.n, fromSettings) }.clip(shape)
                     .background(if (sel) look.tint else Ella.white).border(if (sel) 2.dp else 1.5.dp, if (sel) look.color else Ella.hairline, shape)
                     .padding(16.dp).testTag("level_${lv.n}"),
                 verticalArrangement = Arrangement.spacedBy(6.dp),
@@ -541,14 +617,19 @@ fun StudyScreen(vm: AppViewModel) {
     }
     LaunchedEffect(fb) { if (fb != null) { focus.clearFocus(); keyboard?.hide() } }
 
-    StudyFrame("Word practice", if (vm.knowCheck) "Quick check" else q.label, e.fraction(), vm::endSession) {
+    val known = vm.knowResult
+    StudyFrame(
+        "Word practice", if (vm.knowCheck) "Quick check" else q.label, e.fraction(), vm::endSession,
+        card = q to vm.knowCheck,
+        result = when { fb != null -> ({ FeedbackBox(vm, q, w, fb) }); known != null -> ({ KnowResult(vm, w, known) }); else -> null },
+        onNext = if (fb != null || known != null) vm::next else null,
+    ) {
         vm.levelNote?.let { Note(it, Modifier.testTag("level_note"), size = 14f) }
         when {
             q.type == null && vm.knowCheck -> KnowCheck(vm, w)
             q.type == null -> Intro(vm, w)
             else -> Question(vm, q, w)
         }
-        fb?.let { FeedbackBox(vm, q, w, it) }
     }
 }
 
@@ -573,6 +654,7 @@ private fun Intro(vm: AppViewModel, w: Word) {
     w.examples.forEachIndexed { i, e -> SentenceRow(Example.parse(e), vm, tag = "intro_sentence_$i") }
     Note("Listen, then say the word and both sentences out loud.", size = 14f)
     AutoPlay(w.word, listOf(w.word) + w.examples.map { Example.parse(it).full }, vm)
+    OnKey { key -> (key == "Enter").also { if (it) vm.introDone() } }
     PrimaryButton("Got it, test me later", Modifier.testTag("got_it")) { vm.introDone() }
     SecondaryButton("I already know this", Modifier.testTag("know_it")) { vm.startKnowCheck() }
 }
@@ -587,12 +669,16 @@ private fun KnowCheck(vm: AppViewModel, w: Word) {
     val res = vm.knowResult
     AnswerField(text, { text = it }, enabled = res == null) { vm.submitKnowCheck(text) }
     if (res == null) PrimaryButton("Check", Modifier.testTag("check")) { vm.submitKnowCheck(text) }
-    else Result(res) {
+}
+
+@Composable
+private fun KnowResult(vm: AppViewModel, w: Word, res: Boolean) {
+    val ex = Example.parse(w.examples[1])
+    Result(res) {
         Txt(if (res) "You know it!" else "Let's learn it properly", display(22.sp), Modifier.testTag("know_result"), color = if (res) Ella.doneText else Ella.missText)
         Txt(if (res) "We've marked it as known and will check it again ${Scheduler.whenText(vm.state.cards[w.word]!!.due, vm.now())}." else "The answer was “${ex.form}”. This word stays in today's lesson.", sans(15.sp, lineHeight = 21.sp))
         SentenceRow(ex, vm, tag = "know_sentence")
         AutoPlay(res, listOf(ex.full), vm)
-        PrimaryButton("Continue", Modifier.testTag("next")) { vm.next() }
     }
 }
 
@@ -670,19 +756,19 @@ private fun Question(vm: AppViewModel, q: Question, w: Word) {
             Label("Choose the meaning")
             BigWord()
             vm.language?.let { Txt("Meanings in ${it.englishName}", sans(13.sp, FontWeight.SemiBold), color = Ella.muted) }
-            q.options.forEachIndexed { i, o -> OptionRow(i + 1, o.meaningIn(vm.language), Modifier.testTag("opt_${o.word}"), optState(o), fb == null, native = true) { vm.choose(o.word) } }
+            Choices(q.options, fb == null, { vm.choose(it.word) }) { n, o, m -> OptionRow(n, o.meaningIn(vm.language), m.testTag("opt_${o.word}"), optState(o), fb == null, native = true) { vm.choose(o.word) } }
         }
         QType.PRODUCE_MCQ -> {
             Label("Which word means this?")
             DefinitionPrompt(w, vm)
-            q.options.forEachIndexed { i, o -> OptionRow(i + 1, o.word, Modifier.testTag("opt_${o.word}"), optState(o), fb == null, bold = true) { vm.choose(o.word) } }
+            Choices(q.options, fb == null, { vm.choose(it.word) }) { n, o, m -> OptionRow(n, o.word, m.testTag("opt_${o.word}"), optState(o), fb == null, bold = true) { vm.choose(o.word) } }
         }
         QType.CLOZE_MCQ -> {
             val ex = q.example!!
             Label("Fill the gap")
             GapRowWithAudio(ex, vm)
             if (!ex.form.equals(w.word, true)) Note("The word may change form, for example by adding -ed or -s.", Modifier.fillMaxWidth(), align = TextAlign.Center, size = 14f)
-            q.options.forEachIndexed { i, o -> OptionRow(i + 1, o.word, Modifier.testTag("opt_${o.word}"), optState(o), fb == null, bold = true) { vm.choose(o.word) } }
+            Choices(q.options, fb == null, { vm.choose(it.word) }) { n, o, m -> OptionRow(n, o.word, m.testTag("opt_${o.word}"), optState(o), fb == null, bold = true) { vm.choose(o.word) } }
         }
         QType.CLOZE_TYPE -> {
             Label("Type the missing word")
@@ -710,7 +796,7 @@ private fun Question(vm: AppViewModel, q: Question, w: Word) {
                 SayButton({ vm.say(w.word) }, Modifier.testTag("listen_play"), size = 60.dp, desc = "Play the word")
                 if (fb == null) Note("Tap to hear the word again.") else Txt(w.word, display(30.sp))
             }
-            q.options.forEachIndexed { i, o -> OptionRow(i + 1, o.meaningIn(vm.language), Modifier.testTag("opt_${o.word}"), optState(o), fb == null, native = true) { vm.choose(o.word) } }
+            Choices(q.options, fb == null, { vm.choose(it.word) }) { n, o, m -> OptionRow(n, o.meaningIn(vm.language), m.testTag("opt_${o.word}"), optState(o), fb == null, native = true) { vm.choose(o.word) } }
         }
         QType.PICTURE_MCQ -> {
             Label("Which word is this?")
@@ -719,7 +805,7 @@ private fun Question(vm: AppViewModel, q: Question, w: Word) {
                     Txt(w.emoji, sans(68.sp), Modifier.testTag("picture"))
                 }
             }
-            q.options.forEachIndexed { i, o -> OptionRow(i + 1, o.word, Modifier.testTag("opt_${o.word}"), optState(o), fb == null, bold = true) { vm.choose(o.word) } }
+            Choices(q.options, fb == null, { vm.choose(it.word) }) { n, o, m -> OptionRow(n, o.word, m.testTag("opt_${o.word}"), optState(o), fb == null, bold = true) { vm.choose(o.word) } }
         }
         QType.TRUE_FALSE -> {
             val shown = q.shown!!
@@ -727,9 +813,10 @@ private fun Question(vm: AppViewModel, q: Question, w: Word) {
             BigWord(36)
             Note("means")
             Txt("“${shown.meaningIn(vm.language)}”", display(24.sp, FontWeight.Bold, lineHeight = 31.sp), Modifier.testTag("tf_meaning"))
+            OnKey(fb == null) { key -> (key == "1" || key == "2").also { if (it) vm.answerTrueFalse(key == "1") } }
             if (fb == null) Row(horizontalArrangement = Arrangement.spacedBy(10.dp)) {
-                PrimaryButton("Yes", Modifier.weight(1f).testTag("tf_yes"), color = Ella.doneText, icon = EllaIcons.tick) { vm.answerTrueFalse(true) }
-                PrimaryButton("No", Modifier.weight(1f).testTag("tf_no"), color = Ella.missText, icon = EllaIcons.close) { vm.answerTrueFalse(false) }
+                PrimaryButton(if (wide) "1 · Yes" else "Yes", Modifier.weight(1f).testTag("tf_yes"), color = Ella.doneText, icon = EllaIcons.tick) { vm.answerTrueFalse(true) }
+                PrimaryButton(if (wide) "2 · No" else "No", Modifier.weight(1f).testTag("tf_no"), color = Ella.missText, icon = EllaIcons.close) { vm.answerTrueFalse(false) }
             }
         }
         QType.SPELL_TILES -> {
@@ -869,7 +956,6 @@ private fun FeedbackBox(vm: AppViewModel, q: Question, w: Word, fb: Feedback) {
         Meanings(w, vm.language)
         heard.forEachIndexed { i, ex -> SentenceRow(ex, vm, tag = "fb_sentence_$i") }
         if (fb.status.isNotBlank()) Txt(fb.status, sans(14.5.sp, FontWeight.SemiBold, lineHeight = 20.sp))
-        PrimaryButton("Continue", Modifier.testTag("next")) { vm.next() }
     }
 }
 

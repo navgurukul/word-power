@@ -71,9 +71,9 @@ fun WordsTab(vm: AppViewModel, onOpen: (String) -> Unit) {
     val shown = filterWords(vm, filter, query)
     val counts = WordFilter.entries.associateWith { filterWords(vm, it, "").size }
 
-    LazyColumn(
+    BoxWithConstraints { val side = sidePadding(maxWidth); val columns = if (wide) columnsIn(maxWidth - side * 2, 300.dp, 10.dp) else 1; LazyColumn(
         Modifier.fillMaxSize().statusBarsPadding().testTag("words_list"),
-        contentPadding = PaddingValues(start = Dims.gutter, end = Dims.gutter, top = 18.dp, bottom = TabBarClearance),
+        contentPadding = PaddingValues(start = side, end = side, top = if (wide) 28.dp else 18.dp, bottom = pageEnd),
         verticalArrangement = Arrangement.spacedBy(8.dp),
     ) {
         item {
@@ -81,7 +81,7 @@ fun WordsTab(vm: AppViewModel, onOpen: (String) -> Unit) {
                 Txt("My words", display(30.sp))
                 Note(if (learnedCount == 0) "Words you learn in this level will collect here." else "$learnedCount learned in this level. Tap a word to hear it again.", Modifier.testTag("words_count"))
                 Spacer(Modifier.height(8.dp))
-                LevelSwitcher(vm)
+                LevelSwitcher(vm, if (wide) Modifier.widthIn(max = Wide.button) else Modifier)
             }
         }
         if (learnedCount == 0 && st.saved.isEmpty()) {
@@ -122,14 +122,14 @@ fun WordsTab(vm: AppViewModel, onOpen: (String) -> Unit) {
                     Modifier.fillMaxWidth().padding(vertical = 28.dp).testTag("words_empty"), align = TextAlign.Center,
                 )
             }
-            if (filter == WordFilter.SAVED) items(shown, key = { it.word }) { w -> WordRow(vm, w, Modifier.testTag("word_${w.word}")) { onOpen(w.word) } }
+            if (filter == WordFilter.SAVED) rows(shown, columns, key = { it.word }) { w, m -> WordRow(vm, w, m.testTag("word_${w.word}")) { onOpen(w.word) } }
             else shown.groupBy { it.group }.entries.sortedBy { Groups.order(it.key) }.forEach { (g, ws) ->
                 item(key = "g$g") { val (l, t) = st.groupProgress(g); GroupHeader(g, t, l) }
-                items(ws, key = { it.word }) { w -> WordRow(vm, w, Modifier.testTag("word_${w.word}")) { onOpen(w.word) } }
+                rows(ws, columns, key = { it.word }) { w, m -> WordRow(vm, w, m.testTag("word_${w.word}")) { onOpen(w.word) } }
             }
             if (filter == WordFilter.ALL && query.isBlank()) item { StillToDiscover(vm) }
         }
-    }
+    } }
 }
 
 /** Ella's search field: a white pill with the search glyph, and a clear button once something is typed. */
@@ -192,7 +192,7 @@ private fun StillToDiscover(vm: AppViewModel) {
 
 @Composable
 private fun EmptyWords(vm: AppViewModel) {
-    Column(Modifier.fillMaxWidth().padding(top = 34.dp), horizontalAlignment = Alignment.CenterHorizontally) {
+    Column(Modifier.pane(Wide.sheet).padding(top = 34.dp), horizontalAlignment = Alignment.CenterHorizontally) {
         EllaMascot(Modifier.width(150.dp).offset(y = 2.dp))
         Card(Modifier.fillMaxWidth(), radius = Dims.bigCardRadius) {
             Txt("No words yet", display(22.sp), Modifier.fillMaxWidth(), align = TextAlign.Center)

@@ -36,7 +36,8 @@ class MainActivity : ComponentActivity() {
 
     override fun onResume() {
         super.onResume()
-        // A new day may have started since the widget last got its words.
+        // A new day may have started since the screens were drawn and the widget last got its words.
+        vm.noticeNewDay()
         vm.refreshWidget()
     }
 

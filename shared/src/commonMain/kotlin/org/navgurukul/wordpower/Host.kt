@@ -66,6 +66,12 @@ interface Host {
     fun openGrammarPower(lessonUri: String?, storeUrl: String): String { openUrl(storeUrl); return "store" }
     fun openUrl(url: String)
 
+    /**
+     * A text from the app's licences folder ("voice", "gpl-3.0"…); "" where the app has none. Only Android has them:
+     * the NavGurukul voice and its engine are only in the Android app.
+     */
+    fun licence(name: String): String = ""
+
     // ---- feedback (Settings > Send feedback)
     /** "Word Power 1.2.3 · Android 15 · Google Pixel 8": added to feedback when the learner leaves it on. */
     val deviceLine: String get() = "Word Power $versionName"
